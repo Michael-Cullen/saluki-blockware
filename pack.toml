@@ -1,0 +1,13 @@
+name = "Saluki Blockware"
+author = "Michael Cullen"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "90ffe912a8bb7a7531d32925081ac1fd435b7954583c9486b24112ef2d0a8f5a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
