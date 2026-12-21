@@ -3,3 +3,4 @@ docs/
 README.md
 .gitignore
 .gitattributes
+playtest.ps1
