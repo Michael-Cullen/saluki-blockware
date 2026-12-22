@@ -5,6 +5,50 @@ file = "config/industrialforegoing/machine-core.toml"
 hash = "08dc20c7e5c108149a64203eb44f1d2c45090488c8bdd8ac5b6d32a6f25b6389"
 
 [[files]]
+file = "kubejs/assets/sbw/textures/block/andesite_machine.png"
+hash = "37dc9e4a0244347ea1da3907997d9e65c621b649135f53c5061b66980f65cc74"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/block/copper_machine.png"
+hash = "181199e3321f8f1ee4990c292129720c116ff7f742c70ea1fde26d6b034d1203"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/block/locomotive_machine.png"
+hash = "b57916f143bcf0e1a0b79c4b098ab9bebee95b59e43e15d4bc067d4e379d4b9a"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/item/axial_mechanism.png"
+hash = "2e26891c31d28e374b70b4046ada7f3bfc340e4903d75041629de6af4d0b13d5"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/item/hardened_mechanism.png"
+hash = "cb89ddf564debce01a3a2e8265d068f4d8ce76a2db3bf9ffe95c8afb13558a6a"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/item/hydraulic_mechanism.png"
+hash = "5ce1e4e8648e015b0987ffe031ecdeaab66f68c282b10742d3b0171a5c18caae"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/item/incomplete_axial_mechanism.png"
+hash = "b4b652a7c4192e2efa1d554c0441c6cbd0b2eb26ccc5993d6048a950e9c8d306"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/item/incomplete_hardened_mechanism.png"
+hash = "2b8255852d4d94999cd11b5aadfee8c99fd71e6626977e0245cd6d4d7ac826f5"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/item/incomplete_hydraulic_mechanism.png"
+hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
+
+[[files]]
+file = "kubejs/server_scripts/sbw_chapter1.js"
+hash = "19e110cdc638639c52a821b11eeadf3cf0d48eba0dbb75244349507e92367040"
+
+[[files]]
+file = "kubejs/startup_scripts/sbw_chapter1.js"
+hash = "cfc27178e35adc100ae2d800a84a20060f8cdf37ed885da3746965889d615c34"
+
+[[files]]
 file = "mods/ad-astra.pw.toml"
 hash = "5386763a89493ea2c4ab581e66ace9317641e4c6c5f094769b13e83b1f6be7aa"
 metafile = true
