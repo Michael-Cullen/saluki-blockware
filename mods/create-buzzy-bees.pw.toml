@@ -1,0 +1,13 @@
+name = "Create: Buzzy Bees"
+filename = "cbbees-1.7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "97d61cd337265cc1e683418180fb5295d1a69a98"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10245620
+project-id = 1491979
