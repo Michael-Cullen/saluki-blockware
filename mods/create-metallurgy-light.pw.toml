@@ -1,0 +1,13 @@
+name = "Create: Metallurgy Light"
+filename = "createmetallurgy-1.21.1-1.0.4-lite.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "13f2c3b8365d5119d982b8adfd7a540aa3bfbaff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9972350
+project-id = 1772141
