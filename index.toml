@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbchunks-client.snbt"
+hash = "81cbb22eae32009befee8105bf779a4389eaa870a6a037efafd6c3ce8af58010"
+
+[[files]]
+file = "config/immersiveoverlays.json"
+hash = "03a178b5cf6efdc2febf33050e0199245c0e63e7656d4580baa70fd7d3ddd469"
+
+[[files]]
 file = "config/industrialforegoing/machine-core.toml"
 hash = "08dc20c7e5c108149a64203eb44f1d2c45090488c8bdd8ac5b6d32a6f25b6389"
 

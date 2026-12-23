@@ -1,0 +1,6 @@
+{
+	minimap: {
+		pointer_icon_mode: "face"
+		pointer_icon_mode_minimap: "face"
+	}
+}
