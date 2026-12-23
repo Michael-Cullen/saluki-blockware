@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbchunks-client.snbt"
+hash = "81cbb22eae32009befee8105bf779a4389eaa870a6a037efafd6c3ce8af58010"
+
+[[files]]
+file = "config/immersiveoverlays.json"
+hash = "03a178b5cf6efdc2febf33050e0199245c0e63e7656d4580baa70fd7d3ddd469"
+
+[[files]]
 file = "config/industrialforegoing/machine-core.toml"
 hash = "08dc20c7e5c108149a64203eb44f1d2c45090488c8bdd8ac5b6d32a6f25b6389"
 
@@ -42,7 +50,7 @@ hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
-hash = "19e110cdc638639c52a821b11eeadf3cf0d48eba0dbb75244349507e92367040"
+hash = "cae73e8e9e4eaaca72c4eeb4bee436bc5386feefdccf6ed1b2750661b57cb18c"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
