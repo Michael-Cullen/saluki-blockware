@@ -1,0 +1,16 @@
+# sbw_tweaks
+
+Saluki Blockware's own small mod. It is source for the pack, not part of it: `.packwizignore` keeps this folder from players, who only get the built jar in `mods/`.
+
+**What it does:** Applied Energistics 2 meteorites hold plain certus quartz blocks where AE2 would place budding certus quartz. Only newly generated chunks are affected.
+
+## Build
+
+From this folder, with any JDK 17 or newer (Gradle downloads the JDK 21 it compiles with):
+
+```
+./gradlew installToPack
+cd .. && packwiz refresh
+```
+
+`installToPack` replaces the old `mods/sbw_tweaks-*.jar`. Raise `mod_version` in `gradle.properties` for each change. When the pack's AE2 or NeoForge version changes, update it there too, and check that `MeteoritePlacer.getQuartzBudList` still exists in AE2's source.
