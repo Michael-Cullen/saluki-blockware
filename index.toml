@@ -5,6 +5,22 @@ file = "config/ftbchunks-client.snbt"
 hash = "81cbb22eae32009befee8105bf779a4389eaa870a6a037efafd6c3ce8af58010"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/chapter_1.snbt"
+hash = "7b0a9638402d8f303dd73537773dcbcbfbca5c563482abdbb7d0ddd199938b26"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "11b86992843bd65855ecb947182bf57db77e0422de665be238cc6189334286b4"
+
+[[files]]
 file = "config/immersiveoverlays.json"
 hash = "03a178b5cf6efdc2febf33050e0199245c0e63e7656d4580baa70fd7d3ddd469"
 
