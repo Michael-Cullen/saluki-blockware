@@ -221,6 +221,36 @@
 					type: "item"
 				}
 				{
+					id: "1080F6601435A05A"
+					item: { count: 1, id: "create:andesite_funnel" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10806C494B1D491D"
+					item: { count: 1, id: "create:mechanical_harvester" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080D726C988DCEC"
+					item: { count: 1, id: "create:mechanical_plough" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10807836C1DA71D5"
+					item: { count: 1, id: "create:portable_storage_interface" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10804108FF171423"
+					item: { count: 1, id: "create:contraption_controls" }
+					optional_task: true
+					type: "item"
+				}
+				{
 					id: "1080353B7CC6B3DB"
 					item: { count: 1, id: "industrialforegoing:fluid_extractor" }
 					optional_task: true
@@ -692,6 +722,18 @@
 				{
 					id: "122074C8E7D2FBB7"
 					item: { count: 1, id: "create:controls" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1220A345E8B04F50"
+					item: { count: 1, id: "create:track_signal" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1220FC5191176B1A"
+					item: { count: 1, id: "create:track_observer" }
 					optional_task: true
 					type: "item"
 				}

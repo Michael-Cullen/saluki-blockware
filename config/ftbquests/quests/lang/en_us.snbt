@@ -44,7 +44,7 @@
 	]
 	quest.10708E3745EA866E.title: "Andesite Machine"
 	quest.1080C62A37A3FF84.quest_desc: [
-		"A machine becomes something useful in one step. Either cut it in a stonecutter, or place it and right-click it with the right part, just like making the casing."
+		"A machine becomes something useful in one step: cut it in a stonecutter, or place it and right-click it with the right part, just like making the casing. Small parts like funnels and harvesters are cut from machines too, usually a few at a time."
 		""
 		"Make any one of these items to finish the quest; a Mechanical Press is a good first choice. Check the part in EMI first, because each one gives a different result and there's no undo."
 	]
@@ -86,7 +86,7 @@
 	]
 	quest.10E00DDF8180EA8F.title: "Tree Farm and Slabs"
 	quest.10F03EC77B540B30.quest_desc: [
-		"Automate kelp, half of what goes into algal blend. Mechanical Harvesters on a moving contraption work well, and iron sheets from your press go into making them."
+		"Automate kelp, half of what goes into algal blend. Mechanical Harvesters on a moving contraption work well, and one Andesite Machine cuts into two of them."
 		""
 		"Run them one block above the sea floor, so the bottom of each plant stays and grows back. Dried kelp also makes belts, so a little extra is handy."
 	]
@@ -94,7 +94,7 @@
 	quest.1100B9B9AA501F4F.quest_desc: [
 		"Set an Extruder between diorite and lava and it makes andesite for as long as it turns. You only need one block of diorite, because it isn't used up."
 		""
-		"Take the andesite out with a funnel or a chute, or the Extruder will fill up and stop."
+		"Take the andesite out with a chute or a funnel, or the Extruder will fill up and stop. One Andesite Machine cuts into four funnels."
 	]
 	quest.1100B9B9AA501F4F.title: "Endless Andesite"
 	quest.1110C76E003DE36C.quest_desc: [
@@ -200,7 +200,7 @@
 	]
 	quest.121089F10FABA5E9.title: "Locomotive Machine"
 	quest.122070838275054C.quest_desc: [
-		"Make any one of these to finish the branch. A train station and controls start you on a railway, and the rest are Aeronautics parts for building things that move and fly."
+		"Make any one of these to finish the branch. The station, controls, signal and observer are for railways, and the rest are Aeronautics parts for building things that move and fly."
 		""
 		"You don't have to choose for good, since another machine gets you the other kind. Each part you apply gives a different result, so look it up in EMI before you use it."
 	]
