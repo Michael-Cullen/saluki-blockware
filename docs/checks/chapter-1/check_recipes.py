@@ -1,9 +1,10 @@
 """Checks chapter 1 against the recipes a server really loaded (see dump.js).
 
-1. Every recipe for a gated item contains the right machine.
+1. Every gated item is made only by cutting its machine or applying one part to it,
+   and no two parts of a machine overlap.
 2. All three machines, and everything they unlock, can be reached from raw
    materials with no loop, and the first Andesite Machine needs no Create machine.
-3. The Extruder makes only the five agreed outputs, and obsidian has one route.
+3. The Extruder makes only the five agreed outputs, and rubber and obsidian have one route.
 """
 import json
 import sys
@@ -98,8 +99,15 @@ for machine, items in GATED.items():
             problems.append(f'{item} has no recipe')
         for k, r in made:
             inputs = set().union(*([n[1] for n in needs(r)] or [set()])) if r['type'] in STATION else set()
-            if machine not in inputs and not (item in HANDLES and inputs & HANDLES and k == 'simulated:handle_undye'):
-                problems.append(f'{item}: {k} does not contain {machine}')
+            ours = r['type'] in ('minecraft:stonecutting', 'create:item_application')
+            if not (ours and machine in inputs) and not (item in HANDLES and inputs & HANDLES and k == 'simulated:handle_undye'):
+                problems.append(f'{item}: {k} is not a one-step conversion of {machine}')
+    parts = [(k, options(r['ingredients'][1])[1]) for k, r in recipes.items()
+             if r['type'] == 'create:item_application' and machine in options(r['ingredients'][0])[1]]
+    for n, (k, p) in enumerate(parts):
+        if not p:
+            problems.append(f'{k} applies a part that does not exist')
+        problems += [f'{k} and {k2} share the part {sorted(p & p2)}' for k2, p2 in parts[:n] if p & p2]
 print('gated items checked:', sum(len(v.split()) for v in GATED.values()))
 
 # ---- 2. reachability, one round at a time, so a loop simply never resolves
@@ -144,6 +152,9 @@ for k, r in recipes.items():
         print('  ', k)
         if k not in ('create:splashing/magma_block', 'create:crushing/obsidian', 'ae2:entropy/cool/lava_obsidian'):
             problems.append(f'new obsidian route: {k}')
+rubber = [k for k, r in recipes.items() if 'tfmg:rubber_sheet' in outputs(r)]
+if rubber != ['sbw:compacting/rubber_sheet']:
+    problems.append(f'rubber is made by {rubber}')
 unread = [k for k, r in recipes.items() if r['type'].startswith('FAILED')]
 print('recipes this dump could not read:', unread)
 
