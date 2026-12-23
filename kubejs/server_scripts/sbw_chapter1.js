@@ -34,7 +34,12 @@ const CONVERSIONS = {
   'sbw:andesite_machine': {
     cut: {
       'create:millstone': 1,
-      'create:crushing_wheel': 2
+      'create:crushing_wheel': 2,
+      'create:mechanical_harvester': 2,
+      'create:mechanical_plough': 2,
+      'create:portable_storage_interface': 2,
+      'create:andesite_funnel': 4,
+      'create:contraption_controls': 1
     },
     apply: {
       'create:mechanical_press': '#c:storage_blocks/iron',
@@ -53,7 +58,10 @@ const CONVERSIONS = {
   'sbw:copper_machine': {
     cut: {
       'create:fluid_pipe': 32,
-      'create:fluid_tank': 8
+      'create:fluid_tank': 8,
+      'create:portable_fluid_interface': 2,
+      'create:smart_fluid_pipe': 2,
+      'create:hose_pulley': 1
     },
     apply: {
       'create:mechanical_pump': ['create:cogwheel', 2],
@@ -64,7 +72,9 @@ const CONVERSIONS = {
   'sbw:locomotive_machine': {
     cut: {
       'create:track_station': 2,
-      'simulated:iron_handle': 4
+      'simulated:iron_handle': 4,
+      'create:track_signal': 4,
+      'create:track_observer': 2
     },
     apply: {
       'create:controls': 'minecraft:lever',

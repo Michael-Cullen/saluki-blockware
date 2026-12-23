@@ -3,7 +3,7 @@
 1. Every gated item is made only by cutting its machine or applying one part to it,
    and no two parts of a machine overlap.
 2. All three machines, and everything they unlock, can be reached from raw
-   materials with no loop, and the first Andesite Machine needs no Create machine.
+   materials with no loop, and the first Andesite Machine needs no gated item.
 3. The Extruder makes only the five agreed outputs, and rubber and obsidian have one route.
 """
 import json
@@ -16,10 +16,14 @@ GATED = {
     A: '''create:mechanical_press create:mechanical_mixer create:mechanical_saw create:mechanical_drill
           create:encased_fan create:deployer create:millstone create:crushing_wheel
           create_mechanical_extruder:mechanical_extruder industrialforegoing:fluid_extractor
-          industrialforegoing:pitiful_generator ae2:charger ae2:meteorite_compass''',
-    C: 'create:fluid_pipe create:mechanical_pump create:fluid_tank create:spout create:item_drain',
+          industrialforegoing:pitiful_generator ae2:charger ae2:meteorite_compass
+          create:mechanical_harvester create:mechanical_plough create:portable_storage_interface
+          create:andesite_funnel create:contraption_controls''',
+    C: '''create:fluid_pipe create:mechanical_pump create:fluid_tank create:spout create:item_drain
+          create:portable_fluid_interface create:smart_fluid_pipe create:hose_pulley''',
     L: '''create:track_station create:controls simulated:physics_assembler simulated:iron_handle
-          simulated:steering_wheel simulated:swivel_bearing simulated:torsion_spring''',
+          simulated:steering_wheel simulated:swivel_bearing simulated:torsion_spring
+          create:track_signal create:track_observer''',
 }
 HANDLES = set(tags['simulated:handle_variants']) | {'simulated:iron_handle'}
 # Found or gathered in the Overworld with no Nether trip. Brass and quartz are deliberately absent.
@@ -111,21 +115,29 @@ for machine, items in GATED.items():
 print('gated items checked:', sum(len(v.split()) for v in GATED.values()))
 
 # ---- 2. reachability, one round at a time, so a loop simply never resolves
-have, fluids, how, level = set(RAW), set(RAW_FLUIDS), {}, 0
 usable = [(k, r, needs(r)) for k, r in recipes.items() if r['type'] in STATION]
-while True:
-    level += 1
-    new = {}
-    for k, r, need in usable:
-        if all((ok & (have if kind == 'item' else fluids)) for kind, ok in need):
-            for o in outputs(r) - have:
-                new.setdefault(o, k)
-    if 'industrialforegoing:fluid_extractor' in have:
-        fluids.add('industrialforegoing:latex')
-    if not new:
-        break
-    have |= new.keys()
-    how.update({o: (level, k) for o, k in new.items()})
+
+
+def reach(banned=frozenset()):
+    have, fluids, how, level = set(RAW), set(RAW_FLUIDS), {}, 0
+    while True:
+        level += 1
+        new = {}
+        for k, r, need in usable:
+            if all((ok & (have if kind == 'item' else fluids)) for kind, ok in need):
+                for o in outputs(r) - have - banned:
+                    new.setdefault(o, k)
+        if 'industrialforegoing:fluid_extractor' in have:
+            fluids.add('industrialforegoing:latex')
+        if not new:
+            return have, fluids, how
+        have |= new.keys()
+        how.update({o: (level, k) for o, k in new.items()})
+
+
+if A not in reach({i for v in GATED.values() for i in v.split()})[0]:
+    problems.append(f'loop: the first {A} needs an item that only a machine can make')
+have, fluids, how = reach()
 targets = [A, C, L] + [i for v in GATED.values() for i in v.split()]
 targets += ['sbw:axial_mechanism', 'sbw:hydraulic_mechanism', 'sbw:hardened_mechanism']
 for t in targets:
