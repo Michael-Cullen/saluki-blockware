@@ -10,7 +10,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
-hash = "8990b72b9609836f8b2a67346ff827ac5ef5271c4b86852359ac8058e36019ac"
+hash = "dc9ced152f571835855f6dfa7a4388444e5879ffcb65ed08474f917810591ebd"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -18,7 +18,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b76cc78c6aef88f898532ec432e95b8ae8c16340e66bf350062de31313b7819f"
+hash = "c166af7861ceebb725992628c913ff28f4a8df8c4657f2f879e2516e84c59775"
 
 [[files]]
 file = "config/immersiveoverlays.json"

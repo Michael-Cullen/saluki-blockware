@@ -10,7 +10,7 @@ dump.json comes from docs/checks/chapter-1/dump.js, quests.json from dump_quests
    the main path, so their items count as soon as the help quest itself could be started.
 4. The main path has its agreed shape, and no quest or dependency line covers another quest.
 5. The simulated playthroughs finished: in order, by a player who is far ahead, with the four
-   finds in every order, and without ever touching Welcome or the machinery help.
+   finds in every order, and without ever touching Welcome, the machinery help or the other branch.
 """
 import json
 import math
@@ -209,9 +209,12 @@ LINES = {
                          ['create:mechanical_mixer', 'create:basin']),
     'Mixed Andesite Alloy': (['sbw:mixing/andesite_alloy'], []),
     'The Axial Line': (['sbw:sequenced_assembly/axial_mechanism'], ['create:belt_connector']),
-    'The Hydraulic Line': (['sbw:compacting/rubber_sheet', 'sbw:sequenced_assembly/hydraulic_mechanism'],
-                           ['create:belt_connector', 'create:fluid_pipe', 'create:mechanical_pump']),
-    'Deepslate to Magma': (['sbw:blasting/magma_block'], []),
+    'Rubber Line': (['sbw:compacting/rubber_sheet'], ['create:fluid_pipe', 'create:mechanical_pump']),
+    'The Hydraulic Line': (['sbw:sequenced_assembly/hydraulic_mechanism'], ['create:belt_connector']),
+    'Extruded Deepslate': (['sbw:extruding/deepslate'], []),
+    'Fresh Magma': (['sbw:blasting/magma_block'], []),
+    'Washed Obsidian': (['create:splashing/magma_block'], []),
+    'The Hardened Line': (['sbw:sequenced_assembly/hardened_mechanism'], ['create:belt_connector']),
     'Welcome': ([], []),
 }
 
@@ -278,7 +281,7 @@ for i in quests:
     for item in asked(i, False) - RAW:
         own_quest.setdefault(item, set()).add(i)
 HELP = {'First Power', 'Put It to Work', 'Mechanical Press', 'Mechanical Mixer', 'Deployer', 'Encased Fan',
-        'Mechanical Extruder'}
+        'Mechanical Extruder', 'Pipes, Pump and Tank'}
 help_ids = {i for i in quests if title[i] in HELP}
 
 
@@ -320,19 +323,33 @@ SHAPE = {
     **{g: {'Andesite Machine'} for g in GOALS},
     'Algal Brick Line': {'Kelp Farm', 'Endless Clay'}, 'Mixed Andesite Alloy': {'Algal Brick Line', 'Endless Andesite'},
     'The Axial Line': {'Mixed Andesite Alloy', 'Tree Farm and Slabs'},
+    'Fluid Extractor': {'Andesite Machine'}, 'A Bucket of Latex': {'Fluid Extractor'}, 'Rubber': {'A Bucket of Latex'},
+    'Hydraulic Mechanism': {'Rubber'}, 'Copper Machine': {'Hydraulic Mechanism'}, 'Rubber Line': {'Copper Machine'},
+    'The Hydraulic Line': {'Rubber Line', 'The Axial Line'},
+    'A Magma Block': {'Andesite Machine'}, 'Extruded Deepslate': {'A Magma Block'}, 'Fresh Magma': {'Extruded Deepslate'},
+    'Washed Obsidian': {'Fresh Magma'}, 'Hardened Mechanism': {'Washed Obsidian'}, 'Train Casing': {'Washed Obsidian'},
+    'Locomotive Machine': {'Hardened Mechanism', 'Train Casing'},
+    'The Hardened Line': {'Washed Obsidian', 'The Axial Line'},
+    'Looking Ahead': {'The Axial Line'},  # the way to chapter 2 needs neither branch
 }
 by_title = {t: i for i, t in title.items()}
 for t, want in SHAPE.items():
     got = {title.get(d, d) for d in quests[by_title[t]].get('dependencies', [])} if t in by_title else None
     if got != want:
         problems.append(f'{t} should depend on {sorted(want)}, not {got}')
-for t in GOALS | {'Algal Brick Line', 'Mixed Andesite Alloy', 'The Axial Line'}:
+LINE_QUESTS = {'Algal Brick Line', 'Mixed Andesite Alloy', 'The Axial Line', 'Rubber Line', 'The Hydraulic Line',
+               'Extruded Deepslate', 'Fresh Magma', 'Washed Obsidian', 'The Hardened Line'}
+for t in GOALS | LINE_QUESTS:
     required = {x['type'] for x in quests.get(by_title.get(t), {}).get('tasks', []) if not x.get('optional_task')}
     if 'checkmark' not in required or not required & {'item', 'advancement'}:
         problems.append(f'{t} needs both a sample and a build checkmark')
-if by_title.get('Andesite Machine') and [(r['item']['id'], r.get('count')) for r in quests[by_title['Andesite Machine']]['rewards']] \
-        != [('sbw:axial_mechanism', 16)]:
-    problems.append('the Andesite Machine should give 16 Axial Mechanisms')
+for t in ('Welcome', 'Pipes, Pump and Tank', 'Rails or Sky'):
+    if t not in by_title or not quests[by_title[t]].get('optional'):
+        problems.append(f'{t} should be optional')
+for t, prize in {'Andesite Machine': 'axial', 'Copper Machine': 'hydraulic', 'Locomotive Machine': 'hardened'}.items():
+    if [(r['item']['id'], r.get('count')) for r in quests.get(by_title.get(t), {}).get('rewards', [])] \
+            != [(f'sbw:{prize}_mechanism', 16)]:
+        problems.append(f'the {t} should give 16 {prize} mechanisms')
 
 spot = {i: (q['x'], q['y'], q.get('size', 1) / 2) for i, q in quests.items()}
 for i, (x, y, r) in spot.items():
@@ -351,11 +368,12 @@ for i, (x, y, r) in spot.items():
 # ---- 5. simulated playthroughs
 if len(live['find_orders']) != 24 or not all(live['find_orders'].values()):
     problems.append('the first quests do not work in every order: ' + str(live['find_orders']))
-for run in ('in_order', 'ahead', 'main_path'):
+for run in ('in_order', 'ahead', 'main_path', 'copper_path', 'locomotive_path'):
     if live[run]['stuck']:
         problems.append(f'playthrough {run}: never finished ' + ', '.join(title.get(i, i) for i in live[run]['stuck']))
-if live['in_order']['waiting_when_done']:
-    problems.append('playthrough in_order: not finished on time ' + str(live['in_order']['waiting_when_done']))
+for run in ('in_order', 'main_path', 'copper_path', 'locomotive_path'):
+    if live[run]['waiting_when_done']:
+        problems.append(f'playthrough {run}: not finished on time ' + str(live[run]['waiting_when_done']))
 
 print(f'{len(quests)} quests, {len(seen)} ids, {len(lang)} texts, {len(own_quest)} items with a quest of their own')
 print('\n'.join(['PROBLEMS:'] + problems) if problems else 'PASS')

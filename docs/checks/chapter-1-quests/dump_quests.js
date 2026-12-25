@@ -84,6 +84,15 @@ function sbwQuests() {
     'Axial Mechanism', 'Andesite Casing', 'Andesite Machine', 'Kelp Farm', 'Endless Andesite', 'Endless Clay',
     'Tree Farm and Slabs', 'Algal Brick Line', 'Mixed Andesite Alloy', 'The Axial Line'])
   root.add('main_path', play(path, path))
+  // Each branch alone: up to its machine before the Axial line exists, then its own lines at the end.
+  const branch = (start, end) => {
+    const run = path.slice(0, 10).concat(named(start), path.slice(10), named(end))
+    return play(run, run)
+  }
+  root.add('copper_path', branch(['Fluid Extractor', 'A Bucket of Latex', 'Rubber', 'Hydraulic Mechanism',
+    'Copper Machine', 'Rubber Line'], ['The Hydraulic Line']))
+  root.add('locomotive_path', branch(['A Magma Block', 'Extruded Deepslate', 'Fresh Magma', 'Washed Obsidian',
+    'Hardened Mechanism', 'Train Casing', 'Locomotive Machine'], ['The Hardened Line']))
 
   // The four finds in all 24 orders: each finishes by itself, and the alloy follows.
   const orders = new JsonObject()

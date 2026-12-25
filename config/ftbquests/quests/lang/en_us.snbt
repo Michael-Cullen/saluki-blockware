@@ -164,9 +164,9 @@
 	]
 	quest.1150AC0B6C4C3F0F.title: "A Bucket of Latex"
 	quest.11601783D8C20E68.quest_desc: [
-		"Put a basin under your Mechanical Press and pour the latex into it. The press squeezes it into rubber sheets, eight to a bucket."
+		"Put a basin under a Mechanical Press and pour the latex into it. The press squeezes it into rubber sheets, eight to a bucket."
 		""
-		"Remember the empty block between the press and the basin."
+		"Leave one empty block between the press and the basin. If you don't have a press yet, the machinery quests show how to make one."
 	]
 	quest.11601783D8C20E68.title: "Rubber"
 	quest.117007D2AD127283.quest_desc: [
@@ -182,15 +182,21 @@
 	]
 	quest.11803F6A1188A447.title: "Copper Machine"
 	quest.1190BAE3A5E7E763.quest_desc: [
-		"Now your latex can move itself. Cut one Copper Machine into pipes and another into tanks, and apply a small cogwheel to a third for a pair of pumps."
+		"Optional help for moving latex: cut one Copper Machine into pipes, and apply a small cogwheel to another for a pair of pumps. You can cut a third into tanks, but you don't need them yet."
 		""
-		"A pump only pushes the way its arrow points, and it needs power to work. If nothing flows, check the arrow first."
+		"A pump only pushes the way its arrow points, and it needs power to work. Fluids come up again when you reach brass, so this is good practice."
 	]
 	quest.1190BAE3A5E7E763.title: "Pipes, Pump and Tank"
-	quest.11A0312FFF0243E7.quest_desc: [
-		"Pipe the latex to a basin under a press, then use the rubber on an assembly line. Axial Mechanisms go down the belt past two deployers holding rubber, then under a second press."
+	quest.119809E2C797C225.quest_desc: [
+		"Time to put the bucket away. Pump latex from your Fluid Extractors through pipes into a basin under a press, and take the rubber out with a funnel or a chute."
 		""
-		"Extractors are slow, so put several on one tree and join them with pipes. The press at the end is easy to forget, and nothing comes out finished without it."
+		"Extractors are slow, so run several. They also use up their logs, so swap in fresh ones by hand or have a deployer place them from your tree farm."
+	]
+	quest.119809E2C797C225.title: "Rubber Line"
+	quest.11A0312FFF0243E7.quest_desc: [
+		"Send Axial Mechanisms straight from your Axial line past two deployers holding rubber, then under a press. Your rubber line keeps the deployers stocked."
+		""
+		"The press at the end is easy to forget, and nothing comes out finished without it."
 	]
 	quest.11A0312FFF0243E7.title: "The Hydraulic Line"
 	quest.11B025D34346B166.quest_desc: [
@@ -199,28 +205,28 @@
 		"One is enough, because the next steps make more. Sneak if you have to walk on it, or it will burn your feet."
 	]
 	quest.11B025D34346B166.title: "A Magma Block"
-	quest.11C075416C8A9CEF.quest_desc: [
-		"Put your magma block under an Extruder, with water on one side and lava on the other. It makes deepslate, and the magma block isn't used up."
+	quest.11C1BEE8CA9B2635.quest_desc: [
+		"Put your magma block under an Extruder, with water on one side and lava on the other. It makes deepslate for as long as it turns, and nothing gets used up."
 		""
-		"Without magma underneath you get nothing at all. Keep the water and lava from flowing into each other, or you'll end up with cobblestone in the way."
+		"Take the deepslate out with a chute or a funnel so the Extruder doesn't fill up. Keep the water and lava from flowing into each other, or you'll end up with cobblestone in the way."
 	]
-	quest.11C075416C8A9CEF.title: "Extruded Deepslate"
-	quest.11D0BA3BD6110D68.quest_desc: [
-		"Smelt deepslate in a blast furnace and it becomes a magma block. A fan blowing through lava does the same job and needs no fuel."
+	quest.11C1BEE8CA9B2635.title: "Extruded Deepslate"
+	quest.11D134ACCE5EA26A.quest_desc: [
+		"Feed the deepslate into a blast furnace and it comes out as fresh magma blocks. A fan blowing through lava does the same job and needs no fuel."
 		""
 		"An ordinary furnace won't work. It has to be plain deepslate too, not the cobbled kind you get from mining."
 	]
-	quest.11D0BA3BD6110D68.title: "Deepslate to Magma"
-	quest.11E061EDE84B0FFD.quest_desc: [
-		"Drop your magma blocks in front of a fan that's blowing through water, and they cool into obsidian. This is the way to make obsidian without a pickaxe or a pool of lava."
+	quest.11D134ACCE5EA26A.title: "Fresh Magma"
+	quest.11E1D010782EEB77.quest_desc: [
+		"Carry the magma blocks past a fan that's blowing through water, and they cool into obsidian. On a belt or a depot the whole chain can run by itself."
 		""
 		"You need seventeen for your first Locomotive Machine: two for each mechanism and one for the casing."
 	]
-	quest.11E061EDE84B0FFD.title: "Washed Obsidian"
+	quest.11E1D010782EEB77.title: "Washed Obsidian"
 	quest.11F016859E27C522.quest_desc: [
 		"Craft two obsidian onto an Axial Mechanism. This is the mechanism for trains and for things that fly."
 		""
-		"It has an assembly line too: two deployers holding obsidian, then a press. It's well worth building if you're planning a railway."
+		"It uses up the Axial Mechanism, so keep eight aside for your first Locomotive Machine."
 	]
 	quest.11F016859E27C522.title: "Hardened Mechanism"
 	quest.1200AAEBCA187123.quest_desc: [
@@ -229,6 +235,12 @@
 		"Use the plain casing for this, not an Andesite Machine. They're easy to mix up in a full chest."
 	]
 	quest.1200AAEBCA187123.title: "Train Casing"
+	quest.1208B4563CDC8ECD.quest_desc: [
+		"Send Axial Mechanisms straight from your Axial line past two deployers holding obsidian, then under a press. It's the same layout as the Hydraulic line, with obsidian instead of rubber."
+		""
+		"Each mechanism takes two obsidian, so this line only runs as fast as your washing does."
+	]
+	quest.1208B4563CDC8ECD.title: "The Hardened Line"
 	quest.121089F10FABA5E9.quest_desc: [
 		"Put eight Hardened Mechanisms around the train casing. That's the third and last machine of this chapter."
 		""
@@ -236,7 +248,7 @@
 	]
 	quest.121089F10FABA5E9.title: "Locomotive Machine"
 	quest.122070838275054C.quest_desc: [
-		"Make any one of these to finish the branch. The station, controls, signal and observer are for railways, and the rest are Aeronautics parts for building things that move and fly."
+		"This one's optional: make any one of these to put your Locomotive Machine to use. The station, controls, signal and observer are for railways, and the rest are Aeronautics parts for building things that move and fly."
 		""
 		"You don't have to choose for good, since another machine gets you the other kind. Each part you apply gives a different result, so look it up in EMI before you use it."
 	]
@@ -257,6 +269,10 @@
 	task.111816373DBD9B5B.title: "My line makes algal bricks"
 	task.1120221B747CC62A.title: "My mixer makes andesite alloy"
 	task.1130FCC26803B869.title: "My line makes Axial Mechanisms"
+	task.119875A9F9CF3AF5.title: "Latex reaches my press by itself and becomes rubber"
 	task.11A07F0144B14F7B.title: "My line makes Hydraulic Mechanisms"
-	task.11D001D71A64EC02.title: "I've blasted deepslate into magma"
+	task.11C15B68D417AE8A.title: "My Extruder is making deepslate"
+	task.11D1A1A0B2976DEE.title: "My setup turns deepslate into magma blocks"
+	task.11E10881FC867F83.title: "My setup washes magma blocks into obsidian"
+	task.12080405E37F23BC.title: "My line makes Hardened Mechanisms"
 }
