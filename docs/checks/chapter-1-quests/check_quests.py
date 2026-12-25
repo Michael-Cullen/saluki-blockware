@@ -6,10 +6,14 @@ dump.json comes from docs/checks/chapter-1/dump.js, quests.json from dump_quests
 
 1. Every item, icon, dependency and text key resolves, and the server loaded the same book.
 2. No dependency loops, nothing consumed, item tasks ask for one.
-3. Every quest can be done using only what earlier quests unlock.
-4. The simulated playthroughs finished, both in order and by a player who is far ahead.
+3. Every quest can be done using only what earlier quests unlock. Machinery help quests sit off
+   the main path, so their items count as soon as the help quest itself could be started.
+4. The main path has its agreed shape, and no quest or dependency line covers another quest.
+5. The simulated playthroughs finished: in order, by a player who is far ahead, with the four
+   finds in every order, and without ever touching Welcome or the machinery help.
 """
 import json
+import math
 import os
 import re
 import sys
@@ -71,6 +75,9 @@ quests = {q['id']: q for c in chapters for q in c['quests']}
 items = set(live['items'])
 title = {i: lang.get(f'quest.{i}.title', i) for i in quests}
 
+# Samples where any item in a tag will do. FTB Quests can't ask for a tag, so a hidden advancement does.
+SAMPLES = {'sbw:quests/any_log': 'minecraft:logs', 'sbw:quests/any_wooden_slab': 'minecraft:wooden_slabs'}
+
 # ---- 1. everything resolves
 seen, wanted_text = set(), set()
 
@@ -116,6 +123,11 @@ for i, q in quests.items():
             check_item(t['item']['id'], title[i])
             if t.get('count', 1) != 1 or t.get('consume_items'):
                 problems.append(f'{title[i]}: asks for a stack, or uses the item up')
+        elif t['type'] == 'advancement':
+            check_item(t['icon']['id'], title[i])
+            check_text(f'task.{t["id"]}.title')
+            if t['advancement'] not in SAMPLES:
+                problems.append(f'{title[i]}: unknown advancement {t["advancement"]}')
         elif t['type'] == 'checkmark':
             check_text(f'task.{t["id"]}.title')
         else:
@@ -142,6 +154,11 @@ for i, l in live['quests'].items():
         problems.append(f'server disagrees about {title[i]}: {mine} / {theirs}')
     if any(t.get('consumes') for t in l['tasks']):
         problems.append(f'{title[i]} uses items up')
+
+for a, tag in SAMPLES.items():
+    missed = set(tags[tag]) - set(live['samples'].get(a, []))
+    if missed:
+        problems.append(f'{a} ignores {sorted(missed)}')
 
 # ---- 2. no loops
 ancestors = {}
@@ -175,17 +192,21 @@ STATION = {  # what a recipe type needs before it can run; types not listed are 
     'create:pressing': ['create:mechanical_press'], 'create:compacting': ['create:mechanical_press', 'create:basin'],
     'create:mixing': ['create:mechanical_mixer', 'create:basin'], 'create:splashing': ['create:encased_fan'],
     'create:deploying': ['create:deployer'], 'create:crushing': ['create:crushing_wheel'],
-    'create:cutting': ['create:mechanical_saw'],
+    'create:cutting': ['create:mechanical_saw'], 'create:milling': ['create:millstone'],
     'create_mechanical_extruder:extruding': ['create_mechanical_extruder:mechanical_extruder'],
     'create:sequenced_assembly': [],
 }
 # What each checkmark claims you've built: recipes that must run, and items it needs.
 LINES = {
-    'Tree Farm and Slabs': (['create:cutting/runtime_generated/compat/minecraft/oak_planks_to_oak_slab'],
+    'Tree Farm and Slabs': (['create:cutting/runtime_generated/compat/minecraft/oak_log_to_stripped_oak_log',
+                             'create:cutting/runtime_generated/compat/minecraft/stripped_oak_log_to_oak_planks',
+                             'create:cutting/runtime_generated/compat/minecraft/oak_planks_to_oak_slab'],
                             ['create:mechanical_bearing']),
     'Kelp Farm': ([], ['create:mechanical_harvester', 'create:mechanical_bearing']),
     'Endless Andesite': (['sbw:extruding/andesite'], []),
-    'Sand and Clay': (['sbw:extruding/sand', 'sbw:extruding/clay'], []),
+    'Endless Clay': (['sbw:extruding/clay', 'create:milling/clay', 'sbw:extruding/sand'], []),
+    'Algal Brick Line': (['architects_palette:algal_blend', 'architects_palette:smelting/algal_brick_from_algal_blend_smelting'],
+                         ['create:mechanical_mixer', 'create:basin']),
     'Mixed Andesite Alloy': (['sbw:mixing/andesite_alloy'], []),
     'The Axial Line': (['sbw:sequenced_assembly/axial_mechanism'], ['create:belt_connector']),
     'The Hydraulic Line': (['sbw:compacting/rubber_sheet', 'sbw:sequenced_assembly/hydraulic_mechanism'],
@@ -256,8 +277,21 @@ own_quest = {}
 for i in quests:
     for item in asked(i, False) - RAW:
         own_quest.setdefault(item, set()).add(i)
+HELP = {'First Power', 'Put It to Work', 'Mechanical Press', 'Mechanical Mixer', 'Deployer', 'Encased Fan',
+        'Mechanical Extruder'}
+help_ids = {i for i in quests if title[i] in HELP}
+
+
+def with_help(done):
+    while True:
+        more = {h for h in help_ids - done if set(quests[h].get('dependencies', [])) <= done}
+        if not more:
+            return done
+        done = done | more
+
+
 for i in quests:
-    done = ancestors.get(i, set()) | {i}
+    done = with_help(ancestors.get(i, set()) | {i})
     have = reachable({item for item, where in own_quest.items() if not where & done})
     for item in asked(i, False) - have:
         problems.append(f'{title[i]}: {item} needs something from a later quest')
@@ -275,8 +309,49 @@ for i in quests:
                 problems.append(f'{title[i]}: {k} cannot run yet')
         problems += [f'{title[i]}: {item} cannot be made yet' for item in extra if item not in have]
 
-# ---- 4. simulated playthroughs
-for run in ('in_order', 'ahead'):
+# ---- 4. the agreed shape, and a readable layout
+FINDS = {'Find Wood', 'Find Kelp', 'Find Clay', 'Find Andesite'}
+GOALS = {'Tree Farm and Slabs', 'Kelp Farm', 'Endless Clay', 'Endless Andesite'}
+SHAPE = {
+    **{f: set() for f in FINDS}, 'Welcome': set(),
+    'Algal Brick': {'Find Kelp', 'Find Clay'}, 'Andesite Alloy': {'Algal Brick', 'Find Andesite'},
+    'A Saw': {'Find Wood'}, 'Axial Mechanism': {'A Saw', 'Andesite Alloy'},
+    'Andesite Casing': {'Find Wood', 'Andesite Alloy'}, 'Andesite Machine': {'Axial Mechanism', 'Andesite Casing'},
+    **{g: {'Andesite Machine'} for g in GOALS},
+    'Algal Brick Line': {'Kelp Farm', 'Endless Clay'}, 'Mixed Andesite Alloy': {'Algal Brick Line', 'Endless Andesite'},
+    'The Axial Line': {'Mixed Andesite Alloy', 'Tree Farm and Slabs'},
+}
+by_title = {t: i for i, t in title.items()}
+for t, want in SHAPE.items():
+    got = {title.get(d, d) for d in quests[by_title[t]].get('dependencies', [])} if t in by_title else None
+    if got != want:
+        problems.append(f'{t} should depend on {sorted(want)}, not {got}')
+for t in GOALS | {'Algal Brick Line', 'Mixed Andesite Alloy', 'The Axial Line'}:
+    required = {x['type'] for x in quests.get(by_title.get(t), {}).get('tasks', []) if not x.get('optional_task')}
+    if 'checkmark' not in required or not required & {'item', 'advancement'}:
+        problems.append(f'{t} needs both a sample and a build checkmark')
+if by_title.get('Andesite Machine') and [(r['item']['id'], r.get('count')) for r in quests[by_title['Andesite Machine']]['rewards']] \
+        != [('sbw:axial_mechanism', 16)]:
+    problems.append('the Andesite Machine should give 16 Axial Mechanisms')
+
+spot = {i: (q['x'], q['y'], q.get('size', 1) / 2) for i, q in quests.items()}
+for i, (x, y, r) in spot.items():
+    for j, (x2, y2, r2) in spot.items():
+        if i < j and math.hypot(x - x2, y - y2) < r + r2:
+            problems.append(f'{title[i]} overlaps {title[j]}')
+    for d in quests[i].get('dependencies', []):
+        ax, ay, _ = spot.get(d, (x, y, 0))
+        length = (x - ax) ** 2 + (y - ay) ** 2 or 1
+        for j, (px, py, r2) in spot.items():
+            if j not in (i, d):
+                f = max(0, min(1, ((px - ax) * (x - ax) + (py - ay) * (y - ay)) / length))
+                if math.hypot(px - ax - f * (x - ax), py - ay - f * (y - ay)) < r2:
+                    problems.append(f'the line from {title.get(d, d)} to {title[i]} runs through {title[j]}')
+
+# ---- 5. simulated playthroughs
+if len(live['find_orders']) != 24 or not all(live['find_orders'].values()):
+    problems.append('the first quests do not work in every order: ' + str(live['find_orders']))
+for run in ('in_order', 'ahead', 'main_path'):
     if live[run]['stuck']:
         problems.append(f'playthrough {run}: never finished ' + ', '.join(title.get(i, i) for i in live[run]['stuck']))
 if live['in_order']['waiting_when_done']:

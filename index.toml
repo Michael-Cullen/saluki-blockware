@@ -10,7 +10,7 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
-hash = "b9641191a535cec0a299de428bf8b98e0a8fb37aef0bfa89ce4b97e71b97c725"
+hash = "8990b72b9609836f8b2a67346ff827ac5ef5271c4b86852359ac8058e36019ac"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -18,7 +18,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2a26915f782ee070bff786da65cbc97024fa923386099c9d154aa738d7b8c053"
+hash = "b76cc78c6aef88f898532ec432e95b8ae8c16340e66bf350062de31313b7819f"
 
 [[files]]
 file = "config/immersiveoverlays.json"
@@ -63,6 +63,14 @@ hash = "2b8255852d4d94999cd11b5aadfee8c99fd71e6626977e0245cd6d4d7ac826f5"
 [[files]]
 file = "kubejs/assets/sbw/textures/item/incomplete_hydraulic_mechanism.png"
 hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
+
+[[files]]
+file = "kubejs/data/sbw/advancement/quests/any_log.json"
+hash = "71d398f739c2255e96b7b4f252fd35efa86bb952da2151084e21cfa07935a058"
+
+[[files]]
+file = "kubejs/data/sbw/advancement/quests/any_wooden_slab.json"
+hash = "379a7f2f89520c1efaf24ecd446fe9852e1da243acc3863a792af73046dc795a"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"

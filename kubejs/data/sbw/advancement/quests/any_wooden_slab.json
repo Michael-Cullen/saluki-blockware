@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": "#minecraft:wooden_slabs" }] }
+    }
+  }
+}

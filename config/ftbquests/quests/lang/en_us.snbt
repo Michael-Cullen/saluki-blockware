@@ -7,10 +7,38 @@
 		"This book tells you what to make and why, and EMI has the recipes. Click an item in a quest to see its recipe, or point at any item and press R for its recipe or U for what it's used in."
 	]
 	quest.10101FBBE8B4BBF6.title: "Welcome"
-	quest.10207FF1F0D7CE9E.quest_desc: [
-		"Gather clay, kelp and andesite. Clay balls and kelp make algal blend, which you smelt into algal bricks, and the bricks go with andesite to make andesite alloy."
+	quest.101191620C3A74A9.quest_desc: [
+		"Pick up any log. Wood becomes planks for your first mechanisms and the casing for your first machine, and later a tree farm feeds slabs to your assembly line."
+		""
+		"Start with whichever of the four finds is closest, because the order doesn't matter."
+	]
+	quest.101191620C3A74A9.title: "Find Wood"
+	quest.1012DD8EE6F8032E.quest_desc: [
+		"Pick up some kelp: with clay it makes algal blend, which smelts into algal bricks for andesite alloy."
 		""
 		"Coral but no kelp? Sail beyond the reef. Shallow water is fine."
+	]
+	quest.1012DD8EE6F8032E.title: "Find Kelp"
+	quest.10131693132CBA36.quest_desc: [
+		"Dig up some clay for its clay balls. With kelp they make algal blend, which smelts into algal bricks for andesite alloy."
+		""
+		"Look on the bottom of rivers, lakes and swamps."
+	]
+	quest.10131693132CBA36.title: "Find Clay"
+	quest.10147549E5615F3C.quest_desc: [
+		"Mine some andesite, the speckled grey stone. It joins algal bricks to make andesite alloy, which goes into nearly everything in this chapter."
+		""
+		"You'll need a pickaxe, and caves and hillsides are good places to look."
+	]
+	quest.10147549E5615F3C.title: "Find Andesite"
+	quest.101575F61E55CEE3.quest_desc: [
+		"Craft clay balls and kelp into algal blend, then smelt the blend into algal bricks. An ordinary furnace is all you need."
+		""
+		"Bricks are half of every batch of andesite alloy, so smelt plenty."
+	]
+	quest.101575F61E55CEE3.title: "Algal Brick"
+	quest.10207FF1F0D7CE9E.quest_desc: [
+		"Craft algal bricks with andesite to make andesite alloy."
 		""
 		"Nearly everything in this chapter needs alloy, so bring home plenty. The usual iron and zinc nugget recipes are gone."
 	]
@@ -100,15 +128,21 @@
 	]
 	quest.1100B9B9AA501F4F.title: "Endless Andesite"
 	quest.1110C76E003DE36C.quest_desc: [
-		"Two more Extruder setups: water and sandstone make sand, and water and mud make clay for your algal blend. Use a water bottle on dirt to get mud."
+		"Water and mud in an Extruder make clay for your algal blend, and a millstone grinds each block into four clay balls. Use a water bottle on dirt to get mud."
 		""
-		"Both are slow on purpose, so build them early and let them run. The clay comes out as whole blocks, and a millstone grinds each one into four clay balls."
+		"It's slow on purpose, so build it early and let it run. Sand is optional: a second Extruder makes it from water and sandstone."
 	]
-	quest.1110C76E003DE36C.title: "Sand and Clay"
-	quest.11200F6C2D2E3751.quest_desc: [
-		"Bring it all together: clay balls and kelp make algal blend, a furnace or a lava fan makes the bricks, and a mixer over a basin turns bricks and andesite into alloy."
+	quest.1110C76E003DE36C.title: "Endless Clay"
+	quest.1118D075CD842F7F.quest_desc: [
+		"Bring your kelp and clay balls together. A mixer over a basin makes the algal blend, and a furnace or a lava fan smelts it into bricks."
 		""
-		"Every Axial Mechanism on the line takes two alloy, so this is the part worth building a bit bigger than you think you need. A mixer can make the algal blend for you as well."
+		"One clay ball and one kelp make two blend, so neither farm has to be huge."
+	]
+	quest.1118D075CD842F7F.title: "Algal Brick Line"
+	quest.11200F6C2D2E3751.quest_desc: [
+		"Send your algal bricks and andesite into a basin under a mixer, and it turns them into alloy. You get twice as much from each brick as you do by hand."
+		""
+		"Every Axial Mechanism on the line takes two alloy, so this is the part worth building a bit bigger than you think you need."
 	]
 	quest.11200F6C2D2E3751.title: "Mixed Andesite Alloy"
 	quest.1130DFE387116F7F.quest_desc: [
@@ -214,10 +248,13 @@
 	]
 	quest.123038DF2D790420.title: "Looking Ahead"
 	task.10103DBEA8DDB80F.title: "Got it"
+	task.1011E5287A167918.title: "Any log"
 	task.10E0610DEB13BFF8.title: "My tree farm makes slabs"
+	task.10E07CD24BFA13EC.title: "Any wooden slab"
 	task.10F05AA6E5ABE6A1.title: "My kelp farm runs by itself"
 	task.1100A7DB928AD2D5.title: "An Extruder is making andesite"
-	task.111042B7F43F0DB2.title: "Extruders are making sand and clay"
+	task.111042B7F43F0DB2.title: "My Extruder and millstone are making clay balls"
+	task.111816373DBD9B5B.title: "My line makes algal bricks"
 	task.1120221B747CC62A.title: "My mixer makes andesite alloy"
 	task.1130FCC26803B869.title: "My line makes Axial Mechanisms"
 	task.11A07F0144B14F7B.title: "My line makes Hydraulic Mechanisms"

@@ -16,33 +16,103 @@
 				id: "create:wrench"
 			}
 			id: "10101FBBE8B4BBF6"
+			optional: true
 			shape: "gear"
 			tasks: [{
 				id: "10103DBEA8DDB80F"
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: 4.5d
 		}
 		{
-			dependencies: ["10101FBBE8B4BBF6"]
+			icon: {
+				id: "minecraft:oak_log"
+			}
+			id: "101191620C3A74A9"
+			tasks: [{
+				advancement: "sbw:quests/any_log"
+				criterion: ""
+				icon: {
+					id: "minecraft:oak_log"
+				}
+				id: "1011E5287A167918"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -2.25d
+		}
+		{
+			icon: {
+				id: "minecraft:kelp"
+			}
+			id: "1012DD8EE6F8032E"
+			tasks: [{
+				id: "1012FC47EBD73A1D"
+				item: { count: 1, id: "minecraft:kelp" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "minecraft:clay_ball"
+			}
+			id: "10131693132CBA36"
+			tasks: [{
+				id: "1013F76B0958CBFC"
+				item: { count: 1, id: "minecraft:clay_ball" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			icon: {
+				id: "minecraft:andesite"
+			}
+			id: "10147549E5615F3C"
+			tasks: [{
+				id: "1014547F9F244DA4"
+				item: { count: 1, id: "minecraft:andesite" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"1012DD8EE6F8032E"
+				"10131693132CBA36"
+			]
+			icon: {
+				id: "architects_palette:algal_brick"
+			}
+			id: "101575F61E55CEE3"
+			tasks: [{
+				id: "1020D165D356A4FC"
+				item: { count: 1, id: "architects_palette:algal_brick" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"101575F61E55CEE3"
+				"10147549E5615F3C"
+			]
 			icon: {
 				id: "create:andesite_alloy"
 			}
 			id: "10207FF1F0D7CE9E"
-			tasks: [
-				{
-					id: "1020D165D356A4FC"
-					item: { count: 1, id: "architects_palette:algal_brick" }
-					type: "item"
-				}
-				{
-					id: "1020B836D9E9390B"
-					item: { count: 1, id: "create:andesite_alloy" }
-					type: "item"
-				}
-			]
-			x: 2.0d
+			tasks: [{
+				id: "1020B836D9E9390B"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 4.0d
 			y: 0.0d
 		}
 		{
@@ -71,11 +141,11 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: -2.25d
+			x: 4.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["10207FF1F0D7CE9E"]
+			dependencies: ["101191620C3A74A9"]
 			icon: {
 				id: "cb_microblock:stone_saw"
 			}
@@ -101,10 +171,13 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
-			dependencies: ["10402C03838C2640"]
+			dependencies: [
+				"10402C03838C2640"
+				"10207FF1F0D7CE9E"
+			]
 			icon: {
 				id: "sbw:axial_mechanism"
 			}
@@ -114,11 +187,14 @@
 				item: { count: 1, id: "sbw:axial_mechanism" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 0.0d
+			x: 6.0d
+			y: -0.75d
 		}
 		{
-			dependencies: ["10207FF1F0D7CE9E"]
+			dependencies: [
+				"101191620C3A74A9"
+				"10207FF1F0D7CE9E"
+			]
 			icon: {
 				id: "create:andesite_casing"
 			}
@@ -128,8 +204,8 @@
 				item: { count: 1, id: "create:andesite_casing" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 1.75d
+			x: 6.0d
+			y: -2.75d
 		}
 		{
 			dependencies: [
@@ -156,8 +232,8 @@
 				item: { count: 1, id: "sbw:andesite_machine" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 8.25d
+			y: -1.0d
 		}
 		{
 			dependencies: ["10708E3745EA866E"]
@@ -275,8 +351,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 8.25d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -292,8 +368,8 @@
 				item: { count: 1, id: "create:mechanical_press" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: 10.5d
+			y: 5.25d
 		}
 		{
 			dependencies: ["10902F08BCF4D611"]
@@ -306,8 +382,8 @@
 				item: { count: 1, id: "create:mechanical_mixer" }
 				type: "item"
 			}]
-			x: 15.5d
-			y: -0.5d
+			x: 13.0d
+			y: 5.25d
 		}
 		{
 			dependencies: ["1080C62A37A3FF84"]
@@ -320,8 +396,8 @@
 				item: { count: 1, id: "create:deployer" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: -3.5d
+			x: 13.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["10902F08BCF4D611"]
@@ -334,8 +410,8 @@
 				item: { count: 1, id: "create:encased_fan" }
 				type: "item"
 			}]
-			x: 11.0d
-			y: 6.75d
+			x: 9.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["1080C62A37A3FF84"]
@@ -348,24 +424,35 @@
 				item: { count: 1, id: "create_mechanical_extruder:mechanical_extruder" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 2.0d
+			x: 7.0d
+			y: 6.5d
 		}
 		{
-			dependencies: ["10902F08BCF4D611"]
+			dependencies: ["10708E3745EA866E"]
 			icon: {
 				id: "minecraft:oak_slab"
 			}
 			id: "10E00DDF8180EA8F"
-			tasks: [{
-				id: "10E0610DEB13BFF8"
-				type: "checkmark"
-			}]
-			x: 15.5d
-			y: -1.75d
+			tasks: [
+				{
+					advancement: "sbw:quests/any_wooden_slab"
+					criterion: ""
+					icon: {
+						id: "minecraft:oak_slab"
+					}
+					id: "10E07CD24BFA13EC"
+					type: "advancement"
+				}
+				{
+					id: "10E0610DEB13BFF8"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
 		}
 		{
-			dependencies: ["10902F08BCF4D611"]
+			dependencies: ["10708E3745EA866E"]
 			icon: {
 				id: "minecraft:kelp"
 			}
@@ -381,11 +468,11 @@
 					type: "checkmark"
 				}
 			]
-			x: 15.5d
-			y: 0.75d
+			x: 12.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["10D0E9C7789DBA3C"]
+			dependencies: ["10708E3745EA866E"]
 			icon: {
 				id: "minecraft:andesite"
 			}
@@ -401,57 +488,90 @@
 					type: "checkmark"
 				}
 			]
-			x: 15.5d
-			y: 2.0d
+			x: 12.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["10D0E9C7789DBA3C"]
+			dependencies: ["10708E3745EA866E"]
 			icon: {
 				id: "minecraft:clay"
 			}
 			id: "1110C76E003DE36C"
 			tasks: [
 				{
-					id: "1110A8AB1C624F80"
-					item: { count: 1, id: "minecraft:sand" }
+					id: "1110059E53E3B652"
+					item: { count: 1, id: "minecraft:clay" }
 					type: "item"
 				}
 				{
-					id: "1110059E53E3B652"
-					item: { count: 1, id: "minecraft:clay" }
+					id: "111074CB749D846A"
+					item: { count: 1, id: "minecraft:clay_ball" }
 					type: "item"
 				}
 				{
 					id: "111042B7F43F0DB2"
 					type: "checkmark"
 				}
+				{
+					id: "1110A8AB1C624F80"
+					item: { count: 1, id: "minecraft:sand" }
+					optional_task: true
+					type: "item"
+				}
 			]
-			x: 15.5d
-			y: 3.25d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
-				"10A014EA619A2471"
 				"10F03EC77B540B30"
-				"1100B9B9AA501F4F"
 				"1110C76E003DE36C"
+			]
+			icon: {
+				id: "architects_palette:algal_brick"
+			}
+			id: "1118D075CD842F7F"
+			tasks: [
+				{
+					id: "111894909205D799"
+					item: { count: 1, id: "architects_palette:algal_brick" }
+					type: "item"
+				}
+				{
+					id: "111816373DBD9B5B"
+					type: "checkmark"
+				}
+			]
+			x: 14.25d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1118D075CD842F7F"
+				"1100B9B9AA501F4F"
 			]
 			icon: {
 				id: "create:basin"
 			}
 			id: "11200F6C2D2E3751"
-			tasks: [{
-				id: "1120221B747CC62A"
-				type: "checkmark"
-			}]
-			x: 18.0d
-			y: 0.75d
+			tasks: [
+				{
+					id: "1120F800477C9012"
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					id: "1120221B747CC62A"
+					type: "checkmark"
+				}
+			]
+			x: 16.25d
+			y: -0.5d
 		}
 		{
 			dependencies: [
-				"10B0A854643C48DE"
-				"10E00DDF8180EA8F"
 				"11200F6C2D2E3751"
+				"10E00DDF8180EA8F"
 			]
 			icon: {
 				id: "sbw:axial_mechanism"
@@ -459,12 +579,19 @@
 			id: "1130DFE387116F7F"
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [{
-				id: "1130FCC26803B869"
-				type: "checkmark"
-			}]
-			x: 20.5d
-			y: -1.0d
+			tasks: [
+				{
+					id: "1130BEA6CB0FDE5F"
+					item: { count: 1, id: "sbw:axial_mechanism" }
+					type: "item"
+				}
+				{
+					id: "1130FCC26803B869"
+					type: "checkmark"
+				}
+			]
+			x: 18.75d
+			y: -2.0d
 		}
 		{
 			dependencies: ["1080C62A37A3FF84"]
@@ -477,8 +604,8 @@
 				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: -5.5d
+			x: 8.75d
+			y: 8.0d
 		}
 		{
 			dependencies: ["114059D9FB136567"]
@@ -491,8 +618,8 @@
 				item: { count: 1, id: "industrialforegoing:latex_bucket" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: -5.5d
+			x: 10.75d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -508,8 +635,8 @@
 				item: { count: 1, id: "tfmg:rubber_sheet" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: -5.5d
+			x: 12.75d
+			y: 8.0d
 		}
 		{
 			dependencies: ["11601783D8C20E68"]
@@ -522,8 +649,8 @@
 				item: { count: 1, id: "sbw:hydraulic_mechanism" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: -5.5d
+			x: 14.75d
+			y: 8.0d
 		}
 		{
 			dependencies: ["117007D2AD127283"]
@@ -547,8 +674,8 @@
 				item: { count: 1, id: "sbw:copper_machine" }
 				type: "item"
 			}]
-			x: 18.75d
-			y: -5.5d
+			x: 17.0d
+			y: 8.0d
 		}
 		{
 			dependencies: ["11803F6A1188A447"]
@@ -573,8 +700,8 @@
 					type: "item"
 				}
 			]
-			x: 21.25d
-			y: -5.5d
+			x: 19.5d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -589,8 +716,8 @@
 				id: "11A07F0144B14F7B"
 				type: "checkmark"
 			}]
-			x: 23.5d
-			y: -4.0d
+			x: 21.75d
+			y: 6.5d
 		}
 		{
 			dependencies: ["10D0E9C7789DBA3C"]
@@ -603,8 +730,8 @@
 				item: { count: 1, id: "minecraft:magma_block" }
 				type: "item"
 			}]
-			x: 13.0d
-			y: 5.5d
+			x: 7.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["11B025D34346B166"]
@@ -617,8 +744,8 @@
 				item: { count: 1, id: "minecraft:deepslate" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 5.5d
+			x: 9.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["11C075416C8A9CEF"]
@@ -630,8 +757,8 @@
 				id: "11D001D71A64EC02"
 				type: "checkmark"
 			}]
-			x: 16.75d
-			y: 5.5d
+			x: 10.75d
+			y: 11.0d
 		}
 		{
 			dependencies: [
@@ -647,8 +774,8 @@
 				item: { count: 1, id: "minecraft:obsidian" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 6.75d
+			x: 12.75d
+			y: 11.0d
 		}
 		{
 			dependencies: ["11E061EDE84B0FFD"]
@@ -661,8 +788,8 @@
 				item: { count: 1, id: "sbw:hardened_mechanism" }
 				type: "item"
 			}]
-			x: 20.5d
-			y: 6.0d
+			x: 14.75d
+			y: 10.25d
 		}
 		{
 			dependencies: ["11E061EDE84B0FFD"]
@@ -675,8 +802,8 @@
 				item: { count: 1, id: "create:railway_casing" }
 				type: "item"
 			}]
-			x: 20.5d
-			y: 7.5d
+			x: 14.75d
+			y: 11.75d
 		}
 		{
 			dependencies: [
@@ -703,8 +830,8 @@
 				item: { count: 1, id: "sbw:locomotive_machine" }
 				type: "item"
 			}]
-			x: 22.75d
-			y: 6.75d
+			x: 17.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["121089F10FABA5E9"]
@@ -768,8 +895,8 @@
 					type: "item"
 				}
 			]
-			x: 25.25d
-			y: 6.75d
+			x: 19.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["1130DFE387116F7F"]
@@ -789,8 +916,8 @@
 					type: "item"
 				}
 			]
-			x: 23.5d
-			y: -1.0d
+			x: 21.5d
+			y: -2.0d
 		}
 	]
 }

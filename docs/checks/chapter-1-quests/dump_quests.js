@@ -9,6 +9,7 @@ ServerEvents.commandRegistry(ev => ev.register(ev.commands.literal('sbwquests').
 function sbwQuests() {
   const JsonObject = Java.loadClass('com.google.gson.JsonObject')
   const JsonArray = Java.loadClass('com.google.gson.JsonArray')
+  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
   const UUID = Java.loadClass('java.util.UUID')
   const Items = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
   const file = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile').INSTANCE
@@ -57,7 +58,7 @@ function sbwQuests() {
 
   // Two playthroughs. "ahead" does every task before the first quest, then the first quest.
   // Quests with only optional tasks get just their last one, to prove any one is enough.
-  const play = order => {
+  const play = (order, mustFinish) => {
     const team = file.getOrCreateTeamData(UUID.randomUUID())
     const early = new JsonArray()
     order.forEach(quest => {
@@ -67,15 +68,44 @@ function sbwQuests() {
       if (!team.isCompleted(quest)) early.add(String(quest.getCodeString()))
     })
     const stuck = new JsonArray()
-    all.forEach(quest => { if (!team.isCompleted(quest)) stuck.add(String(quest.getCodeString())) })
+    ;(mustFinish || all).forEach(quest => { if (!team.isCompleted(quest)) stuck.add(String(quest.getCodeString())) })
     const o = new JsonObject()
     o.add('waiting_when_done', early)
     o.add('stuck', stuck)
     return o
   }
   const first = all.filter(q => !q.hasDependencies())
+  const named = names => names.map(n => all.find(q => String(q.getTitle().getString()) == n))
   root.add('in_order', play(all))
   root.add('ahead', play(all.filter(q => q.hasDependencies()).reverse().concat(first)))
+
+  // The main path alone, without Welcome or any machinery help. Only quests on it must finish.
+  const path = named(['Find Andesite', 'Find Clay', 'Find Kelp', 'Find Wood', 'Algal Brick', 'Andesite Alloy', 'A Saw',
+    'Axial Mechanism', 'Andesite Casing', 'Andesite Machine', 'Kelp Farm', 'Endless Andesite', 'Endless Clay',
+    'Tree Farm and Slabs', 'Algal Brick Line', 'Mixed Andesite Alloy', 'The Axial Line'])
+  root.add('main_path', play(path, path))
+
+  // The four finds in all 24 orders: each finishes by itself, and the alloy follows.
+  const orders = new JsonObject()
+  const permute = (left, done) => {
+    if (left.length) return left.forEach(q => permute(left.filter(o => o != q), done.concat([q])))
+    const run = play(done.concat(named(['Algal Brick', 'Andesite Alloy'])), done)
+    const ok = run.get('waiting_when_done').size() == 0 && run.get('stuck').size() == 0
+    orders.addProperty(done.map(q => String(q.getTitle().getString())).join(', '), ok)
+  }
+  permute(path.slice(0, 4), [])
+  root.add('find_orders', orders)
+
+  // What the hidden "any log" and "any slab" advancements really accept.
+  const samples = new JsonObject()
+  ;['any_log', 'any_wooden_slab'].forEach(name => {
+    const accepted = new JsonArray()
+    const holder = file.server.getAdvancements().get(ResourceLocation.parse('sbw:quests/' + name))
+    const rule = holder.value().criteria().get('has_item').triggerInstance().items().get(0)
+    Items.forEach(item => { if (rule.test(item.getDefaultInstance())) accepted.add(String(Items.getKey(item))) })
+    samples.add('sbw:quests/' + name, accepted)
+  })
+  root.add('samples', samples)
 
   JsonIO.write('kubejs/quests.json', root)
   console.info('dumped ' + all.length + ' quests')
