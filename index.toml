@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/emi_ores-client.json"
+hash = "2591819596737fc3225362de41f1ae4dacc28c8889c5931384eb5d713ac69f39"
+
+[[files]]
 file = "config/ftbchunks-client.snbt"
 hash = "81cbb22eae32009befee8105bf779a4389eaa870a6a037efafd6c3ce8af58010"
 
@@ -18,7 +22,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c166af7861ceebb725992628c913ff28f4a8df8c4657f2f879e2516e84c59775"
+hash = "1fe3062b607ace2e2e1ffe1f201fa34a48ea0f0a6abb8c3674d70448344050fc"
 
 [[files]]
 file = "config/immersiveoverlays.json"

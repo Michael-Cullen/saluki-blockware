@@ -2,9 +2,11 @@
 	chapter.1000DE47C7BFA185.chapter_subtitle: ["Clay, kelp and your first three machines"]
 	chapter.1000DE47C7BFA185.title: "Chapter 1"
 	quest.10101FBBE8B4BBF6.quest_desc: [
-		"Progress in this pack comes in tiers. You make a mechanism, put eight of them around a casing to build a machine, then turn that machine into something useful like a press or a pump."
+		"Progress in this pack comes in tiers: you make a mechanism, put eight of them around a casing to build a machine, then turn that machine into something useful like a press or a pump."
 		""
 		"This book tells you what to make and why, and EMI has the recipes. Click an item in a quest to see its recipe, or point at any item and press R for its recipe or U for what it's used in."
+		""
+		"To see the heights where an ore is found, hover over its ore block in EMI, such as Iron Ore, press R and choose Ore Generation."
 	]
 	quest.10101FBBE8B4BBF6.title: "Welcome"
 	quest.101191620C3A74A9.quest_desc: [
