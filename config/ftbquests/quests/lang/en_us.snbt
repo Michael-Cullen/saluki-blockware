@@ -72,7 +72,7 @@
 	quest.10708E3745EA866E.quest_desc: [
 		"Put eight Axial Mechanisms around an andesite casing. This is your first machine, and everything in this tier starts from one."
 		""
-		"It does nothing by itself, so don't worry when it just sits there. The reward is enough mechanisms for two more machines."
+		"It does nothing by itself, but the reward is enough mechanisms for two more. Next, automate the four supplies just below, and use the machinery quests off to the right when you need help with a machine."
 	]
 	quest.10708E3745EA866E.title: "Andesite Machine"
 	quest.1080C62A37A3FF84.quest_desc: [

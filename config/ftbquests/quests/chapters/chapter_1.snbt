@@ -23,7 +23,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 4.5d
+			y: -2.0d
 		}
 		{
 			icon: {
@@ -39,8 +39,8 @@
 				id: "1011E5287A167918"
 				type: "advancement"
 			}]
-			x: 0.0d
-			y: -2.25d
+			x: -3.0d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -52,8 +52,8 @@
 				item: { count: 1, id: "minecraft:kelp" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 2.25d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -65,8 +65,8 @@
 				item: { count: 1, id: "minecraft:clay_ball" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.75d
+			x: 1.0d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -78,8 +78,8 @@
 				item: { count: 1, id: "minecraft:andesite" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -0.75d
+			x: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -96,7 +96,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 1.5d
+			y: 1.75d
 		}
 		{
 			dependencies: [
@@ -112,11 +112,12 @@
 				item: { count: 1, id: "create:andesite_alloy" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: 1.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["10207FF1F0D7CE9E"]
+			hide_dependency_lines: true
 			icon: {
 				id: "create:water_wheel"
 			}
@@ -141,15 +142,20 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 3.5d
+			x: 6.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["101191620C3A74A9"]
+			dependencies: [
+				"101191620C3A74A9"
+				"10207FF1F0D7CE9E"
+			]
+			hide_dependency_lines: true
 			icon: {
 				id: "cb_microblock:stone_saw"
 			}
 			id: "10402C03838C2640"
+			shape: "circle"
 			tasks: [
 				{
 					id: "1040CA0E74914658"
@@ -170,13 +176,14 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.25d
+			x: 1.5d
+			y: 5.0d
 		}
 		{
 			dependencies: [
-				"10402C03838C2640"
+				"101191620C3A74A9"
 				"10207FF1F0D7CE9E"
+				"10402C03838C2640"
 			]
 			icon: {
 				id: "sbw:axial_mechanism"
@@ -187,14 +194,15 @@
 				item: { count: 1, id: "sbw:axial_mechanism" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -0.75d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: [
 				"101191620C3A74A9"
 				"10207FF1F0D7CE9E"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "create:andesite_casing"
 			}
@@ -204,8 +212,8 @@
 				item: { count: 1, id: "create:andesite_casing" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -2.75d
+			x: -2.0d
+			y: 5.75d
 		}
 		{
 			dependencies: [
@@ -232,11 +240,12 @@
 				item: { count: 1, id: "sbw:andesite_machine" }
 				type: "item"
 			}]
-			x: 8.25d
-			y: -1.0d
+			x: 0.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["10708E3745EA866E"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:stonecutter"
 			}
@@ -351,8 +360,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.5d
+			x: 9.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -368,8 +377,8 @@
 				item: { count: 1, id: "create:mechanical_press" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 5.25d
+			x: 7.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["10902F08BCF4D611"]
@@ -382,8 +391,8 @@
 				item: { count: 1, id: "create:mechanical_mixer" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 7.0d
+			x: 6.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1080C62A37A3FF84"]
@@ -396,8 +405,8 @@
 				item: { count: 1, id: "create:deployer" }
 				type: "item"
 			}]
-			x: 7.75d
-			y: 4.75d
+			x: 9.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["10902F08BCF4D611"]
@@ -410,8 +419,8 @@
 				item: { count: 1, id: "create:encased_fan" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 7.0d
+			x: 8.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["1080C62A37A3FF84"]
@@ -424,11 +433,12 @@
 				item: { count: 1, id: "create_mechanical_extruder:mechanical_extruder" }
 				type: "item"
 			}]
-			x: 7.25d
-			y: 6.25d
+			x: 11.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["10708E3745EA866E"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:oak_slab"
 			}
@@ -448,11 +458,12 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
-			y: -4.0d
+			x: -3.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["10708E3745EA866E"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:kelp"
 			}
@@ -468,11 +479,12 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
-			y: 2.0d
+			x: 3.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["10708E3745EA866E"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:andesite"
 			}
@@ -488,11 +500,12 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
-			y: -2.0d
+			x: -1.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["10708E3745EA866E"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:clay"
 			}
@@ -519,8 +532,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 1.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -542,8 +555,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 14.25d
-			y: 1.0d
+			x: 2.0d
+			y: 11.5d
 		}
 		{
 			dependencies: [
@@ -565,8 +578,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 16.25d
-			y: -0.5d
+			x: 1.0d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -590,8 +603,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 18.75d
-			y: -2.0d
+			x: 0.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["10708E3745EA866E"]
@@ -604,8 +617,8 @@
 				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
 				type: "item"
 			}]
-			x: 8.25d
-			y: -6.5d
+			x: -5.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["114059D9FB136567"]
@@ -618,8 +631,8 @@
 				item: { count: 1, id: "industrialforegoing:latex_bucket" }
 				type: "item"
 			}]
-			x: 10.25d
-			y: -6.5d
+			x: -5.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["1150AC0B6C4C3F0F"]
@@ -632,8 +645,8 @@
 				item: { count: 1, id: "tfmg:rubber_sheet" }
 				type: "item"
 			}]
-			x: 12.25d
-			y: -6.5d
+			x: -5.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["11601783D8C20E68"]
@@ -646,8 +659,8 @@
 				item: { count: 1, id: "sbw:hydraulic_mechanism" }
 				type: "item"
 			}]
-			x: 14.25d
-			y: -6.5d
+			x: -5.5d
+			y: 13.0d
 		}
 		{
 			dependencies: ["117007D2AD127283"]
@@ -671,8 +684,8 @@
 				item: { count: 1, id: "sbw:copper_machine" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: -6.5d
+			x: -5.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["11803F6A1188A447"]
@@ -699,8 +712,8 @@
 					type: "item"
 				}
 			]
-			x: 19.0d
-			y: -8.25d
+			x: -8.0d
+			y: 15.0d
 		}
 		{
 			dependencies: ["11803F6A1188A447"]
@@ -719,8 +732,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 19.0d
-			y: -6.5d
+			x: -5.5d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -742,8 +755,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 21.5d
-			y: -4.5d
+			x: -3.0d
+			y: 19.0d
 		}
 		{
 			dependencies: ["10708E3745EA866E"]
@@ -756,8 +769,8 @@
 				item: { count: 1, id: "minecraft:magma_block" }
 				type: "item"
 			}]
-			x: 9.75d
-			y: 5.0d
+			x: 5.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["11B025D34346B166"]
@@ -776,8 +789,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 11.75d
-			y: 5.0d
+			x: 5.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["11C1BEE8CA9B2635"]
@@ -796,8 +809,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 13.75d
-			y: 5.0d
+			x: 5.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["11D134ACCE5EA26A"]
@@ -816,8 +829,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 15.75d
-			y: 5.0d
+			x: 5.5d
+			y: 13.0d
 		}
 		{
 			dependencies: ["11E1D010782EEB77"]
@@ -830,8 +843,8 @@
 				item: { count: 1, id: "sbw:hardened_mechanism" }
 				type: "item"
 			}]
-			x: 17.75d
-			y: 5.75d
+			x: 5.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["11E1D010782EEB77"]
@@ -844,8 +857,8 @@
 				item: { count: 1, id: "create:railway_casing" }
 				type: "item"
 			}]
-			x: 17.75d
-			y: 7.25d
+			x: 7.5d
+			y: 15.0d
 		}
 		{
 			dependencies: [
@@ -867,8 +880,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 21.5d
-			y: 2.5d
+			x: 3.0d
+			y: 19.0d
 		}
 		{
 			dependencies: [
@@ -895,8 +908,8 @@
 				item: { count: 1, id: "sbw:locomotive_machine" }
 				type: "item"
 			}]
-			x: 20.0d
-			y: 6.5d
+			x: 6.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["121089F10FABA5E9"]
@@ -961,8 +974,8 @@
 					type: "item"
 				}
 			]
-			x: 22.5d
-			y: 6.5d
+			x: 9.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["1130DFE387116F7F"]
@@ -982,8 +995,8 @@
 					type: "item"
 				}
 			]
-			x: 21.5d
-			y: -2.0d
+			x: 0.0d
+			y: 19.0d
 		}
 	]
 }

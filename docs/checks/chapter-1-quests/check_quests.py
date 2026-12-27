@@ -8,7 +8,9 @@ dump.json comes from docs/checks/chapter-1/dump.js, quests.json from dump_quests
 2. No dependency loops, nothing consumed, item tasks ask for one.
 3. Every quest can be done using only what earlier quests unlock. Machinery help quests sit off
    the main path, so their items count as soon as the help quest itself could be started.
-4. The main path has its agreed shape, and no quest or dependency line covers another quest.
+4. Every quest has its agreed dependencies, including the ones whose lines are hidden. The lines
+   players see are the agreed ones, never point up, never cross and never touch another quest.
+   Hidden lines, which show on hover, may cross but don't run through a quest either.
 5. The simulated playthroughs finished: in order, by a player who is far ahead, with the four
    finds in every order, and without ever touching Welcome, the machinery help or the other branch.
 """
@@ -318,7 +320,7 @@ GOALS = {'Tree Farm and Slabs', 'Kelp Farm', 'Endless Clay', 'Endless Andesite'}
 SHAPE = {
     **{f: set() for f in FINDS}, 'Welcome': set(),
     'Algal Brick': {'Find Kelp', 'Find Clay'}, 'Andesite Alloy': {'Algal Brick', 'Find Andesite'},
-    'A Saw': {'Find Wood'}, 'Axial Mechanism': {'A Saw', 'Andesite Alloy'},
+    'A Saw': {'Find Wood', 'Andesite Alloy'}, 'Axial Mechanism': {'Find Wood', 'Andesite Alloy', 'A Saw'},
     'Andesite Casing': {'Find Wood', 'Andesite Alloy'}, 'Andesite Machine': {'Axial Mechanism', 'Andesite Casing'},
     **{g: {'Andesite Machine'} for g in GOALS},
     'Algal Brick Line': {'Kelp Farm', 'Endless Clay'}, 'Mixed Andesite Alloy': {'Algal Brick Line', 'Endless Andesite'},
@@ -331,8 +333,16 @@ SHAPE = {
     'Locomotive Machine': {'Hardened Mechanism', 'Train Casing'},
     'The Hardened Line': {'Washed Obsidian', 'The Axial Line'},
     'Looking Ahead': {'The Axial Line'},  # the way to chapter 2 needs neither branch
+    'First Power': {'Andesite Alloy'}, 'Put It to Work': {'Andesite Machine'},
+    'Mechanical Press': {'Put It to Work', 'First Power'}, 'Mechanical Mixer': {'Mechanical Press'},
+    'Encased Fan': {'Mechanical Press'}, 'Deployer': {'Put It to Work'}, 'Mechanical Extruder': {'Put It to Work'},
+    'Pipes, Pump and Tank': {'Copper Machine'}, 'Rails or Sky': {'Locomotive Machine'},
 }
+# These still have their dependencies, but the book doesn't draw the lines to them (hover to see them).
+NO_LINES = {'A Saw', 'Andesite Casing', 'First Power', 'Put It to Work'} | GOALS
 by_title = {t: i for i, t in title.items()}
+if set(SHAPE) != set(by_title):
+    problems.append(f'no agreed dependencies for {sorted(set(by_title) ^ set(SHAPE))}')
 for t, want in SHAPE.items():
     got = {title.get(d, d) for d in quests[by_title[t]].get('dependencies', [])} if t in by_title else None
     if got != want:
@@ -351,19 +361,75 @@ for t, prize in {'Andesite Machine': 'axial', 'Copper Machine': 'hydraulic', 'Lo
             != [(f'sbw:{prize}_mechanism', 16)]:
         problems.append(f'the {t} should give 16 {prize} mechanisms')
 
+for t, want in {'A Saw': 'circle', 'Andesite Machine': 'hexagon', 'Copper Machine': 'hexagon',
+                'Locomotive Machine': 'hexagon', 'The Axial Line': 'hexagon'}.items():
+    if quests.get(by_title.get(t), {}).get('shape') != want:
+        problems.append(f'{t} should be a {want}')
+
+CLEARANCE = 0.2  # how far a line stays from quests it doesn't belong to; a normal quest is 1 across
 spot = {i: (q['x'], q['y'], q.get('size', 1) / 2) for i, q in quests.items()}
-for i, (x, y, r) in spot.items():
-    for j, (x2, y2, r2) in spot.items():
-        if i < j and math.hypot(x - x2, y - y2) < r + r2:
+hidden_by_default = {q['id']: c.get('default_hide_dependency_lines', False) for c in chapters for q in c['quests']}
+
+
+def drawn(d, i):
+    """Whether FTB Quests draws the line from d to i. A setting for one line beats the one for the quest."""
+    q = quests[i]
+    hide = q.get('hide_dependency_lines', hidden_by_default[i])
+    return not quests[d].get('hide_dependent_lines') and q.get('dep_line_visibility', {}).get(d, not hide)
+
+
+edges = [(d, i) for i in quests for d in quests[i].get('dependencies', []) if d in quests]
+lines = [e for e in edges if drawn(*e)]
+for d, i in edges:
+    if ((d, i) in lines) == (title[i] in NO_LINES):
+        problems.append(f'the line from {title[d]} to {title[i]} should be {"hidden" if title[i] in NO_LINES else "drawn"}')
+
+
+def side(a, b, p):
+    """Which side of the line a-b the point p is on: positive, negative, or 0 when it's on the line."""
+    return (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])
+
+
+def cross(a, b, c, d):
+    """Whether the lines a-b and c-d meet. Two in the same straight row only do if they overlap."""
+    return (side(a, b, c) * side(a, b, d) <= 0 and side(c, d, a) * side(c, d, b) <= 0
+            and all(max(min(a[k], b[k]), min(c[k], d[k])) <= min(max(a[k], b[k]), max(c[k], d[k])) for k in (0, 1)))
+
+
+def distance(p, a, b):
+    length = math.dist(a, b) ** 2 or 1
+    f = max(0, min(1, ((p[0] - a[0]) * (b[0] - a[0]) + (p[1] - a[1]) * (b[1] - a[1])) / length))
+    return math.dist(p, (a[0] + f * (b[0] - a[0]), a[1] + f * (b[1] - a[1])))
+
+
+ids = list(quests)
+for n, i in enumerate(ids):
+    for j in ids[:n]:
+        if math.dist(spot[i][:2], spot[j][:2]) < spot[i][2] + spot[j][2]:
             problems.append(f'{title[i]} overlaps {title[j]}')
-    for d in quests[i].get('dependencies', []):
-        ax, ay, _ = spot.get(d, (x, y, 0))
-        length = (x - ax) ** 2 + (y - ay) ** 2 or 1
-        for j, (px, py, r2) in spot.items():
-            if j not in (i, d):
-                f = max(0, min(1, ((px - ax) * (x - ax) + (py - ay) * (y - ay)) / length))
-                if math.hypot(px - ax - f * (x - ax), py - ay - f * (y - ay)) < r2:
-                    problems.append(f'the line from {title.get(d, d)} to {title[i]} runs through {title[j]}')
+for d, i in set(edges) - set(lines):  # hovering over a quest draws its hidden lines; those may cross
+    for j, (x, y, r) in spot.items():
+        if j not in (d, i) and distance((x, y), spot[d][:2], spot[i][:2]) < r:
+            problems.append(f'hovering draws a line from {title[d]} to {title[i]} through {title[j]}')
+for n, (d, i) in enumerate(lines):
+    a, b = spot[d][:2], spot[i][:2]
+    name = f'the line from {title[d]} to {title[i]}'
+    if b[1] < a[1]:
+        problems.append(f'{name} points up')
+    for j, (x, y, r) in spot.items():
+        if j not in (d, i) and distance((x, y), a, b) < r + CLEARANCE:
+            problems.append(f'{name} touches {title[j]}')
+    for d2, i2 in lines[:n]:
+        # Lines that share a quest can only meet there, unless one lies on the other: caught above.
+        if not {d, i} & {d2, i2} and cross(a, b, spot[d2][:2], spot[i2][:2]):
+            problems.append(f'{name} crosses the line from {title[d2]} to {title[i2]}')
+for i, l in live['quests'].items():
+    if i in quests:
+        q = quests[i]
+        mine = (q['x'], q['y'], q.get('shape') or data['default_quest_shape'],
+                q.get('hide_dependency_lines', hidden_by_default[i]))
+        if mine != (l['x'], l['y'], l['shape'], l['hides_lines']):
+            problems.append(f'server disagrees about where or how {title[i]} is drawn')
 
 # ---- 5. simulated playthroughs
 if len(live['find_orders']) != 24 or not all(live['find_orders'].values()):
@@ -375,6 +441,7 @@ for run in ('in_order', 'main_path', 'copper_path', 'locomotive_path'):
     if live[run]['waiting_when_done']:
         problems.append(f'playthrough {run}: not finished on time ' + str(live[run]['waiting_when_done']))
 
+print(f'{len(lines)} lines drawn, {len(edges) - len(lines)} hidden')
 print(f'{len(quests)} quests, {len(seen)} ids, {len(lang)} texts, {len(own_quest)} items with a quest of their own')
 print('\n'.join(['PROBLEMS:'] + problems) if problems else 'PASS')
 sys.exit(bool(problems))

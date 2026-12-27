@@ -31,6 +31,10 @@ function sbwQuests() {
     quest.writeData(saved, file.server.registryAccess())
     q.addProperty('icon', String(saved.getCompound('icon').getString('id')))
     q.addProperty('dependencies', quest.streamDependencies().count())
+    q.addProperty('x', quest.getX())
+    q.addProperty('y', quest.getY())
+    q.addProperty('shape', String(quest.getShape()))
+    q.addProperty('hides_lines', quest.shouldHideDependencyLines())
     const tasks = new JsonArray()
     quest.getTasks().forEach(t => {
       const o = new JsonObject()
