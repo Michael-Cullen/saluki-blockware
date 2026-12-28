@@ -31,6 +31,7 @@ function sbwQuests() {
     quest.writeData(saved, file.server.registryAccess())
     q.addProperty('icon', String(saved.getCompound('icon').getString('id')))
     q.addProperty('dependencies', quest.streamDependencies().count())
+    q.addProperty('chapter', String(quest.getChapter().getCodeString()))
     q.addProperty('x', quest.getX())
     q.addProperty('y', quest.getY())
     q.addProperty('shape', String(quest.getShape()))
@@ -51,8 +52,10 @@ function sbwQuests() {
     const rewards = new JsonArray()
     quest.getRewards().forEach(r => {
       const o = new JsonObject()
+      o.addProperty('id', String(r.getCodeString()))
       o.addProperty('item', String(Items.getKey(r.getItem().getItem())))
       o.addProperty('count', r.getCount())
+      o.addProperty('team', r.isTeamReward())
       rewards.add(o)
     })
     q.add('rewards', rewards)
@@ -60,7 +63,7 @@ function sbwQuests() {
   })
   root.add('quests', quests)
 
-  // Two playthroughs. "ahead" does every task before the first quest, then the first quest.
+  // Playthroughs. "ahead" does every task before the first quest, then the first quest.
   // Quests with only optional tasks get just their last one, to prove any one is enough.
   const play = (order, mustFinish) => {
     const team = file.getOrCreateTeamData(UUID.randomUUID())
@@ -83,35 +86,60 @@ function sbwQuests() {
   root.add('in_order', play(all))
   root.add('ahead', play(all.filter(q => q.hasDependencies()).reverse().concat(first)))
 
-  // The main path alone, without Welcome or any machinery help. Only quests on it must finish.
-  const path = named(['Find Andesite', 'Find Clay', 'Find Kelp', 'Find Wood', 'Algal Brick', 'Andesite Alloy', 'A Saw',
-    'Axial Mechanism', 'Andesite Casing', 'Andesite Machine', 'Kelp Farm', 'Endless Andesite', 'Endless Clay',
-    'Tree Farm and Slabs', 'Algal Brick Line', 'Mixed Andesite Alloy', 'The Axial Line'])
-  root.add('main_path', play(path, path))
-  // Each branch alone: up to its machine before the Axial line exists, then its own lines at the end.
-  const branch = (start, end) => {
-    const run = path.slice(0, 10).concat(named(start), path.slice(10), named(end))
-    return play(run, run)
-  }
-  root.add('copper_path', branch(['Fluid Extractor', 'A Bucket of Latex', 'Rubber', 'Hydraulic Mechanism',
-    'Copper Machine', 'Rubber Line'], ['The Hydraulic Line']))
-  root.add('locomotive_path', branch(['A Magma Block', 'Extruded Deepslate', 'Fresh Magma', 'Washed Obsidian',
-    'Hardened Mechanism', 'Train Casing', 'Locomotive Machine'], ['The Hardened Line']))
+  // Each plan alone, without Welcome, the other branch or any Workshop Guide.
+  const supplies = named(['Endless Andesite', 'Endless Clay', 'Kelp Farm', 'Tree Farm and Slabs'])
+  const axial = supplies.concat(named(['Algal Brick Line', 'Mixed Andesite Alloy', 'A Saw', 'The Axial Line']))
+  const copper = named(['Latex', 'Rubber Line']), hydraulic = named(['The Hydraulic Line'])
+  const locomotive = named(['Extruded Deepslate', 'Fresh Magma', 'Washed Obsidian']), hardened = named(['The Hardened Line'])
+  const alone = run => play(run, run)
+  root.add('main_path', alone(axial.concat(named(['Looking Ahead']))))
+  root.add('copper_path', alone(copper.concat(axial, hydraulic)))
+  root.add('locomotive_path', alone(locomotive.concat(axial, hardened)))
+  // Every Workshop Guide can be done first, in any order.
+  root.add('guides_alone', alone(all.filter(q => q.isOptional() && String(q.getTitle().getString()) != 'Welcome').reverse()))
 
-  // The four finds in all 24 orders: each finishes by itself, and the alloy follows.
+  // The four supplies in all 24 orders: each finishes by itself, and the alloy follows.
   const orders = new JsonObject()
   const permute = (left, done) => {
     if (left.length) return left.forEach(q => permute(left.filter(o => o != q), done.concat([q])))
-    const run = play(done.concat(named(['Algal Brick', 'Andesite Alloy'])), done)
+    const run = alone(done.concat(named(['Algal Brick Line', 'Mixed Andesite Alloy'])))
     const ok = run.get('waiting_when_done').size() == 0 && run.get('stuck').size() == 0
     orders.addProperty(done.map(q => String(q.getTitle().getString())).join(', '), ok)
   }
-  permute(path.slice(0, 4), [])
-  root.add('find_orders', orders)
+  permute(supplies, [])
+  root.add('supply_orders', orders)
 
-  // What the hidden "any log" and "any slab" advancements really accept.
+  // A line's reward opens only once every upstream quest, the sample and the checkmark are done,
+  // whichever comes last. Each player on the team then claims it once.
+  const player = UUID.randomUUID(), teammate = UUID.randomUUID()
+  const rewards = new JsonObject()
+  all.filter(q => q.getRewards().size() > 0).forEach(line => {
+    const problems = new JsonArray()
+    const reward = line.getRewards().toArray()[0]
+    const parts = []
+    all.forEach(q => { if (q == line || line.hasDependency(q)) q.getTasks().forEach(t => { if (q == line || !t.isOptionalForProgression(null)) parts.push(t) }) })
+    parts.forEach(last => {
+      const team = file.getOrCreateTeamData(UUID.randomUUID())
+      const state = () => String(team.getClaimType(player, reward))
+      all.forEach(q => q.getTasks().forEach(t => { if (t != last) team.setProgress(t, t.getMaxProgress()) }))
+      const name = String(last.getTitle().getString())
+      if (state() != 'CANT_CLAIM') problems.add('open without ' + name)
+      team.setProgress(last, last.getMaxProgress())
+      if (state() != 'CAN_CLAIM') problems.add('still closed after ' + name)
+      if (!team.markRewardAsClaimed(player, reward, 1)) problems.add('could not claim')
+      if (state() != 'CLAIMED' || team.markRewardAsClaimed(player, reward, 2)) problems.add('claimed twice')
+      if (String(team.getClaimType(teammate, reward)) != 'CAN_CLAIM') problems.add('a teammate could not claim')
+    })
+    const o = new JsonObject()
+    o.addProperty('ways', parts.length)
+    o.add('problems', problems)
+    rewards.add(String(line.getTitle().getString()), o)
+  })
+  root.add('reward_gates', rewards)
+
+  // What the hidden "any slab" advancement really accepts.
   const samples = new JsonObject()
-  ;['any_log', 'any_wooden_slab'].forEach(name => {
+  ;['any_wooden_slab'].forEach(name => {
     const accepted = new JsonArray()
     const holder = file.server.getAdvancements().get(ResourceLocation.parse('sbw:quests/' + name))
     const rule = holder.value().criteria().get('has_item').triggerInstance().items().get(0)

@@ -1,38 +1,16 @@
 {
-	chapter.1000DE47C7BFA185.chapter_subtitle: ["Clay, kelp and your first three machines"]
+	chapter.1000DE47C7BFA185.chapter_subtitle: ["From four supplies to three running assembly lines"]
 	chapter.1000DE47C7BFA185.title: "Chapter 1"
+	chapter.13005DD3F1B20393.chapter_subtitle: ["Optional help, in any order"]
+	chapter.13005DD3F1B20393.title: "Workshop Guides"
 	quest.10101FBBE8B4BBF6.quest_desc: [
-		"Progress in this pack comes in tiers: you make a mechanism, put eight of them around a casing to build a machine, then turn that machine into something useful like a press or a pump."
+		"Progress in this pack comes in tiers: you make a mechanism, put eight of them around a casing to build a machine, then turn that machine into something useful like a press or a pump. This chapter is one plan for automating all of that, and the Workshop Guides chapter helps with the hand crafting and the machines along the way."
 		""
-		"This book tells you what to make and why, and EMI has the recipes. Click an item in a quest to see its recipe, or point at any item and press R for its recipe or U for what it's used in."
+		"Click an item in a quest to see its recipe, or point at any item and press R for its recipe or U for what it's used in."
 		""
 		"To see the heights where an ore is found, hover over its ore block in EMI, such as Iron Ore, press R and choose Ore Generation."
 	]
 	quest.10101FBBE8B4BBF6.title: "Welcome"
-	quest.101191620C3A74A9.quest_desc: [
-		"Pick up any log. Wood becomes planks for your first mechanisms and the casing for your first machine, and later a tree farm feeds slabs to your assembly line."
-		""
-		"Start with whichever of the four finds is closest, because the order doesn't matter."
-	]
-	quest.101191620C3A74A9.title: "Find Wood"
-	quest.1012DD8EE6F8032E.quest_desc: [
-		"Pick up some kelp: with clay it makes algal blend, which smelts into algal bricks for andesite alloy."
-		""
-		"Coral but no kelp? Sail beyond the reef. Shallow water is fine."
-	]
-	quest.1012DD8EE6F8032E.title: "Find Kelp"
-	quest.10131693132CBA36.quest_desc: [
-		"Dig up some clay for its clay balls. With kelp they make algal blend, which smelts into algal bricks for andesite alloy."
-		""
-		"Look on the bottom of rivers, lakes and swamps."
-	]
-	quest.10131693132CBA36.title: "Find Clay"
-	quest.10147549E5615F3C.quest_desc: [
-		"Mine some andesite, the speckled grey stone. It joins algal bricks to make andesite alloy, which goes into nearly everything in this chapter."
-		""
-		"You'll need a pickaxe, and caves and hillsides are good places to look."
-	]
-	quest.10147549E5615F3C.title: "Find Andesite"
 	quest.101575F61E55CEE3.quest_desc: [
 		"Craft clay balls and kelp into algal blend, then smelt the blend into algal bricks. An ordinary furnace is all you need."
 		""
@@ -52,7 +30,7 @@
 	]
 	quest.10303BE7B746C2C4.title: "First Power"
 	quest.10402C03838C2640.quest_desc: [
-		"You need a hand saw to make your first mechanisms. Stone is enough, and iron or diamond works too."
+		"You need a hand saw to craft Axial Mechanisms, and your assembly line needs one too. Stone is enough, and iron or diamond works as well."
 		""
 		"It stays in the crafting grid and wears down a little each time. This is a tool you hold, not Create's Mechanical Saw, which comes later."
 	]
@@ -60,7 +38,7 @@
 	quest.105044F55C5B0992.quest_desc: [
 		"This is the mechanism for the whole first tier. Craft one by hand from your saw, planks, a small cogwheel and andesite alloy."
 		""
-		"You'll need eight for your first machine. Making them by hand gets old quickly, and that's the idea: this chapter ends with a line that makes them for you."
+		"You'll need eight for each Andesite Machine. Making them by hand gets old quickly, and that's the idea: the plan in Chapter 1 ends with a line that makes them for you."
 	]
 	quest.105044F55C5B0992.title: "Axial Mechanism"
 	quest.10601DBC538A222D.quest_desc: [
@@ -72,7 +50,7 @@
 	quest.10708E3745EA866E.quest_desc: [
 		"Put eight Axial Mechanisms around an andesite casing. This is your first machine, and everything in this tier starts from one."
 		""
-		"It does nothing by itself, but the reward is enough mechanisms for two more. Next, automate the four supplies just below, and use the machinery quests off to the right when you need help with a machine."
+		"It does nothing by itself, so don't worry when it just sits there. Put It to Work shows what it can become."
 	]
 	quest.10708E3745EA866E.title: "Andesite Machine"
 	quest.1080C62A37A3FF84.quest_desc: [
@@ -112,27 +90,27 @@
 	]
 	quest.10D0E9C7789DBA3C.title: "Mechanical Extruder"
 	quest.10E00DDF8180EA8F.quest_desc: [
-		"Automate wood, then cut it down to slabs. Every Axial Mechanism on the assembly line starts as a wooden slab, and any wood will do."
+		"Pick up any log to get going, then plan a tree farm that cuts its wood into slabs. Every Axial Mechanism on your assembly line starts as a wooden slab, and any wood will do."
 		""
 		"A Mechanical Saw does both jobs: on a moving contraption it fells trees, and facing up it cuts wood that passes over it. Going from log to slab takes a few cuts, so use a few saws and set the filter on each."
 	]
 	quest.10E00DDF8180EA8F.title: "Tree Farm and Slabs"
 	quest.10F03EC77B540B30.quest_desc: [
-		"Automate kelp, half of what goes into algal blend. Mechanical Harvesters on a moving contraption work well, and one Andesite Machine cuts into two of them."
+		"Pick up some kelp for algal blend, then farm it with Mechanical Harvesters on a moving contraption, one block above the sea floor so every plant grows back."
 		""
-		"Run them one block above the sea floor, so the bottom of each plant stays and grows back. Dried kelp also makes belts, so a little extra is handy."
+		"Coral but no kelp? Sail beyond the reef. Shallow water is fine."
 	]
 	quest.10F03EC77B540B30.title: "Kelp Farm"
 	quest.1100B9B9AA501F4F.quest_desc: [
-		"Set an Extruder between diorite and lava and it makes andesite for as long as it turns. You only need one block of diorite, because it isn't used up."
+		"Mine some andesite, the speckled grey stone in caves and hillsides, then let an Extruder take over. Between diorite and lava it makes andesite for as long as it turns, and one block of diorite is enough because it isn't used up."
 		""
 		"Take the andesite out with a chute or a funnel, or the Extruder will fill up and stop. One Andesite Machine cuts into four funnels."
 	]
 	quest.1100B9B9AA501F4F.title: "Endless Andesite"
 	quest.1110C76E003DE36C.quest_desc: [
-		"Water and mud in an Extruder make clay for your algal blend, and a millstone grinds each block into four clay balls. Use a water bottle on dirt to get mud."
+		"Dig some clay from the bottom of a river, lake or swamp to start, then let an Extruder make it from water and mud. A millstone grinds each block into four clay balls for your algal blend."
 		""
-		"It's slow on purpose, so build it early and let it run. Sand is optional: a second Extruder makes it from water and sandstone."
+		"Use a water bottle on dirt to get mud. The Extruder is slow with clay on purpose, so build it early and let it run."
 	]
 	quest.1110C76E003DE36C.title: "Endless Clay"
 	quest.1118D075CD842F7F.quest_desc: [
@@ -148,9 +126,9 @@
 	]
 	quest.11200F6C2D2E3751.title: "Mixed Andesite Alloy"
 	quest.1130DFE387116F7F.quest_desc: [
-		"Time to stop crafting these by hand. Send wooden slabs down a belt past three deployers: the first two hold andesite alloy and the last one holds a saw."
+		"Time to stop crafting these by hand. Send wooden slabs down a belt past three deployers: the first two hold andesite alloy, and the last one holds a saw."
 		""
-		"The order matters, so keep the saw at the end. It doesn't wear out in a deployer, so a stone one will do."
+		"Keep that order, and don't worry about the saw, because it doesn't wear out in a deployer. The reward is 16 Axial Mechanisms, enough for two more Andesite Machines."
 	]
 	quest.1130DFE387116F7F.title: "The Axial Line"
 	quest.114059D9FB136567.quest_desc: [
@@ -159,56 +137,50 @@
 		"Logs do wear out in the end, so move it along when the one in front is stripped or gone. Acacia and mangrove give the most latex."
 	]
 	quest.114059D9FB136567.title: "Fluid Extractor"
-	quest.1150AC0B6C4C3F0F.quest_desc: [
-		"You can't make pipes yet, so carry your first latex by hand. When the Extractor holds a full bucket's worth, right-click it with an empty bucket."
+	quest.1151DB16AC0B6C4C.quest_desc: [
+		"Apply an empty bucket to an Andesite Machine to make a Fluid Extractor, then place it facing the trunk of a tree. It slowly fills with latex and needs no power."
 		""
-		"That takes a few minutes per bucket, so leave it running while you do something else. One Copper Machine needs two buckets of latex."
+		"When it holds a full bucket's worth, right-click it with an empty bucket. Extractors are slow and use up their logs, so run several and put in fresh logs by hand or with a deployer."
 	]
-	quest.1150AC0B6C4C3F0F.title: "A Bucket of Latex"
+	quest.1151DB16AC0B6C4C.title: "Latex"
 	quest.11601783D8C20E68.quest_desc: [
 		"Put a basin under a Mechanical Press and pour the latex into it. The press squeezes it into rubber sheets, eight to a bucket."
 		""
-		"Leave one empty block between the press and the basin. If you don't have a press yet, the machinery quests show how to make one."
+		"Leave one empty block between the press and the basin. If you don't have a press yet, the Mechanical Press guide shows how to make one."
 	]
-	quest.11601783D8C20E68.title: "Rubber"
+	quest.11601783D8C20E68.title: "First Rubber"
 	quest.117007D2AD127283.quest_desc: [
 		"Craft two rubber sheets onto an Axial Mechanism. This is the mechanism for anything that moves fluids."
 		""
-		"It uses up the Axial Mechanism, so keep eight aside for your first Copper Machine."
+		"It uses up the Axial Mechanism. You need two Copper Machines before latex can run through pipes, so plan for sixteen of these, which takes four buckets of latex."
 	]
 	quest.117007D2AD127283.title: "Hydraulic Mechanism"
 	quest.11803F6A1188A447.quest_desc: [
 		"Put eight Hydraulic Mechanisms around a copper casing. You make the casing like the andesite one, but with a copper ingot on the stripped log."
 		""
-		"It works the same way as the Andesite Machine: cut it or apply a part to it. The reward is enough mechanisms for two more."
+		"It works the same way as the Andesite Machine: cut it or apply a part to it. Make two for the rubber line, one for pipes and one for pumps."
 	]
 	quest.11803F6A1188A447.title: "Copper Machine"
 	quest.1190BAE3A5E7E763.quest_desc: [
-		"Optional help for moving latex: cut one Copper Machine into pipes, and apply a small cogwheel to another for a pair of pumps. You can cut a third into tanks, but you don't need them yet."
+		"To move latex by itself, cut one Copper Machine into pipes, and apply a small cogwheel to another for a pair of pumps. You can cut a third into tanks, but you don't need them yet."
 		""
 		"A pump only pushes the way its arrow points, and it needs power to work. Fluids come up again when you reach brass, so this is good practice."
 	]
 	quest.1190BAE3A5E7E763.title: "Pipes, Pump and Tank"
 	quest.119809E2C797C225.quest_desc: [
-		"Time to put the bucket away. Pump latex from your Fluid Extractors through pipes into a basin under a press, and take the rubber out with a funnel or a chute."
+		"Pump latex from your Fluid Extractors through pipes into a basin under a press, and take the rubber out with a funnel or a chute."
 		""
-		"Extractors are slow, so run several. They also use up their logs, so swap in fresh ones by hand or have a deployer place them from your tree farm."
+		"You need two Copper Machines before you can build this: cut one into pipes, and apply a small cogwheel to the other for a pair of pumps. Craft both by hand first, which takes 16 Axial Mechanisms, two copper casings and 32 rubber sheets. Four buckets of latex make that much rubber if you pour them into the basin yourself, and EMI or the Workshop Guides show each step."
 	]
 	quest.119809E2C797C225.title: "Rubber Line"
 	quest.11A0312FFF0243E7.quest_desc: [
 		"Send Axial Mechanisms straight from your Axial line past two deployers holding rubber, then under a press. Your rubber line keeps the deployers stocked."
 		""
-		"The press at the end is easy to forget, and nothing comes out finished without it."
+		"The press at the end is easy to forget, and nothing comes out finished without it. The reward is 16 Hydraulic Mechanisms, enough for two more Copper Machines."
 	]
 	quest.11A0312FFF0243E7.title: "The Hydraulic Line"
-	quest.11B025D34346B166.quest_desc: [
-		"You need to find one magma block to start this branch. Look on the sea floor where bubbles drag you down, around ruined portals, or in the Nether, and mine it with any pickaxe."
-		""
-		"One is enough, because the next steps make more. Sneak if you have to walk on it, or it will burn your feet."
-	]
-	quest.11B025D34346B166.title: "A Magma Block"
 	quest.11C1BEE8CA9B2635.quest_desc: [
-		"Put your magma block under an Extruder, with water on one side and lava on the other. It makes deepslate for as long as it turns, and nothing gets used up."
+		"Find one magma block to start: look on the sea floor where bubbles drag you down, around ruined portals, or in the Nether. Put it under an Extruder with water on one side and lava on the other, and it makes deepslate for as long as it turns, without using anything up."
 		""
 		"Take the deepslate out with a chute or a funnel so the Extruder doesn't fill up. Keep the water and lava from flowing into each other, or you'll end up with cobblestone in the way."
 	]
@@ -240,17 +212,17 @@
 	quest.1208B4563CDC8ECD.quest_desc: [
 		"Send Axial Mechanisms straight from your Axial line past two deployers holding obsidian, then under a press. It's the same layout as the Hydraulic line, with obsidian instead of rubber."
 		""
-		"Each mechanism takes two obsidian, so this line only runs as fast as your washing does."
+		"Each mechanism takes two obsidian, so this line only runs as fast as your washing does. The reward is 16 Hardened Mechanisms, enough for two more Locomotive Machines."
 	]
 	quest.1208B4563CDC8ECD.title: "The Hardened Line"
 	quest.121089F10FABA5E9.quest_desc: [
 		"Put eight Hardened Mechanisms around the train casing. That's the third and last machine of this chapter."
 		""
-		"Cut it or apply a part to it, just like the others. The reward is enough mechanisms for two more."
+		"Cut it or apply a part to it, just like the others."
 	]
 	quest.121089F10FABA5E9.title: "Locomotive Machine"
 	quest.122070838275054C.quest_desc: [
-		"This one's optional: make any one of these to put your Locomotive Machine to use. The station, controls, signal and observer are for railways, and the rest are Aeronautics parts for building things that move and fly."
+		"Make any one of these to put your Locomotive Machine to use. The station, controls, signal and observer are for railways, and the rest are Aeronautics parts for building things that move and fly."
 		""
 		"You don't have to choose for good, since another machine gets you the other kind. Each part you apply gives a different result, so look it up in EMI before you use it."
 	]
@@ -262,7 +234,6 @@
 	]
 	quest.123038DF2D790420.title: "Looking Ahead"
 	task.10103DBEA8DDB80F.title: "Got it"
-	task.1011E5287A167918.title: "Any log"
 	task.10E0610DEB13BFF8.title: "My tree farm makes slabs"
 	task.10E07CD24BFA13EC.title: "Any wooden slab"
 	task.10F05AA6E5ABE6A1.title: "My kelp farm runs by itself"
@@ -271,6 +242,7 @@
 	task.111816373DBD9B5B.title: "My line makes algal bricks"
 	task.1120221B747CC62A.title: "My mixer makes andesite alloy"
 	task.1130FCC26803B869.title: "My line makes Axial Mechanisms"
+	task.1151C0F77D783A7E.title: "My Fluid Extractors are collecting latex"
 	task.119875A9F9CF3AF5.title: "Latex reaches my press by itself and becomes rubber"
 	task.11A07F0144B14F7B.title: "My line makes Hydraulic Mechanisms"
 	task.11C15B68D417AE8A.title: "My Extruder is making deepslate"

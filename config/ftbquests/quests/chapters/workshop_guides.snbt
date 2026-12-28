@@ -1,0 +1,500 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "workshop_guides"
+	group: ""
+	icon: {
+		id: "create:wrench"
+	}
+	id: "13005DD3F1B20393"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "architects_palette:algal_brick"
+			}
+			id: "101575F61E55CEE3"
+			optional: true
+			tasks: [{
+				id: "1020D165D356A4FC"
+				item: { count: 1, id: "architects_palette:algal_brick" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "10207FF1F0D7CE9E"
+			optional: true
+			tasks: [{
+				id: "1020B836D9E9390B"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "10303BE7B746C2C4"
+			optional: true
+			tasks: [
+				{
+					id: "10303A5E6147CCA4"
+					item: { count: 1, id: "create:hand_crank" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "103088F637BAACDC"
+					item: { count: 1, id: "create:water_wheel" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "103042029479AB3F"
+					item: { count: 1, id: "create:windmill_bearing" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "sbw:axial_mechanism"
+			}
+			id: "105044F55C5B0992"
+			optional: true
+			tasks: [{
+				id: "105028CDA9D20151"
+				item: { count: 1, id: "sbw:axial_mechanism" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:andesite_casing"
+			}
+			id: "10601DBC538A222D"
+			optional: true
+			tasks: [{
+				id: "1060A87B57283556"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "sbw:andesite_machine"
+			}
+			id: "10708E3745EA866E"
+			optional: true
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "107098652A848A18"
+				item: { count: 1, id: "sbw:andesite_machine" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:stonecutter"
+			}
+			id: "1080C62A37A3FF84"
+			optional: true
+			tasks: [
+				{
+					id: "10809F30D806A332"
+					item: { count: 1, id: "create:mechanical_press" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080EC3AAB7EF3C5"
+					item: { count: 1, id: "create:mechanical_mixer" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080B870F06E79F9"
+					item: { count: 1, id: "create:deployer" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080C3C1B8CDF633"
+					item: { count: 1, id: "create:encased_fan" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080E9157974CA01"
+					item: { count: 1, id: "create_mechanical_extruder:mechanical_extruder" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080303FD7CEDC9C"
+					item: { count: 1, id: "create:mechanical_saw" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10806A046A52E59E"
+					item: { count: 1, id: "create:mechanical_drill" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080456375C7769E"
+					item: { count: 1, id: "create:millstone" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10803DE8BACE0DD6"
+					item: { count: 1, id: "create:crushing_wheel" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080F6601435A05A"
+					item: { count: 1, id: "create:andesite_funnel" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10806C494B1D491D"
+					item: { count: 1, id: "create:mechanical_harvester" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080D726C988DCEC"
+					item: { count: 1, id: "create:mechanical_plough" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10807836C1DA71D5"
+					item: { count: 1, id: "create:portable_storage_interface" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10804108FF171423"
+					item: { count: 1, id: "create:contraption_controls" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080353B7CC6B3DB"
+					item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080739278B99B66"
+					item: { count: 1, id: "industrialforegoing:pitiful_generator" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10809DC87C4ED1DF"
+					item: { count: 1, id: "ae2:charger" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1080BC3768D2A503"
+					item: { count: 1, id: "ae2:meteorite_compass" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "10902F08BCF4D611"
+			optional: true
+			tasks: [{
+				id: "10901AFDF80F08C9"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "10A014EA619A2471"
+			optional: true
+			tasks: [{
+				id: "10A09423815BC337"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "create:deployer"
+			}
+			id: "10B0A854643C48DE"
+			optional: true
+			tasks: [{
+				id: "10B08057077735B3"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "create:encased_fan"
+			}
+			id: "10C015094D8639B8"
+			optional: true
+			tasks: [{
+				id: "10C064422B9E655A"
+				item: { count: 1, id: "create:encased_fan" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "create_mechanical_extruder:mechanical_extruder"
+			}
+			id: "10D0E9C7789DBA3C"
+			optional: true
+			tasks: [{
+				id: "10D0F394F110C120"
+				item: { count: 1, id: "create_mechanical_extruder:mechanical_extruder" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "industrialforegoing:fluid_extractor"
+			}
+			id: "114059D9FB136567"
+			optional: true
+			tasks: [{
+				id: "1140F79A92E5562D"
+				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "tfmg:rubber_sheet"
+			}
+			id: "11601783D8C20E68"
+			optional: true
+			tasks: [{
+				id: "1160F89267C1A827"
+				item: { count: 1, id: "tfmg:rubber_sheet" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "sbw:hydraulic_mechanism"
+			}
+			id: "117007D2AD127283"
+			optional: true
+			tasks: [{
+				id: "11700F6657757A26"
+				item: { count: 1, id: "sbw:hydraulic_mechanism" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "sbw:copper_machine"
+			}
+			id: "11803F6A1188A447"
+			optional: true
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1180CFF6980F2085"
+				item: { count: 1, id: "sbw:copper_machine" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "create:mechanical_pump"
+			}
+			id: "1190BAE3A5E7E763"
+			optional: true
+			tasks: [
+				{
+					id: "11907222873F1621"
+					item: { count: 1, id: "create:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "1190C58B264A794A"
+					item: { count: 1, id: "create:mechanical_pump" }
+					type: "item"
+				}
+				{
+					id: "1190BFA0C5396451"
+					item: { count: 1, id: "create:fluid_tank" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "sbw:hardened_mechanism"
+			}
+			id: "11F016859E27C522"
+			optional: true
+			tasks: [{
+				id: "11F0C49A777FD90A"
+				item: { count: 1, id: "sbw:hardened_mechanism" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				id: "create:railway_casing"
+			}
+			id: "1200AAEBCA187123"
+			optional: true
+			tasks: [{
+				id: "1200870B6BCEE41C"
+				item: { count: 1, id: "create:railway_casing" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				id: "sbw:locomotive_machine"
+			}
+			id: "121089F10FABA5E9"
+			optional: true
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "1210D4D1B5EA2C93"
+				item: { count: 1, id: "sbw:locomotive_machine" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.5d
+		}
+		{
+			icon: {
+				id: "create:track_station"
+			}
+			id: "122070838275054C"
+			optional: true
+			tasks: [
+				{
+					id: "12206DC8E9606AFE"
+					item: { count: 1, id: "create:track_station" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "122074C8E7D2FBB7"
+					item: { count: 1, id: "create:controls" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1220A345E8B04F50"
+					item: { count: 1, id: "create:track_signal" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1220FC5191176B1A"
+					item: { count: 1, id: "create:track_observer" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1220046EA9A269E2"
+					item: { count: 1, id: "simulated:physics_assembler" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "122064689AE517CD"
+					item: { count: 1, id: "simulated:iron_handle" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "12200C32DB31CF0A"
+					item: { count: 1, id: "simulated:steering_wheel" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1220F38856CE0B4C"
+					item: { count: 1, id: "simulated:swivel_bearing" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "12203283D04E5360"
+					item: { count: 1, id: "simulated:torsion_spring" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 9.5d
+		}
+	]
+}
