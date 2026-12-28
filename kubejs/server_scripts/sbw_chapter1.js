@@ -152,6 +152,12 @@ ServerEvents.recipes(event => {
   const machine = (id, casing, mechanism) =>
     event.shaped(id, ['MMM', 'MCM', 'MMM'], { M: mechanism, C: casing }).id(id)
 
+  // Early travel. Four leather covers the maximum return from milling a saddle.
+  event.shaped('minecraft:saddle', ['LLL', ' I ', ' L '], {
+    L: 'minecraft:leather',
+    I: 'minecraft:iron_ingot'
+  }).id('sbw:saddle')
+
   // ==== Andesite alloy ====
   // By id, because the precision and gyroscopic mechanism lines also list alloy as scrap.
   event.remove({ id: 'create:crafting/materials/andesite_alloy' })

@@ -78,7 +78,7 @@ hash = "379a7f2f89520c1efaf24ecd446fe9852e1da243acc3863a792af73046dc795a"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
-hash = "d1c765e6b9d54ace21159d25fa25c65f6d066fc01b003fc10fe7ebe557df2a7d"
+hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
