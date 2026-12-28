@@ -45,6 +45,10 @@ file = "config/nerb/server.yaml"
 hash = "243b9f26a1972cd379ab0b4d991e91049fbe2231feed0737bbb2a4080d2dd138"
 
 [[files]]
+file = "config/tfmg-common.toml"
+hash = "d80de8cf64ee2a985f8299a6e0e633f8e85438551a70541c074e35ebdaadc7eb"
+
+[[files]]
 file = "kubejs/assets/sbw/textures/block/andesite_machine.png"
 hash = "37dc9e4a0244347ea1da3907997d9e65c621b649135f53c5061b66980f65cc74"
 
