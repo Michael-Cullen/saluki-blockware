@@ -29,6 +29,10 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "cd383572bac5e77cfec9ffb910310d71aaa4468f4da63e3a3515d7213b685891"
 
 [[files]]
+file = "config/gravestone-server.toml"
+hash = "a56e80108a134c04b3ac9ad382ac6af38af02bf286039ab35967a1ecda9e4264"
+
+[[files]]
 file = "config/immersiveoverlays.json"
 hash = "03a178b5cf6efdc2febf33050e0199245c0e63e7656d4580baa70fd7d3ddd469"
 
