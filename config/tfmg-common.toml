@@ -3,3 +3,5 @@
 	lignite = false
 	lithium_ore = false
 	bauxite = false
+	fireclay = false
+	nether_fireclay = false

@@ -46,7 +46,7 @@ hash = "243b9f26a1972cd379ab0b4d991e91049fbe2231feed0737bbb2a4080d2dd138"
 
 [[files]]
 file = "config/tfmg-common.toml"
-hash = "d80de8cf64ee2a985f8299a6e0e633f8e85438551a70541c074e35ebdaadc7eb"
+hash = "fdab40fc7b6d22890ea79b46593215fe07ae66c8904ab501f76cee9f9e14ab7d"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/block/andesite_machine.png"
@@ -91,6 +91,10 @@ hash = "379a7f2f89520c1efaf24ecd446fe9852e1da243acc3863a792af73046dc795a"
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
 hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
+
+[[files]]
+file = "kubejs/server_scripts/sbw_fireproof_bricks.js"
+hash = "4823027ba2e839e4b015a3a7e82d283ff5cb46629dc92f9b0beeb443e2451011"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
