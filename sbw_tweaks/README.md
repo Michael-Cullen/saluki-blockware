@@ -7,6 +7,7 @@ Saluki Blockware's own small mod. It is source for the pack, not part of it: `.p
 - Applied Energistics 2 meteorites hold plain certus quartz blocks where AE2 would place budding certus quartz. Only newly generated chunks are affected.
 - The Farmer's Delight Cooking Pot is the only screen with a recipe book. This needs both files in `config/nerb/`: `client.yaml` lets recipe books work at all, and `server.yaml` lists the recipes players can unlock. A Cooking Pot recipe added with an ID outside `farmersdelight:cooking/` must be added to that list, and needs an advancement that unlocks it.
 - Streams Reflowing's waterfalls fade to silence 4 blocks away. Its `sounds.json` can't do this, because the sounds play with attenuation off. Players can change `waterfallSoundRange` in `config/sbw_tweaks-client.toml`. Its other stream sounds are left alone.
+- Players who already have an `options.txt` get the pack's key layout once, at launch. Only keys still on their mod's own default change, and `keyLayoutApplied` in `config/sbw_tweaks-client.toml` records that it ran. The layout itself is `kubejs/config/defaultoptions.txt`, which KubeJS copies for players with no `options.txt`. That file takes no comments.
 
 ## Build
 

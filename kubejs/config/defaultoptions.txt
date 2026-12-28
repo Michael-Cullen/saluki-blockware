@@ -1,0 +1,14 @@
+key_key.fieldguide.open:key.keyboard.j
+key_key.cbbees.open_schematic_browser:key.keyboard.semicolon
+key_key.cbbees.program_action:key.keyboard.apostrophe
+key_key.icys-better-horses.call:key.keyboard.u
+key_key.irons_spellbooks.spell_wheel:key.keyboard.x
+key_key.irons_spellbooks.spellbook_cast:key.keyboard.grave.accent
+key_key.voice_chat:key.keyboard.backslash
+key_key.irons_artifice.open_modifier_menu:key.keyboard.i
+key_key.icys-better-horses.charge:key.keyboard.unknown
+key_iris.keybind.reload:key.keyboard.unknown
+key_key.curios.open.desc:key.keyboard.unknown
+key_key.voice_chat_group:key.keyboard.unknown
+key_key.hide_icons:key.keyboard.unknown
+key_key.mute_microphone:key.keyboard.unknown

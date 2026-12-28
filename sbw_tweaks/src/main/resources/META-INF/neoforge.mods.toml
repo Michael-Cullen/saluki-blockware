@@ -7,7 +7,7 @@ modId = "sbw_tweaks"
 version = "${version}"
 displayName = "SBW Tweaks"
 authors = "Michael Cullen"
-description = "Saluki Blockware's own changes to other mods. Applied Energistics 2 meteorites hold plain certus quartz blocks instead of budding certus quartz. Only the Cooking Pot keeps its recipe book. Streams Reflowing waterfalls are only heard close by."
+description = "Saluki Blockware's own changes to other mods. Applied Energistics 2 meteorites hold plain certus quartz blocks instead of budding certus quartz. Only the Cooking Pot keeps its recipe book. Streams Reflowing waterfalls are only heard close by. Existing players get the pack's key layout once."
 
 [[mixins]]
 config = "sbw_tweaks.mixins.json"
