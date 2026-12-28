@@ -7,16 +7,18 @@ dump.json comes from docs/checks/chapter-1/dump.js, quests.json from dump_quests
 1. Every item, icon, dependency and text key resolves, and the server loaded the same book.
 2. No dependency loops, nothing consumed, item tasks ask for one.
 3. Every quest in the plan can be done using only what earlier quests unlock. Getting Settled,
-   Workshop Guides and First Iron Sheet are always open, so what they make counts from the start.
-4. The plan has its agreed dependencies. Getting Settled and the guides have none, and the guides
+   The Kitchen, Workshop Guides and First Iron Sheet are always open, so what they make counts
+   from the start.
+4. The chapters are in order, and any that opens on a quest opens on one of its own. The plan has
+   its agreed dependencies. Getting Settled, The Kitchen and the guides have none, and the guides
    are optional. A chapter that announces itself only does so when its last required quest is done.
    Every line is drawn, and none points up, crosses another or touches another quest or a heading.
 5. The three running lines give a reward, under the ids those rewards have always had. It opens
-   after every upstream quest, the sample and the checkmark. Five quests in Getting Settled give a
-   small starter reward, and nothing else gives any. Each player can claim each one once.
+   after every upstream quest, the sample and the checkmark. Five quests in Getting Settled and
+   every quest in The Kitchen give a small starter reward, and nothing else gives any. Each player can claim each one once.
 6. The simulated playthroughs finished: in order, by a player who is far ahead, with the four
    supplies in every order, and without ever touching How This Chapter Works,
-   First Iron Sheet, Getting Settled, the guides or the other branch.
+   First Iron Sheet, Getting Settled, The Kitchen, the guides or the other branch.
 """
 import json
 import math
@@ -83,15 +85,23 @@ title = {i: lang.get(f'quest.{i}.title', i) for i in quests}
 
 GUIDES = {q['id'] for c in chapters if c['filename'] == 'workshop_guides' for q in c['quests']}
 SETTLED = {q['id'] for c in chapters if c['filename'] == 'getting_settled' for q in c['quests']}
-TIPS = GUIDES | SETTLED  # no dependencies
+KITCHEN = {q['id'] for c in chapters if c['filename'] == 'the_kitchen' for q in c['quests']}
+TIPS = GUIDES | SETTLED | KITCHEN  # no dependencies
 # Quests nothing waits for. What they make counts from the start.
 OPEN = TIPS | {i for i, t in title.items() if t == 'First Iron Sheet'}
 
 # Samples where any item in a tag will do. FTB Quests can't ask for a tag, so a hidden advancement does.
 SAMPLES = {'sbw:quests/any_wooden_slab': 'minecraft:wooden_slabs', 'sbw:quests/any_bed': 'minecraft:beds',
-           'sbw:quests/any_simple_meal': 'sbw:simple_meals'}
-# Advancements for something you do, with no item to sample.
-ACTIONS = {'sbw:quests/first_scan'}
+           'sbw:quests/any_simple_meal': 'sbw:simple_meals', 'sbw:quests/any_raw_fish': 'c:foods/raw_fish',
+           'sbw:quests/any_foraged_food': 'sbw:foraged_foods'}
+# Advancements for something you do, and what you need to be able to make first.
+ACTIONS = {'sbw:quests/first_scan': [],
+           'farmersdelight:main/craft_knife': ['farmersdelight:flint_knife', 'farmersdelight:iron_knife'],
+           'farmersdelight:main/use_cutting_board': ['farmersdelight:cutting_board', 'farmersdelight:bacon'],
+           'farmersdelight:main/place_cooking_pot': ['farmersdelight:cooking_pot'],
+           'farmersdelight:main/place_feast': ['farmersdelight:shepherds_pie_block']}
+# The knives that count for The Right Blade. Aquaculture's don't, as they give no extra drops.
+KNIVES = {f'farmersdelight:{m}_knife' for m in ('flint', 'iron', 'diamond', 'golden', 'netherite')}
 
 # ---- 1. everything resolves
 seen, wanted_text = set(), set()
@@ -128,7 +138,7 @@ for i, q in quests.items():
     check_text(f'quest.{i}.title')
     check_text(f'quest.{i}.quest_desc')
     sentences = len(re.findall(r'[.!?](?:\s|$)', ' '.join(lang.get(f'quest.{i}.quest_desc', []))))
-    if not 2 <= sentences <= (7 if i in SETTLED else 4):
+    if not 2 <= sentences <= (8 if i in SETTLED | KITCHEN else 4):
         problems.append(f'{title[i]}: {sentences} sentences')
     for d in q.get('dependencies', []):
         if d not in quests:
@@ -144,7 +154,7 @@ for i, q in quests.items():
         elif t['type'] == 'advancement':
             check_item(t['icon']['id'], title[i])
             check_text(f'task.{t["id"]}.title')
-            if t['advancement'] not in SAMPLES.keys() | ACTIONS:
+            if t['advancement'] not in SAMPLES.keys() | ACTIONS.keys():
                 problems.append(f'{title[i]}: unknown advancement {t["advancement"]}')
         elif t['type'] == 'checkmark':
             check_text(f'task.{t["id"]}.title')
@@ -177,9 +187,11 @@ for a, tag in SAMPLES.items():
     wrong = set(tags.get(tag, [])) ^ set(live['samples'].get(a, []))
     if wrong or not tags.get(tag):
         problems.append(f'{a} and the tag {tag} disagree about {sorted(wrong)}, or the tag is empty')
-for a in SAMPLES.keys() | ACTIONS:
+for a in SAMPLES.keys() | ACTIONS.keys():
     if a not in live['advancements']:
         problems.append(f'the server has no advancement {a}')
+if set(live['knives']) != KNIVES:
+    problems.append(f'The Right Blade accepts the wrong knives: {sorted(set(live["knives"]) ^ KNIVES)}')
 headings = {i['id']: (lang.get(f'image.{i["id"]}.title'), i['x'], i['y']) for c in chapters for i in c['images']}
 if headings != {i: (h['title'], h['x'], h['y']) for i, h in live['headings'].items()}:
     problems.append(f'server disagrees about the headings: {live["headings"]}')
@@ -208,7 +220,10 @@ for i in quests:
 RAW = set('''minecraft:andesite minecraft:diorite minecraft:clay_ball minecraft:clay minecraft:kelp minecraft:sand
     minecraft:gravel minecraft:flint minecraft:dirt minecraft:cobblestone minecraft:stone minecraft:deepslate
     minecraft:raw_iron minecraft:raw_copper minecraft:raw_gold minecraft:redstone minecraft:coal minecraft:diamond
-    minecraft:string minecraft:mud minecraft:magma_block'''.split()) | set(tags['minecraft:logs_that_burn'])
+    minecraft:string minecraft:mud minecraft:magma_block
+    minecraft:water_bucket minecraft:milk_bucket minecraft:beef minecraft:porkchop minecraft:mutton minecraft:egg
+    minecraft:bone minecraft:brown_mushroom minecraft:carrot minecraft:potato minecraft:wheat
+    farmersdelight:cabbage farmersdelight:onion'''.split()) | set(tags['minecraft:logs_that_burn'])
 STATION = {  # what a recipe type needs before it can run; types not listed are ignored
     'minecraft:crafting_shaped': [], 'minecraft:crafting_shapeless': [], 'kubejs:shaped': [], 'kubejs:shapeless': [],
     'minecraft:smelting': ['minecraft:furnace'], 'minecraft:blasting': ['minecraft:blast_furnace'],
@@ -218,7 +233,8 @@ STATION = {  # what a recipe type needs before it can run; types not listed are 
     'create:deploying': ['create:deployer'], 'create:crushing': ['create:crushing_wheel'],
     'create:cutting': ['create:mechanical_saw'], 'create:milling': ['create:millstone'],
     'create_mechanical_extruder:extruding': ['create_mechanical_extruder:mechanical_extruder'],
-    'create:sequenced_assembly': [],
+    'create:sequenced_assembly': [], 'farmersdelight:cutting': ['farmersdelight:cutting_board'],
+    'farmersdelight:cooking': ['farmersdelight:cooking_pot', 'minecraft:campfire'],
 }
 # What each checkmark claims you've built: recipes that must run, and items it needs.
 LINES = {
@@ -259,6 +275,10 @@ def options(ing):
     if 'fluid' in ing:
         f = ing['fluid']
         return set(f if isinstance(f, list) else [f])
+    if 'children' in ing:  # any of these
+        return options(ing['children'])
+    if 'subtracted' in ing:  # the first, except the second
+        return options(ing['base']) - options(ing['subtracted'])
     if 'tag' in ing:
         return set() if 'amount' in ing else set(tags.get(ing['tag'], []))
     return {ing['item']} if 'item' in ing else set()
@@ -276,6 +296,8 @@ def needs(r):
         return out
     if t.endswith(':extruding'):
         return out + [{b['blocks']} for b in [*r['blockIngredients'].values(), r.get('catalyst')] if b]
+    if t == 'farmersdelight:cutting':
+        out.append(options(r['tool']))  # empty for axes and other tools with no tag, so those never run
     used = r['key'].values() if 'key' in r else r.get('ingredients', [r.get('ingredient')])
     return out + [options(i) for i in used if i]
 
@@ -313,6 +335,8 @@ for i in quests:
     have = reachable({item for item, where in own_quest.items() if not where & done})
     for item in asked(i, False) - have:
         problems.append(f'{title[i]}: {item} needs something from a later quest')
+    problems += [f'{title[i]}: {item} can never be made' for t in quests[i]['tasks'] if t['type'] == 'advancement'
+                 for item in ACTIONS.get(t['advancement'], []) if item not in have]
     choices = asked(i, True)
     if choices and not choices & have:
         problems.append(f'{title[i]}: none of its choices can be made yet')
@@ -338,7 +362,12 @@ PLAN = {
     'The Hardened Line': {'Washed Obsidian', 'The Axial Line'},
     'Looking Ahead': {'The Axial Line'},  # the way to chapter 2 needs neither branch
 }
+order = [c['filename'] for c in sorted(chapters, key=lambda c: c['order_index'])]
+if order != ['getting_settled', 'the_kitchen', 'chapter_1', 'workshop_guides']:
+    problems.append(f'the chapters are in the wrong order: {order}')
 for c in chapters:
+    if 'autofocus_id' in c and c['autofocus_id'] not in {q['id'] for q in c['quests']}:
+        problems.append(f'{c["filename"]} opens on a quest it does not have')
     # FTB Quests calls a chapter complete once any quest is done and only optional ones are left.
     if not c.get('disable_toast') and live['chapters_done_early'][c['id']]:
         problems.append(f'{lang[f"chapter.{c["id"]}.title"]} is announced too soon: {live["chapters_done_early"][c["id"]]}')
@@ -365,14 +394,22 @@ if by_title.get('A Saw') and quests[by_title['A Saw']].get('shape') != 'circle':
 REWARDS = {'The Axial Line': ('107039188CFCF005', 'sbw:axial_mechanism'),
            'The Hydraulic Line': ('11807ED3F7AE8B90', 'sbw:hydraulic_mechanism'),
            'The Hardened Line': ('12103B38CA551A3B', 'sbw:hardened_mechanism')}
-STARTERS = {'Light and Shelter': ('minecraft:torch', 4), 'Something to Eat': ('farmersdelight:cutting_board', 1),
-            'A Place to Wake Up': ('minecraft:bread', 2), 'Make Camp': ('minecraft:spyglass', 1),
-            'Your First Workshop': ('create:shaft', 2)}
+STARTERS = {'Light and Shelter': [('minecraft:torch', 4)], 'Something to Eat': [('minecraft:flint', 1)],
+            'A Place to Wake Up': [('minecraft:bread', 2)], 'Make Camp': [('minecraft:spyglass', 1)],
+            'Your First Workshop': [('create:shaft', 2)],
+            'The Right Blade': [('minecraft:iron_ingot', 1)], 'Gone Fishing': [('minecraft:campfire', 1)],
+            'Off the Land': [('minecraft:bone_meal', 4)], 'Cutting Board': [('minecraft:brick', 1)],
+            'Skillet': [('minecraft:brick', 2)], 'Cooking Pot': [('minecraft:bowl', 4)],
+            'Hunted: Bacon and Eggs': [('minecraft:brown_mushroom', 1)],
+            'Caught: Cabbage Rolls': [('minecraft:dried_kelp', 4)],
+            'Foraged: Bone Broth': [('minecraft:carrot', 1), ('minecraft:potato', 1)],
+            'Grown: Beef Stew': [('minecraft:wheat', 3)], 'Noodle Soup': [('farmersdelight:onion', 2)],
+            'Feed a Crowd': [('minecraft:glow_berries', 2)]}
 for i, q in quests.items():
     got = [(r['id'], r['item']['id'], r.get('count', 1)) for r in q.get('rewards', [])]
-    if i in SETTLED:
+    if i in SETTLED | KITCHEN:
         got = [r[1:] for r in got]
-        want = [STARTERS[title[i]]] if title[i] in STARTERS else []
+        want = STARTERS.get(title[i], [])
     else:
         want = [(*REWARDS[title[i]], 16)] if title[i] in REWARDS else []
     if got != want:
@@ -466,6 +503,6 @@ for run in ('in_order', 'main_path', 'copper_path', 'locomotive_path', 'guides_a
         problems.append(f'playthrough {run}: not finished on time ' + str(live[run]['waiting_when_done']))
 
 print(f'{len(lines)} lines drawn, {len(edges) - len(lines)} hidden')
-print(f'{len(quests)} quests ({len(SETTLED)} in Getting Settled, {len(GUIDES)} guides), {len(seen)} ids, {len(lang)} texts, {len(own_quest)} items with a quest of their own')
+print(f'{len(quests)} quests ({len(SETTLED)} in Getting Settled, {len(KITCHEN)} in The Kitchen, {len(GUIDES)} guides), {len(seen)} ids, {len(lang)} texts, {len(own_quest)} items with a quest of their own')
 print('\n'.join(['PROBLEMS:'] + problems) if problems else 'PASS')
 sys.exit(bool(problems))

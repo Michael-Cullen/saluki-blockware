@@ -99,7 +99,7 @@ function sbwQuests() {
   root.add('ahead', play(all.filter(q => q.hasDependencies()).reverse().concat(first)))
 
   // Each plan alone, without How This Chapter Works, First Iron Sheet, Getting Settled,
-  // the other branch or any Workshop Guide.
+  // The Kitchen, the other branch or any Workshop Guide.
   const supplies = named(['Endless Andesite', 'Endless Clay', 'Kelp Farm', 'Tree Farm and Slabs'])
   const axial = supplies.concat(named(['Algal Brick Line', 'Mixed Andesite Alloy', 'A Saw', 'The Axial Line']))
   const copper = named(['Latex', 'Rubber Line']), hydraulic = named(['The Hydraulic Line'])
@@ -108,7 +108,7 @@ function sbwQuests() {
   root.add('main_path', alone(axial.concat(named(['Looking Ahead']))))
   root.add('copper_path', alone(copper.concat(axial, hydraulic)))
   root.add('locomotive_path', alone(locomotive.concat(axial, hardened)))
-  // Getting Settled and every Workshop Guide can be done first, in any order.
+  // Getting Settled, The Kitchen and every Workshop Guide can be done first, in any order.
   root.add('guides_alone', alone(all.filter(q => String(q.getChapter().getTitle().getString()) != 'Chapter 1').reverse()))
 
   // A chapter should count as complete after its last required quest, whichever that is, and not
@@ -151,10 +151,9 @@ function sbwQuests() {
   const rewards = new JsonObject()
   all.filter(q => q.getRewards().size() > 0).forEach(line => {
     const problems = new JsonArray()
-    const reward = line.getRewards().toArray()[0]
     const parts = []
     all.forEach(q => { if (q == line || line.hasDependency(q)) q.getTasks().forEach(t => { if (q == line || !t.isOptionalForProgression(null)) parts.push(t) }) })
-    parts.forEach(last => {
+    line.getRewards().toArray().forEach(reward => parts.forEach(last => {
       const team = file.getOrCreateTeamData(UUID.randomUUID())
       const state = () => String(team.getClaimType(player, reward))
       all.forEach(q => q.getTasks().forEach(t => { if (t != last) team.setProgress(t, t.getMaxProgress()) }))
@@ -165,7 +164,7 @@ function sbwQuests() {
       if (!team.markRewardAsClaimed(player, reward, 1)) problems.add('could not claim')
       if (state() != 'CLAIMED' || team.markRewardAsClaimed(player, reward, 2)) problems.add('claimed twice')
       if (String(team.getClaimType(teammate, reward)) != 'CAN_CLAIM') problems.add('a teammate could not claim')
-    })
+    }))
     const o = new JsonObject()
     o.addProperty('ways', parts.length)
     o.add('problems', problems)
@@ -173,14 +172,15 @@ function sbwQuests() {
   })
   root.add('reward_gates', rewards)
 
-  // Which hidden advancements loaded, and what the ones that ask for an item really accept.
+  // Which advancements the book can use loaded, and what the ones that ask for an item really accept.
   const advancements = new JsonArray()
   file.server.getAdvancements().getAllAdvancements().forEach(a => {
-    if (String(a.id()).startsWith('sbw:quests/')) advancements.add(String(a.id()))
+    const id = String(a.id())
+    if (id.startsWith('sbw:quests/') || id.startsWith('farmersdelight:main/')) advancements.add(id)
   })
   root.add('advancements', advancements)
   const samples = new JsonObject()
-  ;['any_wooden_slab', 'any_bed', 'any_simple_meal'].forEach(name => {
+  ;['any_wooden_slab', 'any_bed', 'any_simple_meal', 'any_raw_fish', 'any_foraged_food'].forEach(name => {
     const accepted = new JsonArray()
     const holder = file.server.getAdvancements().get(ResourceLocation.parse('sbw:quests/' + name))
     const rule = holder.value().criteria().get('has_item').triggerInstance().items().get(0)
@@ -188,6 +188,15 @@ function sbwQuests() {
     samples.add('sbw:quests/' + name, accepted)
   })
   root.add('samples', samples)
+
+  // Farmer's Delight lists its knives one by one, each as a way to earn the advancement.
+  const knives = new JsonArray()
+  const ways = file.server.getAdvancements().get(ResourceLocation.parse('farmersdelight:main/craft_knife')).value().criteria()
+  ways.values().forEach(way => {
+    const rule = way.triggerInstance().items().get(0)
+    Items.forEach(item => { if (rule.test(item.getDefaultInstance())) knives.add(String(Items.getKey(item))) })
+  })
+  root.add('knives', knives)
 
   JsonIO.write('kubejs/quests.json', root)
   console.info('dumped ' + all.length + ' quests')

@@ -1,0 +1,354 @@
+{
+	autofocus_id: "1405BD21A1067D4C"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_kitchen"
+	group: ""
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "1400CC4CF57D2152"
+	images: [
+		{
+			height: 0.5d
+			id: "1400091944FAA388"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: -0.9d
+		}
+		{
+			height: 0.5d
+			id: "140019566D2473F2"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 0.9d
+		}
+		{
+			height: 0.5d
+			id: "1400906BD4B09B56"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 2.7d
+		}
+		{
+			height: 0.5d
+			id: "140090150636F58F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
+			id: "1401E342E6AB7B34"
+			rewards: [{
+				id: "14011A41FAE0AC41"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/craft_knife"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:flint_knife"
+				}
+				id: "14012534CC9751D7"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:fishing_rod"
+			}
+			id: "140256F72EC1B5C3"
+			rewards: [{
+				id: "1402DDD8E106BBA3"
+				item: {
+					count: 1
+					id: "minecraft:campfire"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "sbw:quests/any_raw_fish"
+				criterion: ""
+				icon: {
+					id: "minecraft:fishing_rod"
+				}
+				id: "1402BEAFFA6716CF"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:wild_cabbages"
+			}
+			id: "1403AD470E18402B"
+			rewards: [{
+				count: 4
+				id: "1403380906B5403C"
+				item: {
+					count: 1
+					id: "minecraft:bone_meal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "sbw:quests/any_foraged_food"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:wild_cabbages"
+				}
+				id: "140336CC6EE86528"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "14045884EE15C55C"
+			rewards: [{
+				id: "1404D1FA3BC5C111"
+				item: {
+					count: 1
+					id: "minecraft:brick"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/use_cutting_board"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:cutting_board"
+				}
+				id: "14049BC9A33A9171"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: 1.8d
+		}
+		{
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "1405BD21A1067D4C"
+			rewards: [{
+				count: 2
+				id: "14056494340771C4"
+				item: {
+					count: 1
+					id: "minecraft:brick"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1405E0BCC0B49A04"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.8d
+		}
+		{
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "1406550694577003"
+			rewards: [{
+				count: 4
+				id: "14065EE3346E3936"
+				item: {
+					count: 1
+					id: "minecraft:bowl"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/place_cooking_pot"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:cooking_pot"
+				}
+				id: "1406902079593534"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 1.8d
+		}
+		{
+			icon: {
+				id: "farmersdelight:bacon_and_eggs"
+			}
+			id: "1407501B9E973E4B"
+			rewards: [{
+				id: "1407B9AB80B03436"
+				item: {
+					count: 1
+					id: "minecraft:brown_mushroom"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "14074244D7D32811"
+				item: { count: 1, id: "farmersdelight:bacon_and_eggs" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 3.6d
+		}
+		{
+			icon: {
+				id: "farmersdelight:cabbage_rolls"
+			}
+			id: "14083B19BAB50E47"
+			rewards: [{
+				count: 4
+				id: "1408D83322CC9FF2"
+				item: {
+					count: 1
+					id: "minecraft:dried_kelp"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "140808C766A3992E"
+				item: { count: 1, id: "farmersdelight:cabbage_rolls" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: 3.6d
+		}
+		{
+			icon: {
+				id: "farmersdelight:bone_broth"
+			}
+			id: "14099448621A2B95"
+			rewards: [
+				{
+					id: "14092367E14FF1EA"
+					item: {
+						count: 1
+						id: "minecraft:carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "1409152226AC87E8"
+					item: {
+						count: 1
+						id: "minecraft:potato"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1409F9738E8291BB"
+				item: { count: 1, id: "farmersdelight:bone_broth" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 3.6d
+		}
+		{
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "141007EA39847461"
+			rewards: [{
+				count: 3
+				id: "14105C30EFD8F4BE"
+				item: {
+					count: 1
+					id: "minecraft:wheat"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1410DB199E8D7944"
+				item: { count: 1, id: "farmersdelight:beef_stew" }
+				type: "item"
+			}]
+			x: 3.75d
+			y: 3.6d
+		}
+		{
+			icon: {
+				id: "farmersdelight:noodle_soup"
+			}
+			id: "14116527E0E8EC2D"
+			rewards: [{
+				count: 2
+				id: "1411D278A6782F10"
+				item: {
+					count: 1
+					id: "farmersdelight:onion"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1411B1566360943A"
+				item: { count: 1, id: "farmersdelight:noodle_soup" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: 5.4d
+		}
+		{
+			icon: {
+				id: "farmersdelight:shepherds_pie_block"
+			}
+			id: "1412E18197F54BDD"
+			rewards: [{
+				count: 2
+				id: "1412A41F714EDDB3"
+				item: {
+					count: 1
+					id: "minecraft:glow_berries"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/place_feast"
+				criterion: ""
+				icon: {
+					id: "farmersdelight:shepherds_pie_block"
+				}
+				id: "1412CCF83A69D4CD"
+				type: "advancement"
+			}]
+			x: 1.25d
+			y: 5.4d
+		}
+	]
+}

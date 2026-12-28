@@ -2,6 +2,7 @@
   "values": [
     "minecraft:bread",
     "minecraft:baked_potato",
+    "#c:foods/cooked_egg",
     "#c:foods/cooked_meat",
     "#c:foods/cooked_fish"
   ]

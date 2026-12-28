@@ -14,15 +14,19 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
-hash = "7983de14ca84c214dfddcffad9d56768a28c975255da5908ee0bdd7526aa98eb"
+hash = "44d6794c7c5e09b45f152150ee24b67c4a5c80074661a9c9adc537a347e80837"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_settled.snbt"
-hash = "4dab07b8531ea55af5adb336a1993a0850fab7b39474494bd1b06bafb9d3b351"
+hash = "e131afa30511d630df7014e0916841f6b3717dcad3cfc747da9d794cec97dbec"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/the_kitchen.snbt"
+hash = "70699cab8077733eac89a85b031c0c5042b13437b7a4f3b00db9448b6853d7c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop_guides.snbt"
-hash = "b913df390bc1374ed8c2f97eaebe7566fae8991c5690e812ed53e470989f2077"
+hash = "c95806b7118d03ed80d2cf6893f75289eb938fb89ac222ce0d3faed3c1211973"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +34,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6a577e021360d8a0306a4c49e60c9759dc8ceec17443d29678e61488cde86b9e"
+hash = "feb7a7064eb04bffef2fc8c73b4bf54905154ded1da0a25a97a82cf3b500de92"
 
 [[files]]
 file = "config/immersiveoverlays.json"
@@ -93,6 +97,14 @@ file = "kubejs/data/sbw/advancement/quests/any_bed.json"
 hash = "2b6694557f42dfb8cdc02c43543ed2729ac6abb81197e0c1684c7ca6093a095d"
 
 [[files]]
+file = "kubejs/data/sbw/advancement/quests/any_foraged_food.json"
+hash = "5303c01938a83d7c89292571e22c4d9fd4e022a9955a1ec53bfd81369b2c3233"
+
+[[files]]
+file = "kubejs/data/sbw/advancement/quests/any_raw_fish.json"
+hash = "bb6d43e1fdcac7408b91245ac8ed81a8d34706cdb979776fdcd1158ad2f42cad"
+
+[[files]]
 file = "kubejs/data/sbw/advancement/quests/any_simple_meal.json"
 hash = "ee4ef062757b34cbfad1c89642f6830a90752869f5e389ab5757d24724591ef0"
 
@@ -105,8 +117,12 @@ file = "kubejs/data/sbw/advancement/quests/first_scan.json"
 hash = "ece47dc50ec774a7325abbca34c45a52c7c3441d41748d7ee107a5300487b666"
 
 [[files]]
+file = "kubejs/data/sbw/tags/item/foraged_foods.json"
+hash = "35628a383a49692fba70feb39b6efe376746a91223197d0474be2a704e679b9a"
+
+[[files]]
 file = "kubejs/data/sbw/tags/item/simple_meals.json"
-hash = "664147a49ee2c72e9c44fc3e30620878b94ecfd3da8ce9051f75211d4dfe9e19"
+hash = "c30c9d7017cfbb1ee69762ee3b7ac31a198e508c23d32958b42d5de2f6fc810a"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"

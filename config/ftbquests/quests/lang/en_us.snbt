@@ -5,8 +5,14 @@
 	chapter.13005DD3F1B20393.title: "Workshop Guides"
 	chapter.1367DC18371A5819.chapter_subtitle: ["Your first night, and the day after"]
 	chapter.1367DC18371A5819.title: "Getting Settled"
+	chapter.1400CC4CF57D2152.chapter_subtitle: ["Find some food, set up a kitchen and cook what you've got."]
+	chapter.1400CC4CF57D2152.title: "The Kitchen"
 	image.136798E0E1EA1857.title: "Tonight"
 	image.1367FD2A54421FBC.title: "Tomorrow"
+	image.1400091944FAA388.title: "Find Food"
+	image.140019566D2473F2.title: "Set Up a Kitchen"
+	image.140090150636F58F.title: "Worth Working Towards"
+	image.1400906BD4B09B56.title: "Cook What You Find"
 	quest.10101FBBE8B4BBF6.quest_desc: [
 		"If the sun's going down, start with Light and Shelter. If you've already made camp, open Your First Workshop. You can come back to any of these tips later."
 		""
@@ -243,7 +249,7 @@
 		"The compass points to the nearest meteorite, and that's where you'll find certus quartz. The compass pops out as an item when you make it, so check the ground if you miss it."
 	]
 	quest.123038DF2D790420.title: "Looking Ahead"
-	quest.1317D8E2BC19AFF9.quest_desc: ["Cook what you have. If you're near a river, hit a few salmon in the water. A flint knife and a cutting board will turn one raw salmon into two slices and a little bone meal. Save that for your first crops."]
+	quest.1317D8E2BC19AFF9.quest_desc: ["Cook whatever you can find tonight. Meat and fish can go in a furnace, and so can a potato. When you want something better, open The Kitchen."]
 	quest.1317D8E2BC19AFF9.title: "Something to Eat"
 	quest.133C4BA351C8664D.quest_desc: ["Progress in this pack comes in tiers: you make a mechanism, put eight of them around a casing to build a machine, then turn that machine into something useful like a press or a pump. This chapter is one plan for automating all of that, and the Workshop Guides chapter helps with the hand crafting and the machines along the way."]
 	quest.133C4BA351C8664D.title: "How This Chapter Works"
@@ -256,7 +262,7 @@
 	quest.1361677D75EC0B7E.quest_desc: [
 		"Bring food, torches, a way home and a few empty inventory slots. If space keeps running out, save four leather, four string and a chest for a backpack. If you've tamed a horse and want to travel farther, use four leather and an iron ingot for a saddle instead."
 		""
-		"Look for cows in open grassland and forests, and finish them off with a knife for extra leather. Forest deer can drop leather too, and boar hide smelts into it."
+		"Look for cows in open grassland and forests. Forest deer can drop leather too, and boar hide smelts into it. The Kitchen explains how a knife gets you more from each cow."
 		""
 		"Take a spyglass with you. Hold it on an animal you haven't recorded yet to add it to your Field Guide, which opens from a button in your inventory."
 	]
@@ -271,6 +277,64 @@
 	quest.13C61406C4459F82.title: "A Place to Wake Up"
 	quest.13E4018D71F8C143.quest_desc: ["A few torches and a door are enough for your first night. If you haven't found coal, smelt a log into charcoal using planks as fuel. Light the inside of your shelter and close off the entrance."]
 	quest.13E4018D71F8C143.title: "Light and Shelter"
+	quest.1401E342E6AB7B34.quest_desc: [
+		"Put one flint above a stick to make a knife, then use it to finish off food animals. Cows, horses, donkeys and llamas give an extra leather, chickens an extra feather and rabbits an extra hide. Pigs sometimes drop a ham as well. Deer, boar and other wildlife drop the same either way."
+		""
+		"Fight monsters with a sword, because it hits much harder. Got iron to spare? One ingot in place of the flint makes a knife that lasts longer."
+	]
+	quest.1401E342E6AB7B34.title: "The Right Blade"
+	quest.140256F72EC1B5C3.quest_desc: ["Three sticks and two string make a fishing rod, and you don't need any bait. What bites depends on where you are, so try rivers, lakes and the sea. If you'd rather not wait, look for salmon in a river and hit them."]
+	quest.140256F72EC1B5C3.title: "Gone Fishing"
+	quest.1403AD470E18402B.quest_desc: [
+		"Pick mushrooms and look for wild crops as you travel. Break a wild crop and replant what it drops, because one is enough to start a farm."
+		""
+		"- Beaches: cabbage and beetroot"
+		"- Plains and forests: carrot and onion"
+		"- Mountains and taiga: potato"
+		"- Savanna and desert: tomato"
+		"- Swamps and jungles: rice, planted in shallow water"
+		""
+		"Village farms are worth a visit too."
+	]
+	quest.1403AD470E18402B.title: "Off the Land"
+	quest.14045884EE15C55C.quest_desc: [
+		"Four planks and two sticks make a cutting board. Put food on it, then use your knife. One porkchop becomes two bacon, and beef becomes mince."
+		""
+		"Cut up any fish you catch. Most of them can't be cooked whole, but their fillets can."
+	]
+	quest.14045884EE15C55C.title: "Cutting Board"
+	quest.1405BD21A1067D4C.quest_desc: [
+		"Make a skillet from four iron and a brick. Stand right beside a lit campfire with the skillet in one hand and raw food in the other, then hold right-click to fry it."
+		""
+		"A campfire takes three logs, three sticks and a piece of coal or charcoal. It never needs more fuel, and it can cook four things by itself."
+	]
+	quest.1405BD21A1067D4C.title: "Skillet"
+	quest.1406550694577003.quest_desc: [
+		"A cooking pot takes five iron, two bricks, a wooden shovel and a bucket of water. Set it on a lit campfire, add your ingredients and keep some bowls handy. Look it up in EMI to see everything it can make."
+		""
+		"Later, a stove does the campfire's job indoors. It takes three iron, four brick blocks and a campfire."
+	]
+	quest.1406550694577003.title: "Cooking Pot"
+	quest.1407501B9E973E4B.quest_desc: ["No crops needed. Slice a porkchop into two bacon, then fry both with two eggs. Craft them together with a bowl. Duck and goose eggs work too."]
+	quest.1407501B9E973E4B.title: "Hunted: Bacon and Eggs"
+	quest.14083B19BAB50E47.quest_desc: [
+		"Fried fillets are a meal by themselves. For something better, put one in the cooking pot with a cabbage leaf. A knife cuts each cabbage into two leaves."
+		""
+		"Rolls work with almost anything, so use raw meat, a mushroom or a vegetable if the fish aren't biting."
+	]
+	quest.14083B19BAB50E47.title: "Caught: Cabbage Rolls"
+	quest.14099448621A2B95.quest_desc: ["A bone and a mushroom in the cooking pot make a surprisingly filling meal. Skeletons have the bones, and dark forests and caves are good places to look for mushrooms."]
+	quest.14099448621A2B95.title: "Foraged: Bone Broth"
+	quest.141007EA39847461.quest_desc: ["Put raw beef, a carrot and a potato in the cooking pot. Venison works just as well as beef. Replant some of each crop, and the next stew only costs you a trip hunting."]
+	quest.141007EA39847461.title: "Grown: Beef Stew"
+	quest.14116527E0E8EC2D.quest_desc: [
+		"Once you have wheat, this is one of the best dinners around. It fills seven drumsticks and stops you getting hungry for five minutes."
+		""
+		"Craft three wheat and an egg into dough, then slice a piece into pasta on your cutting board. Cook the pasta with another egg, dried kelp and a piece of raw bacon."
+	]
+	quest.14116527E0E8EC2D.title: "Noodle Soup"
+	quest.1412E18197F54BDD.quest_desc: ["Put a whole feast on the table. Shepherd's Pie takes two baked potatoes, three cooked mutton, two onions, milk and a bowl, and it serves four. Everyone brings a bowl and helps themselves."]
+	quest.1412E18197F54BDD.title: "Feed a Crowd"
 	task.10103DBEA8DDB80F.title: "Got it"
 	task.10E0610DEB13BFF8.title: "My tree farm makes slabs"
 	task.10E07CD24BFA13EC.title: "Any wooden slab"
@@ -287,8 +351,14 @@
 	task.11D1A1A0B2976DEE.title: "My setup turns deepslate into magma blocks"
 	task.11E10881FC867F83.title: "My setup washes magma blocks into obsidian"
 	task.12080405E37F23BC.title: "My line makes Hardened Mechanisms"
-	task.13176BF3A35AE5F1.title: "Any bread, baked potato, or cooked meat or fish"
+	task.13176BF3A35AE5F1.title: "Any bread, baked potato, fried egg, or cooked meat or fish"
 	task.133CE672493C03A2.title: "Got it"
 	task.136199AFA3CE93D8.title: "Scan an animal through a spyglass"
 	task.13C66BB64A78A623.title: "Any bed"
+	task.14012534CC9751D7.title: "Any Farmer's Delight knife"
+	task.1402BEAFFA6716CF.title: "Any raw fish"
+	task.140336CC6EE86528.title: "Any mushroom or wild crop"
+	task.14049BC9A33A9171.title: "Cut something on a cutting board"
+	task.1406902079593534.title: "Place a cooking pot"
+	task.1412CCF83A69D4CD.title: "Place any feast"
 }
