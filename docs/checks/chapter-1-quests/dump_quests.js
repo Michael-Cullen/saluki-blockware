@@ -109,7 +109,30 @@ function sbwQuests() {
   root.add('copper_path', alone(copper.concat(axial, hydraulic)))
   root.add('locomotive_path', alone(locomotive.concat(axial, hardened)))
   // Getting Settled and every Workshop Guide can be done first, in any order.
-  root.add('guides_alone', alone(all.filter(q => q.isOptional() && String(q.getTitle().getString()) != 'How This Chapter Works').reverse()))
+  root.add('guides_alone', alone(all.filter(q => String(q.getChapter().getTitle().getString()) != 'Chapter 1').reverse()))
+
+  // A chapter should count as complete after its last required quest, whichever that is, and not
+  // after any one quest.
+  const doneEarly = new JsonObject()
+  file.getAllChapters().forEach(chapter => {
+    const wrong = new JsonArray()
+    const mine = all.filter(q => q.getChapter() == chapter)
+    const finish = (team, quest) => quest.getTasks().forEach(t => team.setProgress(t, t.getMaxProgress()))
+    mine.forEach(quest => {
+      const name = String(quest.getTitle().getString())
+      const single = file.getOrCreateTeamData(UUID.randomUUID())
+      finish(single, quest)
+      if (single.isCompleted(chapter)) wrong.add('after only ' + name)
+      if (quest.isOptional()) return
+      const team = file.getOrCreateTeamData(UUID.randomUUID())
+      all.forEach(q => { if (q != quest) finish(team, q) })
+      if (team.isCompleted(chapter)) wrong.add('without ' + name)
+      finish(team, quest)
+      if (!team.isCompleted(chapter)) wrong.add('not even after ' + name)
+    })
+    doneEarly.add(String(chapter.getCodeString()), wrong)
+  })
+  root.add('chapters_done_early', doneEarly)
 
   // The four supplies in all 24 orders: each finishes by itself, and the alloy follows.
   const orders = new JsonObject()

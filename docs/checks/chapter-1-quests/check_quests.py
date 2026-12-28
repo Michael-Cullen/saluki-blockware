@@ -8,7 +8,8 @@ dump.json comes from docs/checks/chapter-1/dump.js, quests.json from dump_quests
 2. No dependency loops, nothing consumed, item tasks ask for one.
 3. Every quest in the plan can be done using only what earlier quests unlock. Getting Settled,
    Workshop Guides and First Iron Sheet are always open, so what they make counts from the start.
-4. The plan has its agreed dependencies. Getting Settled and the guides are optional and have none.
+4. The plan has its agreed dependencies. Getting Settled and the guides have none, and the guides
+   are optional. A chapter that announces itself only does so when its last required quest is done.
    Every line is drawn, and none points up, crosses another or touches another quest or a heading.
 5. The three running lines give a reward, under the ids those rewards have always had. It opens
    after every upstream quest, the sample and the checkmark. Five quests in Getting Settled give a
@@ -82,7 +83,7 @@ title = {i: lang.get(f'quest.{i}.title', i) for i in quests}
 
 GUIDES = {q['id'] for c in chapters if c['filename'] == 'workshop_guides' for q in c['quests']}
 SETTLED = {q['id'] for c in chapters if c['filename'] == 'getting_settled' for q in c['quests']}
-TIPS = GUIDES | SETTLED  # optional, with no dependencies
+TIPS = GUIDES | SETTLED  # no dependencies
 # Quests nothing waits for. What they make counts from the start.
 OPEN = TIPS | {i for i, t in title.items() if t == 'First Iron Sheet'}
 
@@ -337,6 +338,10 @@ PLAN = {
     'The Hardened Line': {'Washed Obsidian', 'The Axial Line'},
     'Looking Ahead': {'The Axial Line'},  # the way to chapter 2 needs neither branch
 }
+for c in chapters:
+    # FTB Quests calls a chapter complete once any quest is done and only optional ones are left.
+    if not c.get('disable_toast') and live['chapters_done_early'][c['id']]:
+        problems.append(f'{lang[f"chapter.{c["id"]}.title"]} is announced too soon: {live["chapters_done_early"][c["id"]]}')
 by_title = {t: i for i, t in title.items()}
 if len(by_title) != len(quests) or set(PLAN) != {title[i] for i in quests if i not in TIPS}:
     problems.append(f'the plan has the wrong quests: {sorted(set(PLAN) ^ {title[i] for i in quests if i not in TIPS})}')
@@ -345,7 +350,7 @@ for i, q in quests.items():
     want = set() if i in TIPS else PLAN.get(title[i], got)
     if got != want:
         problems.append(f'{title[i]} should depend on {sorted(want)}, not {sorted(got)}')
-    optional = i in TIPS or title[i] == 'How This Chapter Works'
+    optional = i in GUIDES or title[i] in ('Welcome', 'How This Chapter Works')
     if bool(q.get('optional')) != optional:
         problems.append(f'{title[i]} should {"" if optional else "not "}be optional')
     if i not in TIPS and title[i] not in ('How This Chapter Works', 'First Iron Sheet', 'A Saw', 'Looking Ahead'):

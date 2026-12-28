@@ -53,7 +53,6 @@
 				id: "minecraft:torch"
 			}
 			id: "13E4018D71F8C143"
-			optional: true
 			rewards: [{
 				count: 4
 				id: "13E494EE7B064FC2"
@@ -76,7 +75,6 @@
 				id: "minecraft:cooked_salmon"
 			}
 			id: "1317D8E2BC19AFF9"
-			optional: true
 			rewards: [{
 				id: "131796A5C5FD3849"
 				item: {
@@ -102,7 +100,6 @@
 				id: "minecraft:red_bed"
 			}
 			id: "13C61406C4459F82"
-			optional: true
 			rewards: [{
 				count: 2
 				id: "13C62D8A542E896C"
@@ -129,7 +126,6 @@
 				id: "minecraft:chest"
 			}
 			id: "13532C0D384C7EEE"
-			optional: true
 			rewards: [{
 				id: "1353B2ECB0E82D66"
 				item: {
@@ -151,7 +147,6 @@
 				id: "minecraft:spyglass"
 			}
 			id: "1361677D75EC0B7E"
-			optional: true
 			tasks: [{
 				advancement: "sbw:quests/first_scan"
 				criterion: ""
@@ -169,7 +164,6 @@
 				id: "create:andesite_alloy"
 			}
 			id: "1386F4C66F5A8D7E"
-			optional: true
 			rewards: [{
 				count: 2
 				id: "13860EF6D2561D48"
