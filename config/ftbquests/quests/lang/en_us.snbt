@@ -6,7 +6,7 @@
 	quest.10101FBBE8B4BBF6.quest_desc: [
 		"Progress in this pack comes in tiers: you make a mechanism, put eight of them around a casing to build a machine, then turn that machine into something useful like a press or a pump. This chapter is one plan for automating all of that, and the Workshop Guides chapter helps with the hand crafting and the machines along the way."
 		""
-		"Click an item in a quest to see its recipe, or point at any item and press R for its recipe or U for what it's used in."
+		"Click an item in a quest to see its recipe, or point at any item and press R for its recipe or U for what it's used in, and if EMI shows a list of options, click one to see where it comes from."
 		""
 		"To see the heights where an ore is found, hover over its ore block in EMI, such as Iron Ore, press R and choose Ore Generation."
 	]

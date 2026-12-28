@@ -26,7 +26,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "169d513192a0c8a22e02b8159bd67f56320e694ac7504a06ac61ddbbf06beafd"
+hash = "cd383572bac5e77cfec9ffb910310d71aaa4468f4da63e3a3515d7213b685891"
 
 [[files]]
 file = "config/immersiveoverlays.json"
