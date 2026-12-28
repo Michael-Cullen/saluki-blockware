@@ -113,6 +113,10 @@ file = "kubejs/server_scripts/sbw_chapter1.js"
 hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_food.js"
+hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
+
+[[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
 hash = "cfc27178e35adc100ae2d800a84a20060f8cdf37ed885da3746965889d615c34"
 
