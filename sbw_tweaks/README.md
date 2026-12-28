@@ -6,6 +6,7 @@ Saluki Blockware's own small mod. It is source for the pack, not part of it: `.p
 
 - Applied Energistics 2 meteorites hold plain certus quartz blocks where AE2 would place budding certus quartz. Only newly generated chunks are affected.
 - The Farmer's Delight Cooking Pot is the only screen with a recipe book. This needs both files in `config/nerb/`: `client.yaml` lets recipe books work at all, and `server.yaml` lists the recipes players can unlock. A Cooking Pot recipe added with an ID outside `farmersdelight:cooking/` must be added to that list, and needs an advancement that unlocks it.
+- Streams Reflowing's waterfalls fade to silence 4 blocks away. Its `sounds.json` can't do this, because the sounds play with attenuation off. Players can change `waterfallSoundRange` in `config/sbw_tweaks-client.toml`. Its other stream sounds are left alone.
 
 ## Build
 
@@ -16,4 +17,4 @@ From this folder, with any JDK 17 or newer (Gradle downloads the JDK 21 it compi
 cd .. && packwiz refresh
 ```
 
-`installToPack` replaces the old `mods/sbw_tweaks-*.jar`. Raise `mod_version` in `gradle.properties` for each change. When the pack's AE2 or NeoForge version changes, update it there too, and check that `MeteoritePlacer.getQuartzBudList` still exists in AE2's source. Do the same for Farmer's Delight and `CookingPotRecipeBookComponent`.
+`installToPack` replaces the old `mods/sbw_tweaks-*.jar`. Raise `mod_version` in `gradle.properties` for each change. When the pack's AE2 or NeoForge version changes, update it there too, and check that `MeteoritePlacer.getQuartzBudList` still exists in AE2's source. Do the same for Farmer's Delight and `CookingPotRecipeBookComponent`. After a Streams Reflowing update, check that its waterfall sound names still start with `waterfall_`.
