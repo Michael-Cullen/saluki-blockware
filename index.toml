@@ -37,6 +37,10 @@ file = "config/industrialforegoing/machine-core.toml"
 hash = "08dc20c7e5c108149a64203eb44f1d2c45090488c8bdd8ac5b6d32a6f25b6389"
 
 [[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "1263faacbe5b16338ce8e1dc431cab3360793c7abe3857b9457272e29c94ea6f"
+
+[[files]]
 file = "config/nerb/client.yaml"
 hash = "48915f0519a4da52f3cc103db4227d42a83eb7df62666559b8d9e3497522bca0"
 
