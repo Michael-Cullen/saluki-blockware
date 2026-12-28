@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "157a41168cac25d9b35fe60a4857cad462ec67e5d73c181d1d2c30881ed535d4"
+preserve = true
+
+[[files]]
 file = "config/emi_ores-client.json"
 hash = "2591819596737fc3225362de41f1ae4dacc28c8889c5931384eb5d713ac69f39"
 
