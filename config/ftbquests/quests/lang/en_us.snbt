@@ -17,6 +17,12 @@
 		"Bricks are half of every batch of andesite alloy, so smelt plenty."
 	]
 	quest.101575F61E55CEE3.title: "Algal Brick"
+	quest.10180D4E62936ECF.quest_desc: [
+		"Make this the job of your first Andesite Machine. Place the machine, right-click it with a block of iron to turn it into a Mechanical Press, then press an iron ingot into a sheet."
+		""
+		"Use the sheet on your next Andesite Machine and it becomes a Mechanical Saw, ready for your tree farm. You don't need any redstone for this, and you can start with a different machine instead, but there's no undo."
+	]
+	quest.10180D4E62936ECF.title: "First Iron Sheet"
 	quest.10207FF1F0D7CE9E.quest_desc: [
 		"Craft algal bricks with andesite to make andesite alloy."
 		""

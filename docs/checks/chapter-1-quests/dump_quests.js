@@ -86,7 +86,7 @@ function sbwQuests() {
   root.add('in_order', play(all))
   root.add('ahead', play(all.filter(q => q.hasDependencies()).reverse().concat(first)))
 
-  // Each plan alone, without Welcome, the other branch or any Workshop Guide.
+  // Each plan alone, without Welcome, First Iron Sheet, the other branch or any Workshop Guide.
   const supplies = named(['Endless Andesite', 'Endless Clay', 'Kelp Farm', 'Tree Farm and Slabs'])
   const axial = supplies.concat(named(['Algal Brick Line', 'Mixed Andesite Alloy', 'A Saw', 'The Axial Line']))
   const copper = named(['Latex', 'Rubber Line']), hydraulic = named(['The Hydraulic Line'])

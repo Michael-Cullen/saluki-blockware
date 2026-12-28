@@ -6,14 +6,15 @@ dump.json comes from docs/checks/chapter-1/dump.js, quests.json from dump_quests
 
 1. Every item, icon, dependency and text key resolves, and the server loaded the same book.
 2. No dependency loops, nothing consumed, item tasks ask for one.
-3. Every quest in the plan can be done using only what earlier quests unlock. Workshop Guides are
-   always open, so what they make counts from the start.
+3. Every quest in the plan can be done using only what earlier quests unlock. Workshop Guides and
+   First Iron Sheet are always open, so what they make counts from the start.
 4. The plan has its agreed dependencies, and the guides have none. Every line is drawn, and none
    points up, crosses another or touches another quest.
 5. Only the three running lines give a reward, under the ids those rewards have always had. It opens
    after every upstream quest, the sample and the checkmark, and each player can claim it once.
 6. The simulated playthroughs finished: in order, by a player who is far ahead, with the four
-   supplies in every order, and without ever touching Welcome, the guides or the other branch.
+   supplies in every order, and without ever touching Welcome, First Iron Sheet,
+   the guides or the other branch.
 """
 import json
 import math
@@ -79,6 +80,8 @@ items = set(live['items'])
 title = {i: lang.get(f'quest.{i}.title', i) for i in quests}
 
 GUIDES = {q['id'] for c in chapters if c['filename'] == 'workshop_guides' for q in c['quests']}
+# Quests nothing waits for. What they make counts from the start.
+OPEN = GUIDES | {i for i, t in title.items() if t == 'First Iron Sheet'}
 
 # Samples where any item in a tag will do. FTB Quests can't ask for a tag, so a hidden advancement does.
 SAMPLES = {'sbw:quests/any_wooden_slab': 'minecraft:wooden_slabs'}
@@ -290,7 +293,7 @@ for i in quests:
     if i in GUIDES:  # open from the start, so all that matters is that they can be done at some point
         done = set(quests)
     else:
-        done = ancestors.get(i, set()) | {i} | GUIDES
+        done = ancestors.get(i, set()) | {i} | OPEN
     have = reachable({item for item, where in own_quest.items() if not where & done})
     for item in asked(i, False) - have:
         problems.append(f'{title[i]}: {item} needs something from a later quest')
@@ -311,7 +314,7 @@ for i in quests:
 # ---- 4. the agreed shape, and a readable layout
 SUPPLIES = {'Tree Farm and Slabs', 'Kelp Farm', 'Endless Clay', 'Endless Andesite'}
 PLAN = {
-    'Welcome': set(), 'A Saw': set(), **{s: set() for s in SUPPLIES},
+    'Welcome': set(), 'First Iron Sheet': set(), 'A Saw': set(), **{s: set() for s in SUPPLIES},
     'Algal Brick Line': {'Kelp Farm', 'Endless Clay'}, 'Mixed Andesite Alloy': {'Algal Brick Line', 'Endless Andesite'},
     'The Axial Line': {'Mixed Andesite Alloy', 'Tree Farm and Slabs', 'A Saw'},
     'Latex': set(), 'Rubber Line': {'Latex'}, 'The Hydraulic Line': {'Rubber Line', 'The Axial Line'},
@@ -329,7 +332,7 @@ for i, q in quests.items():
         problems.append(f'{title[i]} should depend on {sorted(want)}, not {sorted(got)}')
     if bool(q.get('optional')) != (i in GUIDES or title[i] == 'Welcome'):
         problems.append(f'{title[i]} should {"" if i in GUIDES or title[i] == "Welcome" else "not "}be optional')
-    if i not in GUIDES and title[i] not in ('Welcome', 'A Saw', 'Looking Ahead'):
+    if i not in GUIDES and title[i] not in ('Welcome', 'First Iron Sheet', 'A Saw', 'Looking Ahead'):
         kinds = sorted(t['type'] == 'checkmark' for t in q['tasks'])
         if kinds != [False, True] or any(t.get('optional_task') for t in q['tasks']):
             problems.append(f'{title[i]} needs exactly one sample and one build checkmark')
