@@ -3,8 +3,12 @@
 	chapter.1000DE47C7BFA185.title: "Chapter 1"
 	chapter.13005DD3F1B20393.chapter_subtitle: ["Optional help, in any order"]
 	chapter.13005DD3F1B20393.title: "Workshop Guides"
+	chapter.1367DC18371A5819.chapter_subtitle: ["Your first night, and the day after"]
+	chapter.1367DC18371A5819.title: "Getting Settled"
+	image.136798E0E1EA1857.title: "Tonight"
+	image.1367FD2A54421FBC.title: "Tomorrow"
 	quest.10101FBBE8B4BBF6.quest_desc: [
-		"Progress in this pack comes in tiers: you make a mechanism, put eight of them around a casing to build a machine, then turn that machine into something useful like a press or a pump. This chapter is one plan for automating all of that, and the Workshop Guides chapter helps with the hand crafting and the machines along the way."
+		"If the sun's going down, start with Light and Shelter. If you've already made camp, open Your First Workshop. You can come back to any of these tips later."
 		""
 		"Click an item in a quest to see its recipe, or point at any item and press R for its recipe or U for what it's used in, and if EMI shows a list of options, click one to see where it comes from."
 		""
@@ -239,6 +243,34 @@
 		"The compass points to the nearest meteorite, and that's where you'll find certus quartz. The compass pops out as an item when you make it, so check the ground if you miss it."
 	]
 	quest.123038DF2D790420.title: "Looking Ahead"
+	quest.1317D8E2BC19AFF9.quest_desc: ["Cook what you have. If you're near a river, hit a few salmon in the water. A flint knife and a cutting board will turn one raw salmon into two slices and a little bone meal. Save that for your first crops."]
+	quest.1317D8E2BC19AFF9.title: "Something to Eat"
+	quest.133C4BA351C8664D.quest_desc: ["Progress in this pack comes in tiers: you make a mechanism, put eight of them around a casing to build a machine, then turn that machine into something useful like a press or a pump. This chapter is one plan for automating all of that, and the Workshop Guides chapter helps with the hand crafting and the machines along the way."]
+	quest.133C4BA351C8664D.title: "How This Chapter Works"
+	quest.13532C0D384C7EEE.quest_desc: [
+		"Pick somewhere you'll recognise on the way back. Fresh water is handy for crops and a water wheel, but you can bring water home in a bucket. Leave room beside your shelter for a workshop."
+		""
+		"Put down a chest, save a little food and a spare pick, then press M to open the map, right-click your camp and add a waypoint."
+	]
+	quest.13532C0D384C7EEE.title: "Make Camp"
+	quest.1361677D75EC0B7E.quest_desc: [
+		"Bring food, torches, a way home and a few empty inventory slots. If space keeps running out, save four leather, four string and a chest for a backpack. If you've tamed a horse and want to travel farther, use four leather and an iron ingot for a saddle instead."
+		""
+		"Look for cows in open grassland and forests, and finish them off with a knife for extra leather. Forest deer can drop leather too, and boar hide smelts into it."
+		""
+		"Take a spyglass with you. Hold it on an animal you haven't recorded yet to add it to your Field Guide, which opens from a button in your inventory."
+	]
+	quest.1361677D75EC0B7E.title: "Pack for a Trip"
+	quest.1386F4C66F5A8D7E.quest_desc: [
+		"Already have andesite alloy? Aim to press your first iron sheet. Save ten iron ingots: nine for the block that turns your first Andesite Machine into a Mechanical Press, and one to press. You can leave the hunt for redstone until later."
+		""
+		"Still gathering supplies? Bring home wood, kelp, clay and andesite as you find them. Chapter 1 shows how they fit together."
+	]
+	quest.1386F4C66F5A8D7E.title: "Your First Workshop"
+	quest.13C61406C4459F82.quest_desc: ["Use a bed to set your respawn point. Leave it in place when you head out. No sheep nearby? Stay in your lit shelter overnight and try open grassland in the morning."]
+	quest.13C61406C4459F82.title: "A Place to Wake Up"
+	quest.13E4018D71F8C143.quest_desc: ["A few torches and a door are enough for your first night. If you haven't found coal, smelt a log into charcoal using planks as fuel. Light the inside of your shelter and close off the entrance."]
+	quest.13E4018D71F8C143.title: "Light and Shelter"
 	task.10103DBEA8DDB80F.title: "Got it"
 	task.10E0610DEB13BFF8.title: "My tree farm makes slabs"
 	task.10E07CD24BFA13EC.title: "Any wooden slab"
@@ -255,4 +287,8 @@
 	task.11D1A1A0B2976DEE.title: "My setup turns deepslate into magma blocks"
 	task.11E10881FC867F83.title: "My setup washes magma blocks into obsidian"
 	task.12080405E37F23BC.title: "My line makes Hardened Mechanisms"
+	task.13176BF3A35AE5F1.title: "Any bread, baked potato, or cooked meat or fish"
+	task.133CE672493C03A2.title: "Got it"
+	task.136199AFA3CE93D8.title: "Scan an animal through a spyglass"
+	task.13C66BB64A78A623.title: "Any bed"
 }

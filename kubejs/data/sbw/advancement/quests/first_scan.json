@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "scanned": {
+      "trigger": "fieldguide:scan_entity"
+    }
+  }
+}

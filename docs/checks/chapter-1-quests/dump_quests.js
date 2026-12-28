@@ -63,6 +63,18 @@ function sbwQuests() {
   })
   root.add('quests', quests)
 
+  // The headings: images whose title is drawn on them.
+  const headings = new JsonObject()
+  file.getAllChapters().forEach(chapter => chapter.getImages().forEach(image => {
+    if (!image.shouldDrawTextOnImage()) return
+    const h = new JsonObject()
+    h.addProperty('title', String(image.getTitle().getString()))
+    h.addProperty('x', image.getX())
+    h.addProperty('y', image.getY())
+    headings.add(String(image.getCodeString()), h)
+  }))
+  root.add('headings', headings)
+
   // Playthroughs. "ahead" does every task before the first quest, then the first quest.
   // Quests with only optional tasks get just their last one, to prove any one is enough.
   const play = (order, mustFinish) => {
@@ -86,7 +98,8 @@ function sbwQuests() {
   root.add('in_order', play(all))
   root.add('ahead', play(all.filter(q => q.hasDependencies()).reverse().concat(first)))
 
-  // Each plan alone, without Welcome, First Iron Sheet, the other branch or any Workshop Guide.
+  // Each plan alone, without How This Chapter Works, First Iron Sheet, Getting Settled,
+  // the other branch or any Workshop Guide.
   const supplies = named(['Endless Andesite', 'Endless Clay', 'Kelp Farm', 'Tree Farm and Slabs'])
   const axial = supplies.concat(named(['Algal Brick Line', 'Mixed Andesite Alloy', 'A Saw', 'The Axial Line']))
   const copper = named(['Latex', 'Rubber Line']), hydraulic = named(['The Hydraulic Line'])
@@ -95,8 +108,8 @@ function sbwQuests() {
   root.add('main_path', alone(axial.concat(named(['Looking Ahead']))))
   root.add('copper_path', alone(copper.concat(axial, hydraulic)))
   root.add('locomotive_path', alone(locomotive.concat(axial, hardened)))
-  // Every Workshop Guide can be done first, in any order.
-  root.add('guides_alone', alone(all.filter(q => q.isOptional() && String(q.getTitle().getString()) != 'Welcome').reverse()))
+  // Getting Settled and every Workshop Guide can be done first, in any order.
+  root.add('guides_alone', alone(all.filter(q => q.isOptional() && String(q.getTitle().getString()) != 'How This Chapter Works').reverse()))
 
   // The four supplies in all 24 orders: each finishes by itself, and the alloy follows.
   const orders = new JsonObject()
@@ -109,7 +122,7 @@ function sbwQuests() {
   permute(supplies, [])
   root.add('supply_orders', orders)
 
-  // A line's reward opens only once every upstream quest, the sample and the checkmark are done,
+  // A reward opens only once every upstream quest and all of its own tasks are done,
   // whichever comes last. Each player on the team then claims it once.
   const player = UUID.randomUUID(), teammate = UUID.randomUUID()
   const rewards = new JsonObject()
@@ -137,9 +150,14 @@ function sbwQuests() {
   })
   root.add('reward_gates', rewards)
 
-  // What the hidden "any slab" advancement really accepts.
+  // Which hidden advancements loaded, and what the ones that ask for an item really accept.
+  const advancements = new JsonArray()
+  file.server.getAdvancements().getAllAdvancements().forEach(a => {
+    if (String(a.id()).startsWith('sbw:quests/')) advancements.add(String(a.id()))
+  })
+  root.add('advancements', advancements)
   const samples = new JsonObject()
-  ;['any_wooden_slab'].forEach(name => {
+  ;['any_wooden_slab', 'any_bed', 'any_simple_meal'].forEach(name => {
     const accepted = new JsonArray()
     const holder = file.server.getAdvancements().get(ResourceLocation.parse('sbw:quests/' + name))
     const rule = holder.value().criteria().get('has_item').triggerInstance().items().get(0)

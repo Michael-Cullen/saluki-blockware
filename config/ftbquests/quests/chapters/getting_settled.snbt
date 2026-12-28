@@ -1,0 +1,191 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_settled"
+	group: ""
+	icon: {
+		id: "minecraft:campfire"
+	}
+	id: "1367DC18371A5819"
+	images: [
+		{
+			height: 0.5d
+			id: "136798E0E1EA1857"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.0d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			height: 0.5d
+			id: "1367FD2A54421FBC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.0d
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "10101FBBE8B4BBF6"
+			optional: true
+			shape: "gear"
+			tasks: [{
+				id: "10103DBEA8DDB80F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "13E4018D71F8C143"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "13E494EE7B064FC2"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "13E4DE7E5A4D9D55"
+				item: { count: 1, id: "minecraft:torch" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:cooked_salmon"
+			}
+			id: "1317D8E2BC19AFF9"
+			optional: true
+			rewards: [{
+				id: "131796A5C5FD3849"
+				item: {
+					count: 1
+					id: "farmersdelight:cutting_board"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "sbw:quests/any_simple_meal"
+				criterion: ""
+				icon: {
+					id: "minecraft:cooked_salmon"
+				}
+				id: "13176BF3A35AE5F1"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "13C61406C4459F82"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "13C62D8A542E896C"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "sbw:quests/any_bed"
+				criterion: ""
+				icon: {
+					id: "minecraft:red_bed"
+				}
+				id: "13C66BB64A78A623"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "13532C0D384C7EEE"
+			optional: true
+			rewards: [{
+				id: "1353B2ECB0E82D66"
+				item: {
+					count: 1
+					id: "minecraft:spyglass"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "13530F921BD27A07"
+				item: { count: 1, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "1361677D75EC0B7E"
+			optional: true
+			tasks: [{
+				advancement: "sbw:quests/first_scan"
+				criterion: ""
+				icon: {
+					id: "minecraft:spyglass"
+				}
+				id: "136199AFA3CE93D8"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "1386F4C66F5A8D7E"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "13860EF6D2561D48"
+				item: {
+					count: 1
+					id: "create:shaft"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1386F99E09289A9D"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+	]
+}

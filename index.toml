@@ -14,11 +14,15 @@ hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
-hash = "ff8bdda0c86f93577cd160c86baa868f1cb60ab9c4c771cceab29ec8228955f1"
+hash = "35078cb066a1a3ebeceabc54cd8754c59b9dbc6a37270ad6feeb0a87f5142960"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/getting_settled.snbt"
+hash = "8b981bbcfe8868c021af8616bebe344bcd681ce5170907868d93d0798961c495"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop_guides.snbt"
-hash = "64b520b9516b545d31993c8cdd382e1f7843a87c1cd61b2a878c802981fcca34"
+hash = "b913df390bc1374ed8c2f97eaebe7566fae8991c5690e812ed53e470989f2077"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -26,7 +30,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7a10d2dc2ffc820feea01c8653c2d9f4b522ad303f9fb975c66ad69209fca71f"
+hash = "6a577e021360d8a0306a4c49e60c9759dc8ceec17443d29678e61488cde86b9e"
 
 [[files]]
 file = "config/immersiveoverlays.json"
@@ -57,6 +61,10 @@ file = "kubejs/assets/sbw/textures/block/locomotive_machine.png"
 hash = "b57916f143bcf0e1a0b79c4b098ab9bebee95b59e43e15d4bc067d4e379d4b9a"
 
 [[files]]
+file = "kubejs/assets/sbw/textures/gui/blank.png"
+hash = "50b068e07b4bf235705c19b77da49fdbbc7e98ddc0a46f1c6659cca98c963904"
+
+[[files]]
 file = "kubejs/assets/sbw/textures/item/axial_mechanism.png"
 hash = "2e26891c31d28e374b70b4046ada7f3bfc340e4903d75041629de6af4d0b13d5"
 
@@ -81,8 +89,24 @@ file = "kubejs/assets/sbw/textures/item/incomplete_hydraulic_mechanism.png"
 hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
 
 [[files]]
+file = "kubejs/data/sbw/advancement/quests/any_bed.json"
+hash = "2b6694557f42dfb8cdc02c43543ed2729ac6abb81197e0c1684c7ca6093a095d"
+
+[[files]]
+file = "kubejs/data/sbw/advancement/quests/any_simple_meal.json"
+hash = "ee4ef062757b34cbfad1c89642f6830a90752869f5e389ab5757d24724591ef0"
+
+[[files]]
 file = "kubejs/data/sbw/advancement/quests/any_wooden_slab.json"
 hash = "379a7f2f89520c1efaf24ecd446fe9852e1da243acc3863a792af73046dc795a"
+
+[[files]]
+file = "kubejs/data/sbw/advancement/quests/first_scan.json"
+hash = "ece47dc50ec774a7325abbca34c45a52c7c3441d41748d7ee107a5300487b666"
+
+[[files]]
+file = "kubejs/data/sbw/tags/item/simple_meals.json"
+hash = "664147a49ee2c72e9c44fc3e30620878b94ecfd3da8ce9051f75211d4dfe9e19"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"

@@ -1,4 +1,4 @@
-"""Checks the chapter 1 quest book against a real server.
+"""Checks the quest book, from Getting Settled to the end of chapter 1, against a real server.
 
   python docs/checks/chapter-1-quests/check_quests.py <server>/kubejs/dump.json <server>/kubejs/quests.json
 
@@ -6,15 +6,16 @@ dump.json comes from docs/checks/chapter-1/dump.js, quests.json from dump_quests
 
 1. Every item, icon, dependency and text key resolves, and the server loaded the same book.
 2. No dependency loops, nothing consumed, item tasks ask for one.
-3. Every quest in the plan can be done using only what earlier quests unlock. Workshop Guides and
-   First Iron Sheet are always open, so what they make counts from the start.
-4. The plan has its agreed dependencies, and the guides have none. Every line is drawn, and none
-   points up, crosses another or touches another quest.
-5. Only the three running lines give a reward, under the ids those rewards have always had. It opens
-   after every upstream quest, the sample and the checkmark, and each player can claim it once.
+3. Every quest in the plan can be done using only what earlier quests unlock. Getting Settled,
+   Workshop Guides and First Iron Sheet are always open, so what they make counts from the start.
+4. The plan has its agreed dependencies. Getting Settled and the guides are optional and have none.
+   Every line is drawn, and none points up, crosses another or touches another quest or a heading.
+5. The three running lines give a reward, under the ids those rewards have always had. It opens
+   after every upstream quest, the sample and the checkmark. Five quests in Getting Settled give a
+   small starter reward, and nothing else gives any. Each player can claim each one once.
 6. The simulated playthroughs finished: in order, by a player who is far ahead, with the four
-   supplies in every order, and without ever touching Welcome, First Iron Sheet,
-   the guides or the other branch.
+   supplies in every order, and without ever touching How This Chapter Works,
+   First Iron Sheet, Getting Settled, the guides or the other branch.
 """
 import json
 import math
@@ -80,11 +81,16 @@ items = set(live['items'])
 title = {i: lang.get(f'quest.{i}.title', i) for i in quests}
 
 GUIDES = {q['id'] for c in chapters if c['filename'] == 'workshop_guides' for q in c['quests']}
+SETTLED = {q['id'] for c in chapters if c['filename'] == 'getting_settled' for q in c['quests']}
+TIPS = GUIDES | SETTLED  # optional, with no dependencies
 # Quests nothing waits for. What they make counts from the start.
-OPEN = GUIDES | {i for i, t in title.items() if t == 'First Iron Sheet'}
+OPEN = TIPS | {i for i, t in title.items() if t == 'First Iron Sheet'}
 
 # Samples where any item in a tag will do. FTB Quests can't ask for a tag, so a hidden advancement does.
-SAMPLES = {'sbw:quests/any_wooden_slab': 'minecraft:wooden_slabs'}
+SAMPLES = {'sbw:quests/any_wooden_slab': 'minecraft:wooden_slabs', 'sbw:quests/any_bed': 'minecraft:beds',
+           'sbw:quests/any_simple_meal': 'sbw:simple_meals'}
+# Advancements for something you do, with no item to sample.
+ACTIONS = {'sbw:quests/first_scan'}
 
 # ---- 1. everything resolves
 seen, wanted_text = set(), set()
@@ -112,13 +118,16 @@ for c in chapters:
     check_item(c['icon']['id'], 'chapter icon')
     check_text(f'chapter.{c["id"]}.title')
     wanted_text.add(f'chapter.{c["id"]}.chapter_subtitle')
+    for image in c['images']:  # the headings
+        check_id(image['id'])
+        check_text(f'image.{image["id"]}.title')
 for i, q in quests.items():
     check_id(i)
     check_item(q['icon']['id'], title[i])
     check_text(f'quest.{i}.title')
     check_text(f'quest.{i}.quest_desc')
     sentences = len(re.findall(r'[.!?](?:\s|$)', ' '.join(lang.get(f'quest.{i}.quest_desc', []))))
-    if not 2 <= sentences <= 4:
+    if not 2 <= sentences <= (7 if i in SETTLED else 4):
         problems.append(f'{title[i]}: {sentences} sentences')
     for d in q.get('dependencies', []):
         if d not in quests:
@@ -134,7 +143,7 @@ for i, q in quests.items():
         elif t['type'] == 'advancement':
             check_item(t['icon']['id'], title[i])
             check_text(f'task.{t["id"]}.title')
-            if t['advancement'] not in SAMPLES:
+            if t['advancement'] not in SAMPLES.keys() | ACTIONS:
                 problems.append(f'{title[i]}: unknown advancement {t["advancement"]}')
         elif t['type'] == 'checkmark':
             check_text(f'task.{t["id"]}.title')
@@ -164,9 +173,15 @@ for i, l in live['quests'].items():
         problems.append(f'{title[i]} uses items up')
 
 for a, tag in SAMPLES.items():
-    missed = set(tags[tag]) - set(live['samples'].get(a, []))
-    if missed:
-        problems.append(f'{a} ignores {sorted(missed)}')
+    wrong = set(tags.get(tag, [])) ^ set(live['samples'].get(a, []))
+    if wrong or not tags.get(tag):
+        problems.append(f'{a} and the tag {tag} disagree about {sorted(wrong)}, or the tag is empty')
+for a in SAMPLES.keys() | ACTIONS:
+    if a not in live['advancements']:
+        problems.append(f'the server has no advancement {a}')
+headings = {i['id']: (lang.get(f'image.{i["id"]}.title'), i['x'], i['y']) for c in chapters for i in c['images']}
+if headings != {i: (h['title'], h['x'], h['y']) for i, h in live['headings'].items()}:
+    problems.append(f'server disagrees about the headings: {live["headings"]}')
 
 # ---- 2. no loops
 ancestors = {}
@@ -224,7 +239,7 @@ LINES = {
     'Fresh Magma': (['sbw:blasting/magma_block'], []),
     'Washed Obsidian': (['create:splashing/magma_block'], []),
     'The Hardened Line': (['sbw:sequenced_assembly/hardened_mechanism'], ['create:belt_connector']),
-    'Welcome': ([], []),
+    'Welcome': ([], []), 'How This Chapter Works': ([], []),
 }
 
 
@@ -290,7 +305,7 @@ for i in quests:
     for item in asked(i, False) - RAW:
         own_quest.setdefault(item, set()).add(i)
 for i in quests:
-    if i in GUIDES:  # open from the start, so all that matters is that they can be done at some point
+    if i in TIPS:  # open from the start, so all that matters is that they can be done at some point
         done = set(quests)
     else:
         done = ancestors.get(i, set()) | {i} | OPEN
@@ -314,7 +329,7 @@ for i in quests:
 # ---- 4. the agreed shape, and a readable layout
 SUPPLIES = {'Tree Farm and Slabs', 'Kelp Farm', 'Endless Clay', 'Endless Andesite'}
 PLAN = {
-    'Welcome': set(), 'First Iron Sheet': set(), 'A Saw': set(), **{s: set() for s in SUPPLIES},
+    'How This Chapter Works': set(), 'First Iron Sheet': set(), 'A Saw': set(), **{s: set() for s in SUPPLIES},
     'Algal Brick Line': {'Kelp Farm', 'Endless Clay'}, 'Mixed Andesite Alloy': {'Algal Brick Line', 'Endless Andesite'},
     'The Axial Line': {'Mixed Andesite Alloy', 'Tree Farm and Slabs', 'A Saw'},
     'Latex': set(), 'Rubber Line': {'Latex'}, 'The Hydraulic Line': {'Rubber Line', 'The Axial Line'},
@@ -323,16 +338,17 @@ PLAN = {
     'Looking Ahead': {'The Axial Line'},  # the way to chapter 2 needs neither branch
 }
 by_title = {t: i for i, t in title.items()}
-if len(by_title) != len(quests) or set(PLAN) != {title[i] for i in quests if i not in GUIDES}:
-    problems.append(f'the plan has the wrong quests: {sorted(set(PLAN) ^ {title[i] for i in quests if i not in GUIDES})}')
+if len(by_title) != len(quests) or set(PLAN) != {title[i] for i in quests if i not in TIPS}:
+    problems.append(f'the plan has the wrong quests: {sorted(set(PLAN) ^ {title[i] for i in quests if i not in TIPS})}')
 for i, q in quests.items():
     got = {title.get(d, d) for d in q.get('dependencies', [])}
-    want = set() if i in GUIDES else PLAN.get(title[i], got)
+    want = set() if i in TIPS else PLAN.get(title[i], got)
     if got != want:
         problems.append(f'{title[i]} should depend on {sorted(want)}, not {sorted(got)}')
-    if bool(q.get('optional')) != (i in GUIDES or title[i] == 'Welcome'):
-        problems.append(f'{title[i]} should {"" if i in GUIDES or title[i] == "Welcome" else "not "}be optional')
-    if i not in GUIDES and title[i] not in ('Welcome', 'First Iron Sheet', 'A Saw', 'Looking Ahead'):
+    optional = i in TIPS or title[i] == 'How This Chapter Works'
+    if bool(q.get('optional')) != optional:
+        problems.append(f'{title[i]} should {"" if optional else "not "}be optional')
+    if i not in TIPS and title[i] not in ('How This Chapter Works', 'First Iron Sheet', 'A Saw', 'Looking Ahead'):
         kinds = sorted(t['type'] == 'checkmark' for t in q['tasks'])
         if kinds != [False, True] or any(t.get('optional_task') for t in q['tasks']):
             problems.append(f'{title[i]} needs exactly one sample and one build checkmark')
@@ -344,17 +360,24 @@ if by_title.get('A Saw') and quests[by_title['A Saw']].get('shape') != 'circle':
 REWARDS = {'The Axial Line': ('107039188CFCF005', 'sbw:axial_mechanism'),
            'The Hydraulic Line': ('11807ED3F7AE8B90', 'sbw:hydraulic_mechanism'),
            'The Hardened Line': ('12103B38CA551A3B', 'sbw:hardened_mechanism')}
+STARTERS = {'Light and Shelter': ('minecraft:torch', 4), 'Something to Eat': ('farmersdelight:cutting_board', 1),
+            'A Place to Wake Up': ('minecraft:bread', 2), 'Make Camp': ('minecraft:spyglass', 1),
+            'Your First Workshop': ('create:shaft', 2)}
 for i, q in quests.items():
     got = [(r['id'], r['item']['id'], r.get('count', 1)) for r in q.get('rewards', [])]
-    want = [(*REWARDS[title[i]], 16)] if title[i] in REWARDS else []
+    if i in SETTLED:
+        got = [r[1:] for r in got]
+        want = [STARTERS[title[i]]] if title[i] in STARTERS else []
+    else:
+        want = [(*REWARDS[title[i]], 16)] if title[i] in REWARDS else []
     if got != want:
         problems.append(f'{title[i]} should reward {want}, not {got}')
-    if want and (q.get('shape') != 'hexagon' or REWARDS[title[i]][1] not in asked(i, False)):
+    if title[i] in REWARDS and (q.get('shape') != 'hexagon' or REWARDS[title[i]][1] not in asked(i, False)):
         problems.append(f'{title[i]} should be a hexagon and ask for the mechanism it makes')
-if set(live['reward_gates']) != set(REWARDS):
+if set(live['reward_gates']) != REWARDS.keys() | STARTERS.keys():
     problems.append(f'the server gives rewards for {sorted(live["reward_gates"])}')
 for t, gate in live['reward_gates'].items():
-    if gate['problems'] or gate['ways'] < 2:
+    if gate['problems'] or (gate['ways'] < 2 if t in REWARDS else gate['ways'] != 1):
         problems.append(f'reward of {t}: {gate}')
 if any(r['team'] for l in live['quests'].values() for r in l['rewards']):
     problems.append('a reward is once per team, not once per player')
@@ -401,6 +424,12 @@ for n, i in enumerate(ids):
     for j in ids[:n]:
         if page[i] == page[j] and math.dist(spot[i][:2], spot[j][:2]) < spot[i][2] + spot[j][2]:
             problems.append(f'{title[i]} overlaps {title[j]}')
+for c in chapters:
+    for h in c['images']:
+        for q in c['quests']:
+            x, y, r = spot[q['id']]
+            if abs(h['x'] - x) < h['width'] / 2 + r and abs(h['y'] - y) < h['height'] / 2 + r:
+                problems.append(f'the heading {headings[h["id"]][0]} overlaps {title[q["id"]]}')
 for n, (d, i) in enumerate(lines):
     a, b = spot[d][:2], spot[i][:2]
     name = f'the line from {title[d]} to {title[i]}'
@@ -432,6 +461,6 @@ for run in ('in_order', 'main_path', 'copper_path', 'locomotive_path', 'guides_a
         problems.append(f'playthrough {run}: not finished on time ' + str(live[run]['waiting_when_done']))
 
 print(f'{len(lines)} lines drawn, {len(edges) - len(lines)} hidden')
-print(f'{len(quests)} quests ({len(GUIDES)} guides), {len(seen)} ids, {len(lang)} texts, {len(own_quest)} items with a quest of their own')
+print(f'{len(quests)} quests ({len(SETTLED)} in Getting Settled, {len(GUIDES)} guides), {len(seen)} ids, {len(lang)} texts, {len(own_quest)} items with a quest of their own')
 print('\n'.join(['PROBLEMS:'] + problems) if problems else 'PASS')
 sys.exit(bool(problems))

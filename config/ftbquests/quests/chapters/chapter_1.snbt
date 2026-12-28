@@ -8,18 +8,18 @@
 	}
 	id: "1000DE47C7BFA185"
 	images: [ ]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			icon: {
 				id: "minecraft:book"
 			}
-			id: "10101FBBE8B4BBF6"
+			id: "133C4BA351C8664D"
 			optional: true
 			shape: "gear"
 			tasks: [{
-				id: "10103DBEA8DDB80F"
+				id: "133CE672493C03A2"
 				type: "checkmark"
 			}]
 			x: 0.0d
