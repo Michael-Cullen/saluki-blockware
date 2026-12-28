@@ -1,0 +1,13 @@
+{
+	teleportation: {
+		back: {
+			enabled: false
+		}
+		home: {
+			enabled: false
+		}
+		rtp: {
+			enabled: false
+		}
+	}
+}

@@ -14,6 +14,10 @@ file = "config/ftbchunks-client.snbt"
 hash = "81cbb22eae32009befee8105bf779a4389eaa870a6a037efafd6c3ce8af58010"
 
 [[files]]
+file = "config/ftbessentials.snbt"
+hash = "f2d41f9b649769c833d9767f420bd1b948a9b2b855ff08ae496414c50077759d"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
 
