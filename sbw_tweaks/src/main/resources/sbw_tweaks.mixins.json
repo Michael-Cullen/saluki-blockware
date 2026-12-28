@@ -5,6 +5,11 @@
   "mixins": [
     "MeteoritePlacerMixin"
   ],
+  "client": [
+    "client.ClientRecipeBookMixin",
+    "client.ImageButtonMixin",
+    "client.RecipeBookComponentMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }

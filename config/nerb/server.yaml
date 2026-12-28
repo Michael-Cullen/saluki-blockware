@@ -1,0 +1,6 @@
+# Only Cooking Pot recipes unlock through play and show up in its recipe book.
+recipeBookMode: DISABLED
+recipeWhitelist:
+- regex:farmersdelight:cooking/.*
+recipeBlacklist: []
+clearRecipeBookData: true
