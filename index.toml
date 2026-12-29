@@ -160,6 +160,11 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
+file = "mods/artifacts.pw.toml"
+hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
+metafile = true
+
+[[files]]
 file = "mods/asphodel-api.pw.toml"
 hash = "f1dde8aa81a9b6167d92f7a215d9fe1b92a0262f2bae2c8af7b52ef0faa38705"
 metafile = true
