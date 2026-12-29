@@ -166,6 +166,10 @@ file = "kubejs/assets/c/models/tag/item/plates/iron.json"
 hash = "ccb04c38c8da98352f65686401182ade8a521a05b7a674f4a0aee07267b10b2f"
 
 [[files]]
+file = "kubejs/assets/dungeonsdelight/models/block/rotten_tomatoes.json"
+hash = "748f3f1aea10fce2ced92b897d2fcf03677e3d573ad3f69762bafe8311ee35e2"
+
+[[files]]
 file = "kubejs/assets/icys-better-horses/models/tag/item/stable_handbook_ingredients.json"
 hash = "b7b5ef0a6778a39c1e33b4a38ae22babbc6ad3e84611ab4601b3944dd7ef654e"
 
