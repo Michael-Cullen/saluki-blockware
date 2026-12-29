@@ -6,6 +6,14 @@ hash = "157a41168cac25d9b35fe60a4857cad462ec67e5d73c181d1d2c30881ed535d4"
 preserve = true
 
 [[files]]
+file = "config/biome_replacer.properties"
+hash = "160d9016d4f5259f168e4e3eef6825e0eff86e5afb7130209127439edeeb413c"
+
+[[files]]
+file = "config/biomesoplenty/biome_toggles.json"
+hash = "835406355ce1ba0e49a35ad6feec0bd317f007559ded84ac626d2de7427700e9"
+
+[[files]]
 file = "config/dungeonsdelight-config.toml"
 hash = "03437fe8e29e15d59159d6a327e5b0c916e21b63f57fc92a60685f66d94251ba"
 
@@ -134,6 +142,10 @@ file = "config/mynethersdelight-common.toml"
 hash = "a8e6714173087e292e88ada84ea6253dfc7f37bd32d5dc54d1cffc8e87692bed"
 
 [[files]]
+file = "config/naturalist-server.toml"
+hash = "7a15d62b767f4da577b813a6af74d7aab01976f30761454571c25dc01e2d170a"
+
+[[files]]
 file = "config/nerb/client.yaml"
 hash = "48915f0519a4da52f3cc103db4227d42a83eb7df62666559b8d9e3497522bca0"
 
@@ -148,6 +160,18 @@ hash = "49aefb567bc565ff848d3a2014e7639c7ecbd773bb1707120b0b9c2a53485479"
 [[files]]
 file = "config/rusticdelight-common.toml"
 hash = "78e7c025a76fa24fd822f63204c07633234560ea8f5163d65cbc386e6c187134"
+
+[[files]]
+file = "config/streamsreflowing.properties"
+hash = "661c5094f99c6aad062ea1ed6e30cbbccc1c199319845633c719a8c7c57824e5"
+
+[[files]]
+file = "config/tectonic.json"
+hash = "8911fb37360b7361fc8589667bdbf275b555feef6afe0b75a15f429ad16d4d0e"
+
+[[files]]
+file = "config/terrablender.toml"
+hash = "313889a88b1b3b6fa4c7507238b91b754d5ede485038249525cb2b4a9062040c"
 
 [[files]]
 file = "config/tfmg-common.toml"
@@ -216,6 +240,14 @@ hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
 hash = "10fa5672c5eb47f82754aefcf0a2cc3b4063046376e11387062bac1339b437d3"
+
+[[files]]
+file = "kubejs/data/create/worldgen/configured_feature/striated_ores_nether.json"
+hash = "516f237fa997470e6c7b990c1db0fe4afccbbca62fbbbc059d3c41927c822c6d"
+
+[[files]]
+file = "kubejs/data/create/worldgen/configured_feature/striated_ores_overworld.json"
+hash = "bc970778cb425c7edbf0c6225cfe58855ecb4e52a676e7aee1f41a54817b835a"
 
 [[files]]
 file = "kubejs/data/create_rns/tags/worldgen/structure/deposits.json"
@@ -314,6 +346,10 @@ file = "kubejs/data/sbw/create_rns/deposit_spec/nether_sulfur.json"
 hash = "583a5d5c1422327e3044bfa831414db1fedaa6b205f778a47f07ec4456d75f63"
 
 [[files]]
+file = "kubejs/data/sbw/neoforge/biome_modifier/desert_camels.json"
+hash = "edae731cd80f8f3838343429764f411a0e3d5f7dbc79c5c917c2eb922c5f72d9"
+
+[[files]]
 file = "kubejs/data/sbw/tags/item/foraged_foods.json"
 hash = "35628a383a49692fba70feb39b6efe376746a91223197d0474be2a704e679b9a"
 
@@ -328,6 +364,10 @@ hash = "6039c5cb02c08e2c9c1d5464ac970c160bfb0b756441c5affe96468ab8cad163"
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure/deposit_nether_sulfur.json"
 hash = "e6bd99a85e66263bf4b99aa0c8341099cefa0e66da1dec5b86a42cfd162afb6f"
+
+[[files]]
+file = "kubejs/data/tfmg/worldgen/configured_feature/sulfur.json"
+hash = "104f4126e14bb692bda7278e952352d5e14b7f3a7bb052d1a13864407f6a213d"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
