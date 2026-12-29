@@ -7,7 +7,8 @@ PlayerEvents.loggedIn(event => {
   const player = event.player
   const server = event.server
   server.scheduleInTicks(100, () => {
-    const progress = $SbwGuideProgress.getInstance().getProgress(player)
+    // Field Guide has two getProgress methods, so name the one that takes a player.
+    const progress = $SbwGuideProgress.getInstance()['getProgress(net.minecraft.server.level.ServerPlayer)'](player)
     if (!progress) return
     progress.getUnlockedEntries().forEach(entry => {
       const id = String(entry)

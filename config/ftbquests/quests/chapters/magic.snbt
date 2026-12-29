@@ -30,7 +30,7 @@
 			text_shadow: true
 			width: 8.0d
 			x: 0.0d
-			y: 9.5d
+			y: 8.0d
 		}
 		{
 			height: 0.5d
@@ -41,7 +41,7 @@
 			text_shadow: true
 			width: 8.0d
 			x: 0.0d
-			y: 17.0d
+			y: 13.5d
 		}
 		{
 			height: 0.5d
@@ -52,7 +52,7 @@
 			text_shadow: true
 			width: 8.0d
 			x: 0.0d
-			y: 40.0d
+			y: 29.5d
 		}
 		{
 			height: 0.5d
@@ -63,7 +63,7 @@
 			text_shadow: true
 			width: 8.0d
 			x: 0.0d
-			y: 25.0d
+			y: 19.0d
 		}
 		{
 			height: 0.5d
@@ -74,7 +74,7 @@
 			text_shadow: true
 			width: 8.0d
 			x: 0.0d
-			y: 32.5d
+			y: 24.5d
 		}
 		{
 			height: 0.5d
@@ -85,7 +85,7 @@
 			text_shadow: true
 			width: 9.0d
 			x: 0.0d
-			y: 63.0d
+			y: 50.25d
 		}
 		{
 			height: 0.5d
@@ -96,7 +96,7 @@
 			text_shadow: true
 			width: 8.0d
 			x: 0.0d
-			y: 77.5d
+			y: 61.25d
 		}
 		{
 			height: 0.3d
@@ -107,7 +107,7 @@
 			text_shadow: true
 			width: 1.4d
 			x: -4.5d
-			y: 44.6d
+			y: 33.1d
 		}
 		{
 			height: 0.3d
@@ -118,7 +118,7 @@
 			text_shadow: true
 			width: 1.4d
 			x: -3.0d
-			y: 44.6d
+			y: 33.1d
 		}
 		{
 			height: 0.3d
@@ -129,7 +129,7 @@
 			text_shadow: true
 			width: 1.4d
 			x: -1.5d
-			y: 44.6d
+			y: 33.1d
 		}
 		{
 			height: 0.3d
@@ -140,7 +140,7 @@
 			text_shadow: true
 			width: 1.4d
 			x: 0.0d
-			y: 44.6d
+			y: 33.1d
 		}
 		{
 			height: 0.3d
@@ -151,7 +151,7 @@
 			text_shadow: true
 			width: 1.4d
 			x: 1.5d
-			y: 44.6d
+			y: 33.1d
 		}
 		{
 			height: 0.3d
@@ -162,7 +162,7 @@
 			text_shadow: true
 			width: 1.4d
 			x: 3.0d
-			y: 44.6d
+			y: 33.1d
 		}
 		{
 			height: 0.3d
@@ -173,7 +173,7 @@
 			text_shadow: true
 			width: 1.4d
 			x: 4.5d
-			y: 44.6d
+			y: 33.1d
 		}
 		{
 			height: 0.3d
@@ -184,7 +184,7 @@
 			text_shadow: true
 			width: 1.4d
 			x: 6.0d
-			y: 44.6d
+			y: 33.1d
 		}
 		{
 			height: 0.4d
@@ -195,7 +195,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			height: 0.4d
@@ -206,7 +206,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			height: 0.4d
@@ -217,7 +217,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			height: 0.4d
@@ -228,7 +228,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			height: 0.4d
@@ -239,7 +239,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			height: 0.4d
@@ -250,7 +250,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			height: 0.4d
@@ -261,7 +261,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			height: 0.4d
@@ -272,7 +272,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 56.0d
+			y: 44.5d
 		}
 		{
 			height: 0.4d
@@ -283,7 +283,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 57.5d
+			y: 46.0d
 		}
 		{
 			dev: true
@@ -311,7 +311,7 @@
 			text_v_align: "start"
 			width: 5.0d
 			x: 10.5d
-			y: 21.0d
+			y: 17.0d
 		}
 		{
 			dev: true
@@ -325,7 +325,7 @@
 			text_v_align: "start"
 			width: 5.0d
 			x: 10.0d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dev: true
@@ -339,7 +339,7 @@
 			text_v_align: "start"
 			width: 5.0d
 			x: -10.0d
-			y: 21.0d
+			y: 17.0d
 		}
 		{
 			dev: true
@@ -353,7 +353,7 @@
 			text_v_align: "start"
 			width: 5.5d
 			x: -10.0d
-			y: 67.5d
+			y: 54.0d
 		}
 		{
 			dev: true
@@ -381,7 +381,7 @@
 			text_v_align: "start"
 			width: 5.0d
 			x: 10.0d
-			y: 56.0d
+			y: 44.5d
 		}
 	]
 	order_index: 4
@@ -511,7 +511,7 @@
 				}
 			]
 			x: 0.0d
-			y: 6.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["741F8645A718CF02"]
@@ -527,7 +527,7 @@
 				}
 			]
 			x: -3.0d
-			y: 6.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["741F8645A718CF02"]
@@ -567,7 +567,7 @@
 				}
 			]
 			x: 3.0d
-			y: 6.5d
+			y: 6.0d
 		}
 		{
 			icon: {
@@ -584,7 +584,7 @@
 				}
 			]
 			x: 0.0d
-			y: 11.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["3FBF6F9E67184E05"]
@@ -604,7 +604,7 @@
 				}
 			]
 			x: -6.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["3FBF6F9E67184E05"]
@@ -621,7 +621,7 @@
 				}
 			]
 			x: -3.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["3FBF6F9E67184E05"]
@@ -638,7 +638,7 @@
 				}
 			]
 			x: 0.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["3FBF6F9E67184E05"]
@@ -655,7 +655,7 @@
 				}
 			]
 			x: 3.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["3FBF6F9E67184E05"]
@@ -672,7 +672,7 @@
 				}
 			]
 			x: 6.0d
-			y: 13.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["7A21153010CC4599"]
@@ -689,7 +689,7 @@
 				}
 			]
 			x: -6.0d
-			y: 18.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["7A21153010CC4599"]
@@ -706,7 +706,7 @@
 				}
 			]
 			x: -3.0d
-			y: 18.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["7A21153010CC4599"]
@@ -723,7 +723,7 @@
 				}
 			]
 			x: 0.0d
-			y: 18.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["7A21153010CC4599"]
@@ -740,7 +740,7 @@
 				}
 			]
 			x: 3.0d
-			y: 18.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["7A21153010CC4599"]
@@ -757,7 +757,7 @@
 				}
 			]
 			x: 6.0d
-			y: 18.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["1045DF10B7626C85"]
@@ -776,7 +776,7 @@
 				}
 			]
 			x: -3.0d
-			y: 21.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["7A21153010CC4599"]
@@ -793,7 +793,7 @@
 				}
 			]
 			x: 6.0d
-			y: 21.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["632EE95340B0E12F"]
@@ -811,7 +811,7 @@
 				}
 			]
 			x: 3.0d
-			y: 21.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["0FD89ABACFF5CCA7"]
@@ -830,7 +830,7 @@
 				}
 			]
 			x: 0.0d
-			y: 26.5d
+			y: 20.5d
 		}
 		{
 			dependencies: ["2BF356DBD138AE72"]
@@ -848,7 +848,7 @@
 				}
 			]
 			x: -3.0d
-			y: 29.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["2BF356DBD138AE72"]
@@ -864,7 +864,7 @@
 				}
 			]
 			x: 0.0d
-			y: 29.0d
+			y: 22.5d
 		}
 		{
 			dependencies: [
@@ -883,7 +883,7 @@
 				}
 			]
 			x: 3.0d
-			y: 29.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["2BF356DBD138AE72"]
@@ -900,7 +900,7 @@
 				}
 			]
 			x: 6.0d
-			y: 29.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["2BF356DBD138AE72"]
@@ -917,7 +917,7 @@
 				}
 			]
 			x: -6.0d
-			y: 29.0d
+			y: 22.5d
 		}
 		{
 			dependencies: ["461FF9BB53D8ABF0"]
@@ -934,7 +934,7 @@
 				}
 			]
 			x: -6.0d
-			y: 34.0d
+			y: 26.0d
 		}
 		{
 			dependencies: ["3A9066030ADB395E"]
@@ -950,7 +950,7 @@
 				}
 			]
 			x: -3.0d
-			y: 34.0d
+			y: 26.0d
 		}
 		{
 			dependencies: ["75222934DBA563DA"]
@@ -966,7 +966,7 @@
 				}
 			]
 			x: 0.0d
-			y: 34.0d
+			y: 26.0d
 		}
 		{
 			dependencies: [
@@ -985,7 +985,7 @@
 				}
 			]
 			x: 3.0d
-			y: 34.0d
+			y: 26.0d
 		}
 		{
 			dependencies: ["7A21153010CC4599"]
@@ -1002,7 +1002,7 @@
 				}
 			]
 			x: 6.0d
-			y: 34.0d
+			y: 26.0d
 		}
 		{
 			dependencies: ["7A21153010CC4599"]
@@ -1019,7 +1019,7 @@
 				}
 			]
 			x: -6.0d
-			y: 36.5d
+			y: 27.5d
 		}
 		{
 			dependencies: ["34B0FA4F25B847FD"]
@@ -1038,7 +1038,7 @@
 				}
 			]
 			x: 0.0d
-			y: 41.5d
+			y: 31.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1070,7 +1070,7 @@
 				}
 			]
 			x: -4.0d
-			y: 41.5d
+			y: 31.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1086,7 +1086,7 @@
 				}
 			]
 			x: 4.0d
-			y: 41.5d
+			y: 31.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1103,7 +1103,7 @@
 				}
 			]
 			x: -4.5d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["3D1CDDB2EC26811A"]
@@ -1119,7 +1119,7 @@
 				}
 			]
 			x: -4.5d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			dependencies: ["0BB00C8B9CFAC42A"]
@@ -1136,7 +1136,7 @@
 				}
 			]
 			x: -4.5d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			dependencies: ["0BB00C8B9CFAC42A"]
@@ -1153,7 +1153,7 @@
 				}
 			]
 			x: -4.5d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dependencies: ["0BB00C8B9CFAC42A"]
@@ -1170,7 +1170,7 @@
 				}
 			]
 			x: -4.5d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			dependencies: ["0BB00C8B9CFAC42A"]
@@ -1187,7 +1187,7 @@
 				}
 			]
 			x: -4.5d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["0BB00C8B9CFAC42A"]
@@ -1204,7 +1204,7 @@
 				}
 			]
 			x: -4.5d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			dependencies: ["0BB00C8B9CFAC42A"]
@@ -1221,7 +1221,7 @@
 				}
 			]
 			x: -4.5d
-			y: 56.0d
+			y: 44.5d
 		}
 		{
 			dependencies: ["3D1CDDB2EC26811A"]
@@ -1238,7 +1238,7 @@
 				}
 			]
 			x: -4.5d
-			y: 57.5d
+			y: 46.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1255,7 +1255,7 @@
 				}
 			]
 			x: -3.0d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["52A5D6729839525C"]
@@ -1271,7 +1271,7 @@
 				}
 			]
 			x: -3.0d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			dependencies: ["13271DC496EF21FB"]
@@ -1288,7 +1288,7 @@
 				}
 			]
 			x: -3.0d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			dependencies: ["13271DC496EF21FB"]
@@ -1305,7 +1305,7 @@
 				}
 			]
 			x: -3.0d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dependencies: ["13271DC496EF21FB"]
@@ -1322,7 +1322,7 @@
 				}
 			]
 			x: -3.0d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			dependencies: ["13271DC496EF21FB"]
@@ -1339,7 +1339,7 @@
 				}
 			]
 			x: -3.0d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["13271DC496EF21FB"]
@@ -1356,7 +1356,7 @@
 				}
 			]
 			x: -3.0d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			dependencies: ["13271DC496EF21FB"]
@@ -1373,7 +1373,7 @@
 				}
 			]
 			x: -3.0d
-			y: 56.0d
+			y: 44.5d
 		}
 		{
 			dependencies: ["52A5D6729839525C"]
@@ -1390,7 +1390,7 @@
 				}
 			]
 			x: -3.0d
-			y: 57.5d
+			y: 46.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1407,7 +1407,7 @@
 				}
 			]
 			x: -1.5d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["00CACF41098B196D"]
@@ -1423,7 +1423,7 @@
 				}
 			]
 			x: -1.5d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			dependencies: ["01360038E7F53E5E"]
@@ -1440,7 +1440,7 @@
 				}
 			]
 			x: -1.5d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			dependencies: ["01360038E7F53E5E"]
@@ -1457,7 +1457,7 @@
 				}
 			]
 			x: -1.5d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dependencies: ["01360038E7F53E5E"]
@@ -1474,7 +1474,7 @@
 				}
 			]
 			x: -1.5d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			dependencies: ["01360038E7F53E5E"]
@@ -1491,7 +1491,7 @@
 				}
 			]
 			x: -1.5d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["01360038E7F53E5E"]
@@ -1508,7 +1508,7 @@
 				}
 			]
 			x: -1.5d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			dependencies: ["01360038E7F53E5E"]
@@ -1525,7 +1525,7 @@
 				}
 			]
 			x: -1.5d
-			y: 56.0d
+			y: 44.5d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1542,7 +1542,7 @@
 				}
 			]
 			x: 0.0d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["17DFDD7E4CBE0BF7"]
@@ -1558,7 +1558,7 @@
 				}
 			]
 			x: 0.0d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			dependencies: ["32A942727CC6C614"]
@@ -1575,7 +1575,7 @@
 				}
 			]
 			x: 0.0d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			dependencies: ["32A942727CC6C614"]
@@ -1592,7 +1592,7 @@
 				}
 			]
 			x: 0.0d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dependencies: ["32A942727CC6C614"]
@@ -1609,7 +1609,7 @@
 				}
 			]
 			x: 0.0d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			dependencies: ["32A942727CC6C614"]
@@ -1626,7 +1626,7 @@
 				}
 			]
 			x: 0.0d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["32A942727CC6C614"]
@@ -1643,7 +1643,7 @@
 				}
 			]
 			x: 0.0d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			dependencies: ["17DFDD7E4CBE0BF7"]
@@ -1660,7 +1660,7 @@
 				}
 			]
 			x: 0.0d
-			y: 57.5d
+			y: 46.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1677,7 +1677,7 @@
 				}
 			]
 			x: 1.5d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["21BA351BAB8D6CE1"]
@@ -1693,7 +1693,7 @@
 				}
 			]
 			x: 1.5d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			dependencies: ["1A6292DA074AF5D8"]
@@ -1710,7 +1710,7 @@
 				}
 			]
 			x: 1.5d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			dependencies: ["1A6292DA074AF5D8"]
@@ -1727,7 +1727,7 @@
 				}
 			]
 			x: 1.5d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dependencies: ["1A6292DA074AF5D8"]
@@ -1744,7 +1744,7 @@
 				}
 			]
 			x: 1.5d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			dependencies: ["1A6292DA074AF5D8"]
@@ -1761,7 +1761,7 @@
 				}
 			]
 			x: 1.5d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["1A6292DA074AF5D8"]
@@ -1778,7 +1778,7 @@
 				}
 			]
 			x: 1.5d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			dependencies: ["21BA351BAB8D6CE1"]
@@ -1795,7 +1795,7 @@
 				}
 			]
 			x: 1.5d
-			y: 57.5d
+			y: 46.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1812,7 +1812,7 @@
 				}
 			]
 			x: 3.0d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["77307E01B2D05329"]
@@ -1828,7 +1828,7 @@
 				}
 			]
 			x: 3.0d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			dependencies: ["56BEEC8C0709F9DE"]
@@ -1845,7 +1845,7 @@
 				}
 			]
 			x: 3.0d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			dependencies: ["56BEEC8C0709F9DE"]
@@ -1862,7 +1862,7 @@
 				}
 			]
 			x: 3.0d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dependencies: ["56BEEC8C0709F9DE"]
@@ -1879,7 +1879,7 @@
 				}
 			]
 			x: 3.0d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			dependencies: ["56BEEC8C0709F9DE"]
@@ -1896,7 +1896,7 @@
 				}
 			]
 			x: 3.0d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["56BEEC8C0709F9DE"]
@@ -1913,7 +1913,7 @@
 				}
 			]
 			x: 3.0d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			dependencies: ["56BEEC8C0709F9DE"]
@@ -1930,7 +1930,7 @@
 				}
 			]
 			x: 3.0d
-			y: 56.0d
+			y: 44.5d
 		}
 		{
 			dependencies: ["77307E01B2D05329"]
@@ -1947,7 +1947,7 @@
 				}
 			]
 			x: 3.0d
-			y: 57.5d
+			y: 46.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -1964,7 +1964,7 @@
 				}
 			]
 			x: 4.5d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["258CA7C5133EC609"]
@@ -1980,7 +1980,7 @@
 				}
 			]
 			x: 4.5d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			dependencies: ["03A42A35B525FA3F"]
@@ -1997,7 +1997,7 @@
 				}
 			]
 			x: 4.5d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			dependencies: ["03A42A35B525FA3F"]
@@ -2014,7 +2014,7 @@
 				}
 			]
 			x: 4.5d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dependencies: ["03A42A35B525FA3F"]
@@ -2031,7 +2031,7 @@
 				}
 			]
 			x: 4.5d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			dependencies: ["03A42A35B525FA3F"]
@@ -2048,7 +2048,7 @@
 				}
 			]
 			x: 4.5d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["03A42A35B525FA3F"]
@@ -2065,7 +2065,7 @@
 				}
 			]
 			x: 4.5d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			dependencies: ["258CA7C5133EC609"]
@@ -2082,7 +2082,7 @@
 				}
 			]
 			x: 4.5d
-			y: 57.5d
+			y: 46.0d
 		}
 		{
 			dependencies: ["56ABACF4397FC98F"]
@@ -2099,7 +2099,7 @@
 				}
 			]
 			x: 6.0d
-			y: 45.5d
+			y: 34.0d
 		}
 		{
 			dependencies: ["04A116056712D1A9"]
@@ -2115,7 +2115,7 @@
 				}
 			]
 			x: 6.0d
-			y: 47.0d
+			y: 35.5d
 		}
 		{
 			dependencies: ["71C34A3483DF37D7"]
@@ -2132,7 +2132,7 @@
 				}
 			]
 			x: 6.0d
-			y: 48.5d
+			y: 37.0d
 		}
 		{
 			dependencies: ["71C34A3483DF37D7"]
@@ -2149,7 +2149,7 @@
 				}
 			]
 			x: 6.0d
-			y: 50.0d
+			y: 38.5d
 		}
 		{
 			dependencies: ["71C34A3483DF37D7"]
@@ -2166,7 +2166,7 @@
 				}
 			]
 			x: 6.0d
-			y: 51.5d
+			y: 40.0d
 		}
 		{
 			dependencies: ["71C34A3483DF37D7"]
@@ -2183,7 +2183,7 @@
 				}
 			]
 			x: 6.0d
-			y: 53.0d
+			y: 41.5d
 		}
 		{
 			dependencies: ["71C34A3483DF37D7"]
@@ -2200,7 +2200,7 @@
 				}
 			]
 			x: 6.0d
-			y: 54.5d
+			y: 43.0d
 		}
 		{
 			dependencies: ["04A116056712D1A9"]
@@ -2217,7 +2217,7 @@
 				}
 			]
 			x: 6.0d
-			y: 57.5d
+			y: 46.0d
 		}
 		{
 			dependencies: [
@@ -2304,7 +2304,7 @@
 				}
 			]
 			x: 1.0d
-			y: 60.0d
+			y: 48.0d
 		}
 		{
 			id: "30AED1F992F835C4"
@@ -2321,7 +2321,7 @@
 				}
 			]
 			x: 0.0d
-			y: 65.0d
+			y: 52.0d
 		}
 		{
 			dependencies: ["30AED1F992F835C4"]
@@ -2337,7 +2337,7 @@
 				}
 			]
 			x: -4.0d
-			y: 65.0d
+			y: 52.0d
 		}
 		{
 			dependencies: ["30AED1F992F835C4"]
@@ -2354,7 +2354,7 @@
 				}
 			]
 			x: 4.0d
-			y: 65.0d
+			y: 52.0d
 		}
 		{
 			dependencies: ["30AED1F992F835C4"]
@@ -2370,7 +2370,7 @@
 				}
 			]
 			x: 0.0d
-			y: 67.5d
+			y: 54.0d
 		}
 		{
 			dependencies: ["0C7B208E3B76226C"]
@@ -2388,7 +2388,7 @@
 				}
 			]
 			x: -3.0d
-			y: 70.0d
+			y: 56.5d
 		}
 		{
 			dependencies: ["304C99A938B83AE1"]
@@ -2404,7 +2404,7 @@
 				}
 			]
 			x: 0.0d
-			y: 70.0d
+			y: 56.5d
 		}
 		{
 			dependencies: [
@@ -2425,7 +2425,7 @@
 				}
 			]
 			x: 3.0d
-			y: 70.0d
+			y: 56.5d
 		}
 		{
 			dependencies: ["30AED1F992F835C4"]
@@ -2442,7 +2442,7 @@
 				}
 			]
 			x: 6.0d
-			y: 67.5d
+			y: 54.0d
 		}
 		{
 			dependencies: ["304C99A938B83AE1"]
@@ -2458,7 +2458,7 @@
 				}
 			]
 			x: -3.0d
-			y: 72.5d
+			y: 58.5d
 		}
 		{
 			dependencies: ["1571DD8D46FFFC20"]
@@ -2474,7 +2474,7 @@
 				}
 			]
 			x: 3.0d
-			y: 72.5d
+			y: 58.5d
 		}
 		{
 			dependencies: ["741F8645A718CF02"]
@@ -2491,7 +2491,7 @@
 				}
 			]
 			x: -6.0d
-			y: 79.5d
+			y: 63.5d
 		}
 		{
 			dependencies: ["708503293ADB7267"]
@@ -2508,7 +2508,7 @@
 				}
 			]
 			x: -3.0d
-			y: 79.5d
+			y: 63.5d
 		}
 		{
 			dependencies: ["72AA2D9083DFB3A9"]
@@ -2528,7 +2528,7 @@
 				}
 			]
 			x: 0.0d
-			y: 79.5d
+			y: 63.5d
 		}
 		{
 			dependencies: ["7C9E12ACF3386CB7"]
@@ -2544,7 +2544,7 @@
 				}
 			]
 			x: 3.0d
-			y: 79.5d
+			y: 63.5d
 		}
 		{
 			dependencies: ["632EE95340B0E12F"]
@@ -2562,7 +2562,7 @@
 				}
 			]
 			x: -6.0d
-			y: 83.0d
+			y: 66.5d
 		}
 		{
 			dependencies: ["082B154AA43A90F9"]
@@ -2578,7 +2578,7 @@
 				}
 			]
 			x: -3.0d
-			y: 83.0d
+			y: 66.5d
 		}
 		{
 			dependencies: ["2CC44D34E5839681"]
@@ -2598,7 +2598,7 @@
 				}
 			]
 			x: 0.0d
-			y: 83.0d
+			y: 66.5d
 		}
 		{
 			dependencies: ["2BF356DBD138AE72"]
@@ -2617,7 +2617,7 @@
 				}
 			]
 			x: 4.5d
-			y: 83.0d
+			y: 66.5d
 		}
 	]
 }

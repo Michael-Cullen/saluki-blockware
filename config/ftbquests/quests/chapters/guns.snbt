@@ -1,5 +1,5 @@
 {
-	autofocus_id: "1E18E2A60576251D"
+	autofocus_id: "0A3225906D2B8F68"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "guns"
@@ -18,8 +18,8 @@
 			text_on_image: true
 			text_shadow: true
 			width: 4.0d
-			x: -3.5d
-			y: 5.75d
+			x: 5.0d
+			y: -3.75d
 		}
 		{
 			height: 0.5d
@@ -29,8 +29,8 @@
 			text_on_image: true
 			text_shadow: true
 			width: 4.0d
-			x: 3.5d
-			y: 5.75d
+			x: 5.5d
+			y: 3.75d
 		}
 		{
 			height: 0.5d
@@ -41,7 +41,7 @@
 			text_shadow: true
 			width: 8.0d
 			x: 0.0d
-			y: 17.0d
+			y: 6.0d
 		}
 		{
 			height: 0.4d
@@ -52,7 +52,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			height: 0.4d
@@ -63,7 +63,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 24.5d
+			y: 12.0d
 		}
 		{
 			height: 0.4d
@@ -74,7 +74,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 26.0d
+			y: 13.5d
 		}
 		{
 			height: 0.4d
@@ -85,7 +85,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: -6.5d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			height: 0.4d
@@ -96,7 +96,7 @@
 			text_shadow: true
 			width: 3.0d
 			x: -5.0d
-			y: 21.75d
+			y: 9.25d
 		}
 		{
 			height: 0.4d
@@ -107,7 +107,7 @@
 			text_shadow: true
 			width: 3.0d
 			x: 6.5d
-			y: 21.75d
+			y: 9.25d
 		}
 		{
 			height: 0.5d
@@ -118,7 +118,7 @@
 			text_shadow: true
 			width: 8.0d
 			x: 0.0d
-			y: 33.25d
+			y: 19.0d
 		}
 		{
 			dev: true
@@ -131,8 +131,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 5.0d
-			x: 7.5d
-			y: 12.5d
+			x: 12.0d
+			y: -3.0d
 		}
 		{
 			dev: true
@@ -145,8 +145,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 5.0d
-			x: -8.0d
-			y: 12.5d
+			x: -12.0d
+			y: 3.0d
 		}
 		{
 			dev: true
@@ -159,8 +159,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 5.0d
-			x: -8.0d
-			y: 0.5d
+			x: -12.0d
+			y: -3.0d
 		}
 		{
 			dev: true
@@ -173,8 +173,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 5.0d
-			x: 9.5d
-			y: 26.5d
+			x: 11.5d
+			y: 14.0d
 		}
 		{
 			dev: true
@@ -187,8 +187,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 5.0d
-			x: 8.0d
-			y: 1.5d
+			x: 12.0d
+			y: 2.5d
 		}
 		{
 			dev: true
@@ -201,8 +201,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 5.0d
-			x: 8.5d
-			y: 37.5d
+			x: 11.0d
+			y: 22.0d
 		}
 	]
 	order_index: 5
@@ -222,7 +222,7 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: -7.0d
 			y: 0.0d
 		}
 		{
@@ -238,8 +238,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.0d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1E18E2A60576251D"]
@@ -254,7 +254,7 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
+			x: -5.0d
 			y: 2.0d
 		}
 		{
@@ -283,8 +283,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 4.5d
+			x: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -303,8 +303,8 @@
 					type: "advancement"
 				}
 			]
-			x: -4.0d
-			y: 4.5d
+			x: -2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -321,8 +321,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.0d
-			y: 4.5d
+			x: -2.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -338,7 +338,7 @@
 				}
 			]
 			x: 0.0d
-			y: 7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0A3225906D2B8F68"]
@@ -355,8 +355,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 7.0d
+			x: 0.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["0A3225906D2B8F68"]
@@ -373,8 +373,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 7.0d
+			x: 0.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["0A3225906D2B8F68"]
@@ -389,8 +389,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 9.5d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5B079EF9FAE4E3B0"]
@@ -407,8 +407,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 9.5d
+			x: 2.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["5B079EF9FAE4E3B0"]
@@ -425,8 +425,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 9.5d
+			x: 2.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5B079EF9FAE4E3B0"]
@@ -441,8 +441,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 12.0d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1A03D7FD51F25A9F"]
@@ -459,8 +459,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 12.0d
+			x: 5.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["1A03D7FD51F25A9F"]
@@ -477,8 +477,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 12.0d
+			x: 5.0d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -550,8 +550,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 14.5d
+			x: 7.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["46274ED75F85BF3A"]
@@ -566,8 +566,8 @@
 					type: "item"
 				}
 			]
-			x: -6.5d
-			y: 7.0d
+			x: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["3B87A6BBB6B925F7"]
@@ -582,8 +582,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: 9.5d
+			x: 2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["77C49928DDFE1326"]
@@ -604,7 +604,7 @@
 				}
 			]
 			x: -2.0d
-			y: 18.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["77C49928DDFE1326"]
@@ -623,7 +623,7 @@
 				}
 			]
 			x: 2.0d
-			y: 18.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -640,7 +640,7 @@
 				}
 			]
 			x: -5.0d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -657,7 +657,7 @@
 				}
 			]
 			x: -3.5d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -674,7 +674,7 @@
 				}
 			]
 			x: -2.0d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -691,7 +691,7 @@
 				}
 			]
 			x: -0.5d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -708,7 +708,7 @@
 				}
 			]
 			x: 1.0d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -725,7 +725,7 @@
 				}
 			]
 			x: 2.5d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -742,7 +742,7 @@
 				}
 			]
 			x: 4.0d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -759,7 +759,7 @@
 				}
 			]
 			x: 5.5d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -776,7 +776,7 @@
 				}
 			]
 			x: 7.0d
-			y: 23.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -793,7 +793,7 @@
 				}
 			]
 			x: -5.0d
-			y: 24.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -810,7 +810,7 @@
 				}
 			]
 			x: -3.5d
-			y: 24.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -827,7 +827,7 @@
 				}
 			]
 			x: -2.0d
-			y: 24.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -844,7 +844,7 @@
 				}
 			]
 			x: -0.5d
-			y: 24.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -861,7 +861,7 @@
 				}
 			]
 			x: 1.0d
-			y: 24.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -878,7 +878,7 @@
 				}
 			]
 			x: 2.5d
-			y: 24.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -895,7 +895,7 @@
 				}
 			]
 			x: 4.0d
-			y: 24.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -912,7 +912,7 @@
 				}
 			]
 			x: -5.0d
-			y: 26.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -929,7 +929,7 @@
 				}
 			]
 			x: -3.5d
-			y: 26.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -946,7 +946,7 @@
 				}
 			]
 			x: -2.0d
-			y: 26.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -963,7 +963,7 @@
 				}
 			]
 			x: -0.5d
-			y: 26.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -980,7 +980,7 @@
 				}
 			]
 			x: 1.0d
-			y: 26.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -997,7 +997,7 @@
 				}
 			]
 			x: 2.5d
-			y: 26.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1014,7 +1014,7 @@
 				}
 			]
 			x: -5.0d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1031,7 +1031,7 @@
 				}
 			]
 			x: -3.5d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1048,7 +1048,7 @@
 				}
 			]
 			x: -2.0d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1065,7 +1065,7 @@
 				}
 			]
 			x: -0.5d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1082,7 +1082,7 @@
 				}
 			]
 			x: 1.0d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1099,7 +1099,7 @@
 				}
 			]
 			x: 2.5d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1116,7 +1116,7 @@
 				}
 			]
 			x: 4.0d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1133,7 +1133,7 @@
 				}
 			]
 			x: 5.5d
-			y: 27.5d
+			y: 15.0d
 		}
 		{
 			dependencies: [
@@ -1183,7 +1183,7 @@
 				}
 			]
 			x: 1.0d
-			y: 30.0d
+			y: 17.0d
 		}
 		{
 			dependencies: ["611BA2FD557AA136"]
@@ -1203,7 +1203,7 @@
 				}
 			]
 			x: -6.0d
-			y: 35.0d
+			y: 20.5d
 		}
 		{
 			dependencies: ["4FF5956220D4A57C"]
@@ -1223,7 +1223,7 @@
 				}
 			]
 			x: -3.0d
-			y: 35.0d
+			y: 20.5d
 		}
 		{
 			dependencies: ["5FA698E57B8C621D"]
@@ -1243,7 +1243,7 @@
 				}
 			]
 			x: 0.0d
-			y: 35.0d
+			y: 20.5d
 		}
 		{
 			dependencies: ["46274ED75F85BF3A"]
@@ -1263,7 +1263,7 @@
 				}
 			]
 			x: 3.0d
-			y: 35.0d
+			y: 20.5d
 		}
 		{
 			dependencies: ["13F3C14CE5CEDA98"]
@@ -1283,7 +1283,7 @@
 				}
 			]
 			x: 6.0d
-			y: 35.0d
+			y: 20.5d
 		}
 		{
 			dependencies: ["2235C2E297446B0A"]
@@ -1303,7 +1303,7 @@
 				}
 			]
 			x: -3.0d
-			y: 37.5d
+			y: 22.5d
 		}
 		{
 			dependencies: ["3060182FA565816C"]
@@ -1323,7 +1323,7 @@
 				}
 			]
 			x: 0.0d
-			y: 37.5d
+			y: 22.5d
 		}
 		{
 			dependencies: ["7D07B206B7ADE03B"]
@@ -1343,7 +1343,7 @@
 				}
 			]
 			x: 3.0d
-			y: 37.5d
+			y: 22.5d
 		}
 	]
 }

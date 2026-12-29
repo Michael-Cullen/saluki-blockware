@@ -14,7 +14,7 @@ hash = "c029932cad7ea93ae444b196af6075b5c3bc1e5332de424d211f12aae2d7ffa0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "d1b768d3f28cca65033b7cfb009e08b3698e1870abea319665405f4ae048740a"
+hash = "b7ef088eaeae268ccbd699aa29d5f2eabfe9705eb9bd66962dedc6c4e63b9277"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/artifacts.snbt"
@@ -26,7 +26,7 @@ hash = "8783c22e87d7bd8ae3afbcd13585b64c8ca7fd1cd2765b708de987addb64656b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building.snbt"
-hash = "00b6b589f553ae00f9d618c2962acb1f67366d20da3c79ed072056d9a0caa450"
+hash = "b877b765088e9598bf7c2468fc33853c8f5a9e0b863d0d44424cffc366e0529a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
@@ -54,11 +54,11 @@ hash = "68bbf1610a12432f37c907a7f5f9c592d7acabb752a99f7dc8f29d6951006ef7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guns.snbt"
-hash = "6663cef64dfbba3fa6925f2405d2c7b2c878d2f99c02a111c423649fe930f56e"
+hash = "a78becf5408b91db8b6d636e2a3da9f4486d5704518642414aa9d87cc5743ced"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "caa1aaf70990b411bf0ece3afa80984f0c426dd687a3d2baa78ff5a6c525aebc"
+hash = "2ea3b8fa4f5660b936d246b33230cbea47681f360cc9bf0ea65881c3417984a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/out_and_about.snbt"
@@ -98,7 +98,7 @@ hash = "d0c63ef265ae5b2ebbfff136bc50d3eeee93698eee1d2f4b89c795f7664b49b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "86d1af55cf8280bf4d82ced1e592d2996f84799d3f49452d16ae3f5b7b3caba8"
+hash = "914fa2b3f53846d9cf69eec939c1f251fc4c7ddc69cb51a0fc2c00f9db7895b1"
 
 [[files]]
 file = "config/immersiveoverlays.json"
@@ -206,7 +206,7 @@ hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_wildlife.js"
-hash = "09ca1884d9480e97c7a59c5990b253940af3d81ac5945f8fd8413be8714ecb83"
+hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"

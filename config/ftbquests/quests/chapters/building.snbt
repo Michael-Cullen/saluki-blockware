@@ -18,8 +18,8 @@
 			text_on_image: true
 			text_shadow: true
 			width: 9.0d
-			x: 5.5d
-			y: -4.25d
+			x: 7.0d
+			y: -4.5d
 		}
 		{
 			height: 0.3d
@@ -30,7 +30,7 @@
 			text_shadow: true
 			width: 4.0d
 			x: 1.5d
-			y: -1.7d
+			y: -1.75d
 		}
 		{
 			height: 0.3d
@@ -40,8 +40,8 @@
 			text_on_image: true
 			text_shadow: true
 			width: 4.0d
-			x: 6.5d
-			y: -1.7d
+			x: 11.0d
+			y: -1.75d
 		}
 		{
 			height: 0.45d
@@ -52,7 +52,7 @@
 			text_shadow: true
 			width: 3.2d
 			x: 1.1d
-			y: -0.9d
+			y: -1.0d
 		}
 		{
 			height: 0.45d
@@ -63,7 +63,7 @@
 			text_shadow: true
 			width: 5.65d
 			x: 2.325d
-			y: 3.6d
+			y: 2.0d
 		}
 		{
 			height: 0.45d
@@ -74,7 +74,7 @@
 			text_shadow: true
 			width: 7.6d
 			x: 3.3d
-			y: 8.1d
+			y: 5.0d
 		}
 		{
 			height: 0.45d
@@ -85,7 +85,7 @@
 			text_shadow: true
 			width: 6.4d
 			x: 2.7d
-			y: 12.6d
+			y: 8.0d
 		}
 		{
 			height: 0.45d
@@ -96,7 +96,7 @@
 			text_shadow: true
 			width: 6.95d
 			x: 2.975d
-			y: 17.1d
+			y: 11.0d
 		}
 		{
 			height: 0.3d
@@ -107,7 +107,7 @@
 			text_shadow: true
 			width: 4.0d
 			x: 1.5d
-			y: 20.8d
+			y: 14.25d
 		}
 		{
 			height: 0.3d
@@ -117,8 +117,8 @@
 			text_on_image: true
 			text_shadow: true
 			width: 4.0d
-			x: 6.5d
-			y: 20.8d
+			x: 11.0d
+			y: 14.25d
 		}
 		{
 			height: 0.45d
@@ -129,7 +129,7 @@
 			text_shadow: true
 			width: 5.4d
 			x: 2.2d
-			y: 21.6d
+			y: 15.0d
 		}
 		{
 			height: 0.45d
@@ -140,7 +140,7 @@
 			text_shadow: true
 			width: 4.4d
 			x: 1.7d
-			y: 26.1d
+			y: 18.0d
 		}
 		{
 			dev: true
@@ -153,8 +153,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 3.8d
-			x: 11.9d
-			y: -3.0d
+			x: 18.0d
+			y: -3.5d
 		}
 		{
 			dev: true
@@ -167,8 +167,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 4.25d
-			x: 12.12d
-			y: 0.3d
+			x: 18.0d
+			y: 0.0d
 		}
 		{
 			dev: true
@@ -181,8 +181,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 4.2d
-			x: 12.1d
-			y: 9.3d
+			x: 18.0d
+			y: 6.0d
 		}
 		{
 			dev: true
@@ -195,8 +195,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 4.1d
-			x: 12.05d
-			y: 13.8d
+			x: 18.0d
+			y: 9.0d
 		}
 		{
 			dev: true
@@ -209,8 +209,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 3.55d
-			x: 11.78d
-			y: 18.3d
+			x: 18.0d
+			y: 12.0d
 		}
 		{
 			dev: true
@@ -223,8 +223,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 4.15d
-			x: 12.07d
-			y: 22.8d
+			x: 18.0d
+			y: 16.0d
 		}
 		{
 			dev: true
@@ -237,8 +237,8 @@
 			text_shadow: true
 			text_v_align: "start"
 			width: 4.1d
-			x: 12.05d
-			y: 27.0d
+			x: 18.0d
+			y: 19.0d
 		}
 	]
 	order_index: 0
@@ -258,7 +258,7 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
+			x: 7.0d
 			y: -3.0d
 		}
 		{
@@ -318,7 +318,7 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
+			x: 9.5d
 			y: 0.0d
 		}
 		{
@@ -333,7 +333,7 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
+			x: 11.0d
 			y: 0.0d
 		}
 		{
@@ -348,7 +348,7 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 12.5d
 			y: 0.0d
 		}
 		{
@@ -363,8 +363,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 1.5d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			id: "22A85B8F91F01B92"
@@ -379,7 +379,7 @@
 				}
 			]
 			x: 0.0d
-			y: 4.5d
+			y: 3.0d
 		}
 		{
 			id: "213B9A089256BA97"
@@ -394,7 +394,7 @@
 				}
 			]
 			x: 1.5d
-			y: 4.5d
+			y: 3.0d
 		}
 		{
 			id: "2F1F1907CBE86204"
@@ -409,7 +409,7 @@
 				}
 			]
 			x: 3.0d
-			y: 4.5d
+			y: 3.0d
 		}
 		{
 			id: "7781F02D32835269"
@@ -423,8 +423,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 6.0d
+			x: 4.5d
+			y: 3.0d
 		}
 		{
 			id: "70E952F47F29D5EE"
@@ -438,8 +438,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 6.0d
+			x: 6.0d
+			y: 3.0d
 		}
 		{
 			icon: {
@@ -465,7 +465,7 @@
 				}
 			]
 			x: 0.0d
-			y: 9.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3F4B23D5BCCB6BAF"]
@@ -481,7 +481,7 @@
 				}
 			]
 			x: 1.5d
-			y: 9.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["4B501A354D93DB86"]
@@ -497,7 +497,7 @@
 				}
 			]
 			x: 3.0d
-			y: 9.0d
+			y: 6.0d
 		}
 		{
 			id: "2BB39B1979F1BBE7"
@@ -511,8 +511,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 9.0d
+			x: 9.5d
+			y: 6.0d
 		}
 		{
 			id: "318B4683FAFA2528"
@@ -526,8 +526,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 10.5d
+			x: 4.5d
+			y: 6.0d
 		}
 		{
 			id: "7A1918030B72FF8A"
@@ -541,8 +541,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 10.5d
+			x: 6.0d
+			y: 6.0d
 		}
 		{
 			id: "0FD04E9E3CD4EE8B"
@@ -556,8 +556,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 10.5d
+			x: 7.5d
+			y: 6.0d
 		}
 		{
 			id: "6C53CCB7C5D318E4"
@@ -572,7 +572,7 @@
 				}
 			]
 			x: 0.0d
-			y: 13.5d
+			y: 9.0d
 		}
 		{
 			id: "5295B9177F90374E"
@@ -587,7 +587,7 @@
 				}
 			]
 			x: 1.5d
-			y: 13.5d
+			y: 9.0d
 		}
 		{
 			id: "2EA54960F2B6E823"
@@ -602,7 +602,7 @@
 				}
 			]
 			x: 3.0d
-			y: 13.5d
+			y: 9.0d
 		}
 		{
 			id: "58233BD8D0312029"
@@ -616,8 +616,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 15.0d
+			x: 4.5d
+			y: 9.0d
 		}
 		{
 			id: "09EDA73EAAA93EC7"
@@ -631,8 +631,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 15.0d
+			x: 6.0d
+			y: 9.0d
 		}
 		{
 			id: "01EEDD9D93970247"
@@ -647,7 +647,7 @@
 				}
 			]
 			x: 0.0d
-			y: 18.0d
+			y: 12.0d
 		}
 		{
 			id: "6DC14B3948804554"
@@ -662,7 +662,7 @@
 				}
 			]
 			x: 1.5d
-			y: 18.0d
+			y: 12.0d
 		}
 		{
 			id: "6B9E33DC269E461F"
@@ -677,7 +677,7 @@
 				}
 			]
 			x: 3.0d
-			y: 18.0d
+			y: 12.0d
 		}
 		{
 			id: "762A3C8A35D21B71"
@@ -691,8 +691,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 18.0d
+			x: 9.5d
+			y: 12.0d
 		}
 		{
 			id: "126170A017326319"
@@ -706,8 +706,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: 18.0d
+			x: 11.0d
+			y: 12.0d
 		}
 		{
 			id: "3D729A22A3555418"
@@ -721,8 +721,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 19.5d
+			x: 4.5d
+			y: 12.0d
 		}
 		{
 			id: "091669C9728CEB9A"
@@ -736,8 +736,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 19.5d
+			x: 6.0d
+			y: 12.0d
 		}
 		{
 			id: "01E524523C574B04"
@@ -752,7 +752,7 @@
 				}
 			]
 			x: 0.0d
-			y: 22.5d
+			y: 16.0d
 		}
 		{
 			id: "5AF320B999338B3D"
@@ -767,7 +767,7 @@
 				}
 			]
 			x: 1.5d
-			y: 22.5d
+			y: 16.0d
 		}
 		{
 			id: "28ACDD6995A2C997"
@@ -781,8 +781,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 24.0d
+			x: 3.0d
+			y: 16.0d
 		}
 		{
 			id: "347FB18177C46D0D"
@@ -796,8 +796,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 22.5d
+			x: 9.5d
+			y: 16.0d
 		}
 		{
 			id: "44937C20690D0B89"
@@ -811,8 +811,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: 22.5d
+			x: 11.0d
+			y: 16.0d
 		}
 		{
 			id: "322DF71BE415A597"
@@ -826,8 +826,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 22.5d
+			x: 12.5d
+			y: 16.0d
 		}
 		{
 			id: "22320D11EBF85B80"
@@ -841,8 +841,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 24.0d
+			x: 14.0d
+			y: 16.0d
 		}
 		{
 			id: "20D6956AAD8890E5"
@@ -856,8 +856,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 24.0d
+			x: 4.5d
+			y: 16.0d
 		}
 		{
 			id: "743085F9E4187513"
@@ -872,7 +872,7 @@
 				}
 			]
 			x: 0.0d
-			y: 27.0d
+			y: 19.0d
 		}
 		{
 			dependencies: ["743085F9E4187513"]
@@ -888,7 +888,7 @@
 				}
 			]
 			x: 1.5d
-			y: 27.0d
+			y: 19.0d
 		}
 		{
 			id: "050043307F7305FE"
@@ -903,7 +903,7 @@
 				}
 			]
 			x: 3.0d
-			y: 27.0d
+			y: 19.0d
 		}
 		{
 			id: "579C1E4EDB79F062"
@@ -917,8 +917,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 27.0d
+			x: 9.5d
+			y: 19.0d
 		}
 		{
 			id: "198B088C3A133315"
@@ -932,8 +932,8 @@
 					type: "item"
 				}
 			]
-			x: 6.5d
-			y: 27.0d
+			x: 11.0d
+			y: 19.0d
 		}
 	]
 }
