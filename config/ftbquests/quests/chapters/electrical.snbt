@@ -1,0 +1,396 @@
+{
+	autofocus_id: "56F7013C9A864FEC"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "electrical"
+	group: "30F9C72AF818266D"
+	icon: {
+		count: 1
+		id: "create_massive_turbines:industrial_alternator_casing"
+	}
+	id: "532F81B77516D191"
+	images: [
+		{
+			height: 0.6d
+			id: "1BE042F5BBBD97C8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 7.75d
+			x: 7.5d
+			y: -1.6d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "5D8E00D291768A52"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 11.5d
+			x: 7.5d
+			y: 1.35d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "0F4CECE174FF8B60"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.45d
+			x: 2.73d
+			y: 2.71d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "682600366DCD418F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 3.77d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "54666D2298EAE386"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 3.65d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "3BA6A4B0FB597CD2"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 3.65d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "790E9CDC9ED42975"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 3.65d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "5EBE148B881613FF"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.2d
+			x: 2.6d
+			y: 5.41d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "1B5FD0DC6C7BB150"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 6.23d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "2995EE0C1342F32B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 6.48d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "00DB2E3E2CBDA8C5"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 6.23d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "65C754BECEE29DBD"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 6.23d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "353FC6C9CEE3C362"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.05d
+			x: 1.02d
+			y: 8.11d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "6E3D460221FDBBBA"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 9.05d
+		}
+		{
+			dev: true
+			height: 0.5d
+			id: "4079BDC844C7952E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 8.8d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "6C5B629BFAD23A36"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 9.05d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "2C4E692075D7934B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 9.05d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "1BCE7604BA8B824D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 2.8d
+			x: 0.9d
+			y: 10.56d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "1C6676FB4BC5DC9A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 11.5d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "0B2B79AF0E5CA9B0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 11.63d
+		}
+		{
+			dev: true
+			height: 0.5d
+			id: "12CDF2792AC5F3CB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 11.25d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "4A78FA484AE64E2D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 11.5d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "779E28AD7BB5ABE9"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 13.5d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "2C4A4F06B94A9414"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 13.38d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "055DD6AF60BB358C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 13.38d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "554E1C11645A752D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 13.38d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "create_massive_turbines:industrial_alternator_casing"
+			}
+			id: "56F7013C9A864FEC"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2744E41B4A3129F0"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

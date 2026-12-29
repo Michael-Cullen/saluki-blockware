@@ -1,0 +1,939 @@
+{
+	autofocus_id: "473AAC950FCFF64D"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "building"
+	group: "05621ACDAA4F8CF6"
+	icon: {
+		count: 1
+		id: "rechiseled:chisel"
+	}
+	id: "35FB1607E7E946C1"
+	images: [
+		{
+			height: 0.6d
+			id: "66A0C8A13C2B4A7C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 9.0d
+			x: 5.5d
+			y: -4.25d
+		}
+		{
+			height: 0.3d
+			id: "3E962F8288280C0B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.0d
+			x: 1.5d
+			y: -1.7d
+		}
+		{
+			height: 0.3d
+			id: "53B7A3B312538AE8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.0d
+			x: 6.5d
+			y: -1.7d
+		}
+		{
+			height: 0.45d
+			id: "2F5A6F6E5B59B1AC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: 1.1d
+			y: -0.9d
+		}
+		{
+			height: 0.45d
+			id: "1017BC4711160EC9"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 5.65d
+			x: 2.325d
+			y: 3.6d
+		}
+		{
+			height: 0.45d
+			id: "0CD997B2E860BEBA"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 7.6d
+			x: 3.3d
+			y: 8.1d
+		}
+		{
+			height: 0.45d
+			id: "0875C4886FE2EC51"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.4d
+			x: 2.7d
+			y: 12.6d
+		}
+		{
+			height: 0.45d
+			id: "09F8A5B9DE3B4C1D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.95d
+			x: 2.975d
+			y: 17.1d
+		}
+		{
+			height: 0.3d
+			id: "17CAD0D08318CF47"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.0d
+			x: 1.5d
+			y: 20.8d
+		}
+		{
+			height: 0.3d
+			id: "07DC44AC7D068962"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.0d
+			x: 6.5d
+			y: 20.8d
+		}
+		{
+			height: 0.45d
+			id: "0135622EB278B83E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 5.4d
+			x: 2.2d
+			y: 21.6d
+		}
+		{
+			height: 0.45d
+			id: "54F72F1B080434B8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.4d
+			x: 1.7d
+			y: 26.1d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "672151B83432CBD2"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.8d
+			x: 11.9d
+			y: -3.0d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "61B92539AE486610"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.25d
+			x: 12.12d
+			y: 0.3d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "5578BCC46F4E717F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.2d
+			x: 12.1d
+			y: 9.3d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "251056009BBE5C96"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.1d
+			x: 12.05d
+			y: 13.8d
+		}
+		{
+			dev: true
+			height: 0.5d
+			id: "29166C1255CE55FA"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.55d
+			x: 11.78d
+			y: 18.3d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "1D6887C9538E8A0B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.15d
+			x: 12.07d
+			y: 22.8d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "4E382768A2F3F66A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.1d
+			x: 12.05d
+			y: 27.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "473AAC950FCFF64D"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6771E6604A6AB84D"
+					item: {
+						count: 1
+						id: "rechiseled:chisel"
+					}
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			id: "2550CAA2E8578ABE"
+			tasks: [
+				{
+					id: "64451ABAAF4B36FD"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "30E710427448C33E"
+			tasks: [
+				{
+					id: "78E932967C9B7A5E"
+					item: {
+						count: 1
+						id: "supplementaries:sconce"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "4485954971CE746C"
+			tasks: [
+				{
+					id: "10FB696B6EFC49B1"
+					item: {
+						count: 1
+						id: "supplementaries:candle_holder"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "0AACF3274E6F1D9D"
+			tasks: [
+				{
+					id: "40AC9E1C27987A2D"
+					item: {
+						count: 1
+						id: "architects_palette:algal_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "6CCE76EB805CFC90"
+			tasks: [
+				{
+					id: "4B5EEEDF65F83DBB"
+					item: {
+						count: 1
+						id: "projectred_illumination:white_inverted_illumar_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			id: "0D89D94C464B3681"
+			tasks: [
+				{
+					id: "400430B76585165C"
+					item: {
+						count: 1
+						id: "architects_palette:sunstone"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "0649B02149325EEC"
+			tasks: [
+				{
+					id: "42E759982493CDAF"
+					item: {
+						count: 1
+						id: "create:rose_quartz_lamp"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			id: "22A85B8F91F01B92"
+			tasks: [
+				{
+					id: "60462EFA86CAFE97"
+					item: {
+						count: 1
+						id: "supplementaries:timber_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "213B9A089256BA97"
+			tasks: [
+				{
+					id: "38D576BB97E061D0"
+					item: {
+						count: 1
+						id: "create:industrial_iron_window"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			id: "2F1F1907CBE86204"
+			tasks: [
+				{
+					id: "719AF16F055E417E"
+					item: {
+						count: 1
+						id: "architects_palette:oak_railing"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			id: "7781F02D32835269"
+			tasks: [
+				{
+					id: "2A44197FC849E5FB"
+					item: {
+						count: 1
+						id: "create:copper_shingles"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "70E952F47F29D5EE"
+			tasks: [
+				{
+					id: "5755F961534B18F8"
+					item: {
+						count: 1
+						id: "create:copycat_panel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			icon: {
+				components: {
+					"sophisticatedstorage:wood_type": "spruce"
+				}
+				count: 1
+				id: "sophisticatedstorage:limited_barrel_1"
+			}
+			id: "3F4B23D5BCCB6BAF"
+			tasks: [
+				{
+					id: "4E4483E579A8BE17"
+					item: {
+						components: {
+							"sophisticatedstorage:wood_type": "spruce"
+						}
+						count: 1
+						id: "sophisticatedstorage:limited_barrel_1"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3F4B23D5BCCB6BAF"]
+			id: "4B501A354D93DB86"
+			tasks: [
+				{
+					id: "72A50230D8F6D7A2"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:decoration_table"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4B501A354D93DB86"]
+			id: "5283411708866AF1"
+			tasks: [
+				{
+					id: "09E9FD512700C561"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:paintbrush"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			id: "2BB39B1979F1BBE7"
+			tasks: [
+				{
+					id: "608BE587E25BE58F"
+					item: {
+						count: 1
+						id: "create:brown_toolbox"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			id: "318B4683FAFA2528"
+			tasks: [
+				{
+					id: "00FF493DB7EDA03A"
+					item: {
+						count: 1
+						id: "supplementaries:item_shelf"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			id: "7A1918030B72FF8A"
+			tasks: [
+				{
+					id: "13EA193C57B6F2AC"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 10.5d
+		}
+		{
+			id: "0FD04E9E3CD4EE8B"
+			tasks: [
+				{
+					id: "2A47FE9C9615FB16"
+					item: {
+						count: 1
+						id: "minecraft:oak_hanging_sign"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			id: "6C53CCB7C5D318E4"
+			tasks: [
+				{
+					id: "5A98C9D3ED16C4FA"
+					item: {
+						count: 1
+						id: "create:framed_glass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			id: "5295B9177F90374E"
+			tasks: [
+				{
+					id: "0FA32BB8AA9F8384"
+					item: {
+						count: 1
+						id: "supplementaries:planter"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 13.5d
+		}
+		{
+			id: "2EA54960F2B6E823"
+			tasks: [
+				{
+					id: "2FD8772CC3CADBE9"
+					item: {
+						count: 1
+						id: "farmersdelight:rope"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			id: "58233BD8D0312029"
+			tasks: [
+				{
+					id: "1D6387A46D1A8912"
+					item: {
+						count: 1
+						id: "supplementaries:flower_box"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			id: "09EDA73EAAA93EC7"
+			tasks: [
+				{
+					id: "79DBA25F0F5CF739"
+					item: {
+						count: 1
+						id: "minecraft:flower_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 15.0d
+		}
+		{
+			id: "01EEDD9D93970247"
+			tasks: [
+				{
+					id: "369BDEAEA5253429"
+					item: {
+						count: 1
+						id: "create:white_seat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			id: "6DC14B3948804554"
+			tasks: [
+				{
+					id: "4086FA754BFCADAD"
+					item: {
+						count: 1
+						id: "minecraft:tripwire_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 18.0d
+		}
+		{
+			id: "6B9E33DC269E461F"
+			tasks: [
+				{
+					id: "26AAB1BE9D8614BB"
+					item: {
+						count: 1
+						id: "minecraft:white_carpet"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 18.0d
+		}
+		{
+			id: "762A3C8A35D21B71"
+			tasks: [
+				{
+					id: "6DFC728D573AB867"
+					item: {
+						count: 1
+						id: "supplementaries:blackboard"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 18.0d
+		}
+		{
+			id: "126170A017326319"
+			tasks: [
+				{
+					id: "37A24C8447636996"
+					item: {
+						count: 1
+						id: "create:cuckoo_clock"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 18.0d
+		}
+		{
+			id: "3D729A22A3555418"
+			tasks: [
+				{
+					id: "1E3DA159F1C32A5A"
+					item: {
+						count: 1
+						id: "exposure:photograph_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			id: "091669C9728CEB9A"
+			tasks: [
+				{
+					id: "13D8754610BCC9F0"
+					item: {
+						count: 1
+						id: "supplementaries:statue"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 19.5d
+		}
+		{
+			id: "01E524523C574B04"
+			tasks: [
+				{
+					id: "4A9E5ACCE3222AC6"
+					item: {
+						count: 1
+						id: "supplementaries:way_sign_oak"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			id: "5AF320B999338B3D"
+			tasks: [
+				{
+					id: "713B0C9766493CCB"
+					item: {
+						count: 1
+						id: "supplementaries:awning"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 22.5d
+		}
+		{
+			id: "28ACDD6995A2C997"
+			tasks: [
+				{
+					id: "11346B6B9BC96E65"
+					item: {
+						count: 1
+						id: "supplementaries:flag_white"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			id: "347FB18177C46D0D"
+			tasks: [
+				{
+					id: "3DA3FB5AC61CB423"
+					item: {
+						count: 1
+						id: "create:metal_girder"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 22.5d
+		}
+		{
+			id: "44937C20690D0B89"
+			tasks: [
+				{
+					id: "3CDDF45D19E040AC"
+					item: {
+						count: 1
+						id: "create:train_door"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 22.5d
+		}
+		{
+			id: "322DF71BE415A597"
+			tasks: [
+				{
+					id: "56C94E000513A223"
+					item: {
+						count: 1
+						id: "simulated:white_nameplate"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 22.5d
+		}
+		{
+			id: "22320D11EBF85B80"
+			tasks: [
+				{
+					id: "66FBB3C407E5D0B2"
+					item: {
+						count: 1
+						id: "create:display_board"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 24.0d
+		}
+		{
+			id: "20D6956AAD8890E5"
+			tasks: [
+				{
+					id: "5F4AD52F64B2C8ED"
+					item: {
+						count: 1
+						id: "supplementaries:bunting_white"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 24.0d
+		}
+		{
+			id: "743085F9E4187513"
+			tasks: [
+				{
+					id: "3C123B56BCFE3C07"
+					item: {
+						count: 1
+						id: "supplementaries:turn_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["743085F9E4187513"]
+			id: "19084EF4D6A9993E"
+			tasks: [
+				{
+					id: "7F649210F60163C6"
+					item: {
+						count: 1
+						id: "supplementaries:pulley_block"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 27.0d
+		}
+		{
+			id: "050043307F7305FE"
+			tasks: [
+				{
+					id: "082EDB0A48556F43"
+					item: {
+						count: 1
+						id: "supplementaries:wind_vane"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 27.0d
+		}
+		{
+			id: "579C1E4EDB79F062"
+			tasks: [
+				{
+					id: "39527D864CCF77D4"
+					item: {
+						count: 1
+						id: "create:white_sail"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 27.0d
+		}
+		{
+			id: "198B088C3A133315"
+			tasks: [
+				{
+					id: "3CBCAE0FD96E9001"
+					item: {
+						count: 1
+						id: "create:mechanical_piston"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 27.0d
+		}
+	]
+}

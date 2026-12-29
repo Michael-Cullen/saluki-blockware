@@ -10,35 +10,95 @@ hash = "81cbb22eae32009befee8105bf779a4389eaa870a6a037efafd6c3ce8af58010"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+hash = "c029932cad7ea93ae444b196af6075b5c3bc1e5332de424d211f12aae2d7ffa0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/aeronautics.snbt"
+hash = "d1b768d3f28cca65033b7cfb009e08b3698e1870abea319665405f4ae048740a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/artifacts.snbt"
+hash = "af199d9f4141825128d9f3492a62878c9a25270ad4075d3d02ec2fa7a26f9317"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/brass.snbt"
+hash = "8783c22e87d7bd8ae3afbcd13585b64c8ca7fd1cd2765b708de987addb64656b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/building.snbt"
+hash = "00b6b589f553ae00f9d618c2962acb1f67366d20da3c79ed072056d9a0caa450"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
-hash = "44d6794c7c5e09b45f152150ee24b67c4a5c80074661a9c9adc537a347e80837"
+hash = "f486a83a3fb8604e87f1f650ed5199149739f49843aa9e2499751afb2ccce4a8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/computation.snbt"
+hash = "be6b237aff7249e5e15761c150863f24fe7a591d07b0068f9c2d90b7c0ff461a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/electrical.snbt"
+hash = "40966bbc78804622efa65df73def485283608573384e32e61121f7f020ade428"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/fishing.snbt"
+hash = "fb20b57c4fbf8f106b344bf8805bf3d2bdbad8533260a686551b1ee47a48816d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/fluix.snbt"
+hash = "b3238bbaea1edb90d081f0b57c71b2ae400beadf9764d43c39d5ae6b212e6538"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_settled.snbt"
-hash = "9a850d9465d1aa30a567c399b4af0d58eadfe13dcf4b9f104935c3137ebf55d6"
+hash = "68bbf1610a12432f37c907a7f5f9c592d7acabb752a99f7dc8f29d6951006ef7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/guns.snbt"
+hash = "6663cef64dfbba3fa6925f2405d2c7b2c878d2f99c02a111c423649fe930f56e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/magic.snbt"
+hash = "caa1aaf70990b411bf0ece3afa80984f0c426dd687a3d2baa78ff5a6c525aebc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/out_and_about.snbt"
+hash = "a5ff611b265bd012f4e422c977c62f4fe2e70ec7fa880c3a766042eb0a01adfa"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/overview.snbt"
+hash = "ecc7592a84dc7aa91f7f6c509d954e717fd6f6f948a9f17ffdf2e439154fcb16"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/steel.snbt"
+hash = "eeccb34c05c17b0595a39d6b0f0405f15ae22a50c45185c4e63d83a3949e5961"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_kitchen.snbt"
-hash = "6c55968b2db6ef5e3b42f435753188e5dbf24e80027c823eec79275faa1d6c51"
+hash = "857353bc026298cf016d8b46205caaa70485a71e3a91bea467e7f61468b3372c"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/the_kitchen_mc_edit.snbt"
-hash = "33a27fb51c8652bd304b3a70aa75676f8378bb6b937597c21949ee1c7bdfce0a"
+file = "config/ftbquests/quests/chapters/tips_and_tricks.snbt"
+hash = "21d0df84edb69fcbf13da61fde5f1c3ec50d2ed64618c70ce4ba35dc6ab7c4ed"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/trade.snbt"
+hash = "cef86cfa09841ff393d500c240cda8afbc0b8f98c76a0a1123b25b960bc007d5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wildlife_and_photography.snbt"
+hash = "d7c52ebffebcd1767560452737253e2ce3a49e3dc407e6aff0f6e5c5e53a5b26"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop_guides.snbt"
-hash = "c95806b7118d03ed80d2cf6893f75289eb938fb89ac222ce0d3faed3c1211973"
+hash = "03654413e229a914c4a70aebe6a8219cdb43993c631c7eecd373d06019fa0458"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
+hash = "d0c63ef265ae5b2ebbfff136bc50d3eeee93698eee1d2f4b89c795f7664b49b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0c2d8a31b1de329c314b2389121bcc5b07e64d3e4b27ebdd23ae66e24f3fec3d"
+hash = "86d1af55cf8280bf4d82ced1e592d2996f84799d3f49452d16ae3f5b7b3caba8"
 
 [[files]]
 file = "config/immersiveoverlays.json"
@@ -97,6 +157,10 @@ file = "kubejs/assets/sbw/textures/item/incomplete_hydraulic_mechanism.png"
 hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
 
 [[files]]
+file = "kubejs/data/sbw/advancement/quests/any_animal.json"
+hash = "17ed48fe1e4e914e2403671953fd78126cd2fbfb4cd8b740838a0dabc6a90681"
+
+[[files]]
 file = "kubejs/data/sbw/advancement/quests/any_bed.json"
 hash = "2b6694557f42dfb8cdc02c43543ed2729ac6abb81197e0c1684c7ca6093a095d"
 
@@ -121,6 +185,10 @@ file = "kubejs/data/sbw/advancement/quests/first_scan.json"
 hash = "ece47dc50ec774a7325abbca34c45a52c7c3441d41748d7ee107a5300487b666"
 
 [[files]]
+file = "kubejs/data/sbw/advancement/quests/wildlife.json"
+hash = "850a25888cf39ec51094ced58481b080509203ebfeb30a94cde830f3cbb041a8"
+
+[[files]]
 file = "kubejs/data/sbw/tags/item/foraged_foods.json"
 hash = "35628a383a49692fba70feb39b6efe376746a91223197d0474be2a704e679b9a"
 
@@ -135,6 +203,10 @@ hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
 [[files]]
 file = "kubejs/server_scripts/sbw_food.js"
 hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
+
+[[files]]
+file = "kubejs/server_scripts/sbw_wildlife.js"
+hash = "09ca1884d9480e97c7a59c5990b253940af3d81ac5945f8fd8413be8714ecb83"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
