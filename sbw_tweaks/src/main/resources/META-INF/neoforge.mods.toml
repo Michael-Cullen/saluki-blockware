@@ -1,0 +1,41 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "sbw_tweaks"
+version = "${version}"
+displayName = "SBW Tweaks"
+authors = "Michael Cullen"
+description = "Saluki Blockware's own changes to other mods. Applied Energistics 2 meteorites hold plain certus quartz blocks instead of budding certus quartz. Only the Cooking Pot keeps its recipe book. Streams Reflowing waterfalls are only heard close by. Existing players get the pack's key layout once."
+
+[[mixins]]
+config = "sbw_tweaks.mixins.json"
+
+[[dependencies.sbw_tweaks]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neoforge_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.sbw_tweaks]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.sbw_tweaks]]
+modId = "ae2"
+type = "required"
+versionRange = "[${ae2_version},19.3)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.sbw_tweaks]]
+modId = "farmersdelight"
+type = "required"
+versionRange = "[${farmersdelight_version},1.4)"
+ordering = "AFTER"
+side = "BOTH"

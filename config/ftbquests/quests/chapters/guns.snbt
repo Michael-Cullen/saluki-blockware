@@ -1,0 +1,1349 @@
+{
+	autofocus_id: "0A3225906D2B8F68"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guns"
+	group: "51187CE7A93D9FA1"
+	icon: {
+		count: 1
+		id: "irons_artifice:blackpowder_revolver"
+	}
+	id: "5A821D4BCF687119"
+	images: [
+		{
+			height: 0.5d
+			id: "34286C03EABF7B51"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.0d
+			x: 5.0d
+			y: -3.75d
+		}
+		{
+			height: 0.5d
+			id: "34287D5339A01ABF"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.0d
+			x: 5.5d
+			y: 3.75d
+		}
+		{
+			height: 0.5d
+			id: "23CD7252A4967270"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			height: 0.4d
+			id: "45E9CD826003C961"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 10.5d
+		}
+		{
+			height: 0.4d
+			id: "3F981C3F9DD77028"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 12.0d
+		}
+		{
+			height: 0.4d
+			id: "195817734FD7C54D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 13.5d
+		}
+		{
+			height: 0.4d
+			id: "468E3781E9B6E945"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 15.0d
+		}
+		{
+			height: 0.4d
+			id: "016C47C6F9CBEE6C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: -5.0d
+			y: 9.25d
+		}
+		{
+			height: 0.4d
+			id: "7BFA3E1352898FEE"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: 6.5d
+			y: 9.25d
+		}
+		{
+			height: 0.5d
+			id: "238E99125B1910D7"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "069F802A8D66EDCC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "75EA70122DA85E9F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: -12.0d
+			y: 3.0d
+		}
+		{
+			dev: true
+			height: 0.6d
+			id: "00B0A86EDAA803BF"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: -12.0d
+			y: -3.0d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "5313F745B9E62851"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: 11.5d
+			y: 14.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "50D30B8090CE7A53"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "04D718384DEACD89"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: 11.0d
+			y: 22.0d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2EF8FDC867A85763"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "241A2146EE9E0F61"
+					item: {
+						count: 1
+						id: "irons_artifice:blackpowder"
+					}
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EF8FDC867A85763"]
+			id: "1E18E2A60576251D"
+			tasks: [
+				{
+					id: "1A8F27C30B327CA8"
+					item: {
+						count: 1
+						id: "irons_artifice:bullet"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E18E2A60576251D"]
+			id: "4DEEC6CE8D8237AD"
+			tasks: [
+				{
+					id: "0874BA2ED6B55FE7"
+					item: {
+						count: 1
+						id: "irons_artifice:bullet_box"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1E18E2A60576251D"]
+			id: "611BA2FD557AA136"
+			rewards: [
+				{
+					count: 16
+					id: "0DC0A1B4A5D3FFEA"
+					item: {
+						count: 1
+						id: "irons_artifice:bullet"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "51A6B1300FFA1C83"
+					item: {
+						count: 1
+						id: "irons_artifice:flintlock"
+					}
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			icon: {
+				count: 1
+				id: "irons_artifice:gun_oil_modifier"
+			}
+			id: "77C49928DDFE1326"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "irons_artifice:artifice"
+					criterion: ""
+					id: "236BA34C262B9B50"
+					type: "advancement"
+				}
+			]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			icon: {
+				count: 1
+				id: "minecraft:target"
+			}
+			id: "23C328920D3316AC"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0DC5A5A61753F116"
+					type: "checkmark"
+				}
+			]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			id: "0A3225906D2B8F68"
+			tasks: [
+				{
+					id: "1C1B2D396EA3ACF7"
+					item: {
+						count: 1
+						id: "irons_artifice:simple_mechanical_components"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A3225906D2B8F68"]
+			id: "46274ED75F85BF3A"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "14F11F68BD3FC835"
+					item: {
+						count: 1
+						id: "irons_artifice:musket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0A3225906D2B8F68"]
+			id: "4FF5956220D4A57C"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "057388BE81B91499"
+					item: {
+						count: 1
+						id: "irons_artifice:blunderbuss"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0A3225906D2B8F68"]
+			id: "5B079EF9FAE4E3B0"
+			tasks: [
+				{
+					id: "4B8BBE135A99358A"
+					item: {
+						count: 1
+						id: "irons_artifice:mechanical_components"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B079EF9FAE4E3B0"]
+			id: "5008631CAF6F4539"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3A72BC2C342140B5"
+					item: {
+						count: 1
+						id: "irons_artifice:blackpowder_revolver"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5B079EF9FAE4E3B0"]
+			id: "3B87A6BBB6B925F7"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "582F0AC6A7DEB2D7"
+					item: {
+						count: 1
+						id: "irons_artifice:six_shooter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5B079EF9FAE4E3B0"]
+			id: "1A03D7FD51F25A9F"
+			tasks: [
+				{
+					id: "706E2C13E5E9CC33"
+					item: {
+						count: 1
+						id: "irons_artifice:clockwork_components"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A03D7FD51F25A9F"]
+			id: "2797D80D4DE202A4"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "75F16CB35891B438"
+					item: {
+						count: 1
+						id: "irons_artifice:arquebus"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1A03D7FD51F25A9F"]
+			id: "4022C28A5B7CDCB9"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "024281B53CAB8615"
+					item: {
+						count: 1
+						id: "irons_artifice:clockwork_rifle"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2797D80D4DE202A4"
+				"4022C28A5B7CDCB9"
+			]
+			icon: {
+				count: 1
+				id: "irons_artifice:clockwork_rifle"
+			}
+			id: "642F8B468959F53F"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "34BD34AAC77221BB"
+					item: {
+						count: 1
+						id: "irons_artifice:flintlock"
+					}
+					type: "item"
+				}
+				{
+					id: "4B66FF02A669FC82"
+					item: {
+						count: 1
+						id: "irons_artifice:musket"
+					}
+					type: "item"
+				}
+				{
+					id: "1FEAB67BFACB375A"
+					item: {
+						count: 1
+						id: "irons_artifice:blunderbuss"
+					}
+					type: "item"
+				}
+				{
+					id: "7D82B3EB2BAF7DFE"
+					item: {
+						count: 1
+						id: "irons_artifice:blackpowder_revolver"
+					}
+					type: "item"
+				}
+				{
+					id: "25014EAA5310FF49"
+					item: {
+						count: 1
+						id: "irons_artifice:six_shooter"
+					}
+					type: "item"
+				}
+				{
+					id: "679535A25B30C894"
+					item: {
+						count: 1
+						id: "irons_artifice:arquebus"
+					}
+					type: "item"
+				}
+				{
+					id: "3CBE9900BD6BC738"
+					item: {
+						count: 1
+						id: "irons_artifice:clockwork_rifle"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46274ED75F85BF3A"]
+			id: "2235C2E297446B0A"
+			tasks: [
+				{
+					id: "001548583CD9B1A4"
+					item: {
+						count: 1
+						id: "irons_artifice:tricorne"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3B87A6BBB6B925F7"]
+			id: "7D07B206B7ADE03B"
+			tasks: [
+				{
+					id: "590B7E270891242B"
+					item: {
+						count: 1
+						id: "irons_artifice:cowboy_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["77C49928DDFE1326"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:scattershot_modifier"
+			}
+			id: "027EC9AB519AEC4E"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					advancement: "irons_artifice:fully_loaded"
+					criterion: ""
+					id: "4408333A033EDF53"
+					type: "advancement"
+				}
+			]
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["77C49928DDFE1326"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:scope_attachment_modifier"
+			}
+			id: "6CA4091697A05F42"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "077F73A5B6021D33"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "2C89337D07FB775E"
+			tasks: [
+				{
+					id: "058651910E273460"
+					item: {
+						count: 1
+						id: "irons_artifice:hair_trigger_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "488FB09818581211"
+			tasks: [
+				{
+					id: "200B452984653997"
+					item: {
+						count: 1
+						id: "irons_artifice:buffer_spring_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "3060182FA565816C"
+			tasks: [
+				{
+					id: "4665F92B2B3E6C4A"
+					item: {
+						count: 1
+						id: "irons_artifice:bayonet_attachment_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "40369EEF5D84D23E"
+			tasks: [
+				{
+					id: "3DFB8739F41276A3"
+					item: {
+						count: 1
+						id: "irons_artifice:gas_vent_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "0C2DD02B47693436"
+			tasks: [
+				{
+					id: "4F49DEC70CB5CBE4"
+					item: {
+						count: 1
+						id: "irons_artifice:gun_oil_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "5845780D16D498A6"
+			tasks: [
+				{
+					id: "03E0BAC1BCD08F56"
+					item: {
+						count: 1
+						id: "irons_artifice:scope_attachment_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "388528188C0BEE6A"
+			tasks: [
+				{
+					id: "1B438E1CAE2EC12A"
+					item: {
+						count: 1
+						id: "irons_artifice:enchanted_bullet_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "4955E3D521202587"
+			tasks: [
+				{
+					id: "3E16DFEAF93FA934"
+					item: {
+						count: 1
+						id: "irons_artifice:suppressor_attachment_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "341AEFCB483B0C6C"
+			tasks: [
+				{
+					id: "1EC374907D78EB34"
+					item: {
+						count: 1
+						id: "irons_artifice:mechanical_repeater_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "214C1DBF88EC35E4"
+			tasks: [
+				{
+					id: "5C621286CAC3CB3D"
+					item: {
+						count: 1
+						id: "irons_artifice:scattershot_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "0B900FAD5FA0AD59"
+			tasks: [
+				{
+					id: "76AC6D002AACD523"
+					item: {
+						count: 1
+						id: "irons_artifice:mechanical_accelerator_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "1838A51696987D67"
+			tasks: [
+				{
+					id: "453B9468AC0F9A23"
+					item: {
+						count: 1
+						id: "irons_artifice:blackpowder_charge_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "208CCDC685C38FBF"
+			tasks: [
+				{
+					id: "5EC3C86256D08242"
+					item: {
+						count: 1
+						id: "irons_artifice:incendiary_tip_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "676D41AC2DF61EC2"
+			tasks: [
+				{
+					id: "79EE857EE8115038"
+					item: {
+						count: 1
+						id: "irons_artifice:overcharged_powder_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "518326E2EDFCFDE9"
+			tasks: [
+				{
+					id: "6FCF80CBEC86AD25"
+					item: {
+						count: 1
+						id: "irons_artifice:bloodletting_tip_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "657F157AD514FA83"
+			tasks: [
+				{
+					id: "72BE387DDE009792"
+					item: {
+						count: 1
+						id: "irons_artifice:soulfire_coin_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "5FA698E57B8C621D"
+			tasks: [
+				{
+					id: "664F6CE52B4DA5C1"
+					item: {
+						count: 1
+						id: "irons_artifice:steel_core_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "3EBF3C5F4A916B5B"
+			tasks: [
+				{
+					id: "4AA5572BE593550B"
+					item: {
+						count: 1
+						id: "irons_artifice:trick_bullet_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "4D0863DEC2BA6F4A"
+			tasks: [
+				{
+					id: "1C47362AB84EEEEE"
+					item: {
+						count: 1
+						id: "irons_artifice:seeking_powder_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "4D0D80933E768857"
+			tasks: [
+				{
+					id: "3EF652780E18DC3B"
+					item: {
+						count: 1
+						id: "irons_artifice:antigravity_powder_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "13F3C14CE5CEDA98"
+			tasks: [
+				{
+					id: "75C5FE065152A5F1"
+					item: {
+						count: 1
+						id: "irons_artifice:spiral_tip_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "09E70E0A8FE37C7D"
+			tasks: [
+				{
+					id: "38DFCE3B478BBF84"
+					item: {
+						count: 1
+						id: "irons_artifice:wind_chamber_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "611F2490454F7EE2"
+			tasks: [
+				{
+					id: "07A4FE60B7808C74"
+					item: {
+						count: 1
+						id: "irons_artifice:breaching_shell_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "27DCCAA13857768A"
+			tasks: [
+				{
+					id: "786C583C672D9F03"
+					item: {
+						count: 1
+						id: "irons_artifice:lead_core_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "144DAD66D6A330FF"
+			tasks: [
+				{
+					id: "1CF4A4B830D0DF5D"
+					item: {
+						count: 1
+						id: "irons_artifice:chain_shot_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "7277AA8C7D33D61D"
+			tasks: [
+				{
+					id: "636F7147413C8CA2"
+					item: {
+						count: 1
+						id: "irons_artifice:hook_shot_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "54E7E06DCC0C6BC3"
+			tasks: [
+				{
+					id: "201043C5029AE20A"
+					item: {
+						count: 1
+						id: "irons_artifice:venom_capsule_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "73C83470DADDB207"
+			tasks: [
+				{
+					id: "6B924E348B1C08BC"
+					item: {
+						count: 1
+						id: "irons_artifice:voltaic_core_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "2E862855025BD5C5"
+			tasks: [
+				{
+					id: "7A6A0FB19CF625ED"
+					item: {
+						count: 1
+						id: "irons_artifice:frozen_jacket_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			id: "2146D9102C0B6470"
+			tasks: [
+				{
+					id: "5B12D920A28B8A17"
+					item: {
+						count: 1
+						id: "irons_artifice:singularity_charge_modifier"
+					}
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"2C89337D07FB775E"
+				"488FB09818581211"
+				"3060182FA565816C"
+				"40369EEF5D84D23E"
+				"0C2DD02B47693436"
+				"5845780D16D498A6"
+				"388528188C0BEE6A"
+				"4955E3D521202587"
+				"341AEFCB483B0C6C"
+				"214C1DBF88EC35E4"
+				"0B900FAD5FA0AD59"
+				"1838A51696987D67"
+				"208CCDC685C38FBF"
+				"676D41AC2DF61EC2"
+				"518326E2EDFCFDE9"
+				"657F157AD514FA83"
+				"5FA698E57B8C621D"
+				"3EBF3C5F4A916B5B"
+				"4D0863DEC2BA6F4A"
+				"4D0D80933E768857"
+				"13F3C14CE5CEDA98"
+				"09E70E0A8FE37C7D"
+				"611F2490454F7EE2"
+				"27DCCAA13857768A"
+				"144DAD66D6A330FF"
+				"7277AA8C7D33D61D"
+				"54E7E06DCC0C6BC3"
+				"73C83470DADDB207"
+				"2E862855025BD5C5"
+				"2146D9102C0B6470"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:singularity_charge_modifier"
+			}
+			id: "714B8E48022AD50C"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "471466041E6274B3"
+					type: "checkmark"
+				}
+			]
+			x: 1.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["611BA2FD557AA136"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "minecraft:crossbow"
+			}
+			id: "09A2A891BC1104C0"
+			optional: true
+			tasks: [
+				{
+					advancement: "irons_artifice:peer_review"
+					criterion: ""
+					id: "09F97B29F4230EA0"
+					type: "advancement"
+				}
+			]
+			x: -6.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["4FF5956220D4A57C"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:blunderbuss"
+			}
+			id: "72D0108BAB781A59"
+			optional: true
+			tasks: [
+				{
+					advancement: "irons_artifice:ventilated"
+					criterion: ""
+					id: "3B6A1F665AE29F33"
+					type: "advancement"
+				}
+			]
+			x: -3.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["5FA698E57B8C621D"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:steel_core_modifier"
+			}
+			id: "33608A55E3DDD38A"
+			optional: true
+			tasks: [
+				{
+					advancement: "irons_artifice:through_and_through"
+					criterion: ""
+					id: "7778DC0EBF06B7C3"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["46274ED75F85BF3A"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:musket"
+			}
+			id: "143011D5650CE24F"
+			optional: true
+			tasks: [
+				{
+					advancement: "irons_artifice:professionals_have_standards"
+					criterion: ""
+					id: "12766F811F084DC1"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["13F3C14CE5CEDA98"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:spiral_tip_modifier"
+			}
+			id: "4FEE8B1E78064F41"
+			optional: true
+			tasks: [
+				{
+					advancement: "irons_artifice:davy_joness_locker"
+					criterion: ""
+					id: "7C9AD10BBAF0A410"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2235C2E297446B0A"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:tricorne"
+			}
+			id: "6DF6C192B78BF515"
+			optional: true
+			tasks: [
+				{
+					advancement: "irons_artifice:pistols_at_dawn"
+					criterion: ""
+					id: "7DFFEE96FC6D24A6"
+					type: "advancement"
+				}
+			]
+			x: -3.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["3060182FA565816C"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:bayonet_attachment_modifier"
+			}
+			id: "269765FBF1FB34C5"
+			optional: true
+			tasks: [
+				{
+					advancement: "irons_artifice:dont_bring_a_gun_to_a_knife_fight"
+					criterion: ""
+					id: "17A76F150E2D0BCE"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["7D07B206B7ADE03B"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_artifice:cowboy_hat"
+			}
+			id: "0F7A836CA12D0B8D"
+			optional: true
+			tasks: [
+				{
+					advancement: "irons_artifice:fistful_of_lead"
+					criterion: ""
+					id: "1393B26AF267FB4C"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 22.5d
+		}
+	]
+}

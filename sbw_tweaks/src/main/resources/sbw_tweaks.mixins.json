@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "sbw.tweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MeteoritePlacerMixin"
+  ],
+  "client": [
+    "client.ClientRecipeBookMixin",
+    "client.ImageButtonMixin",
+    "client.RecipeBookComponentMixin",
+    "client.SoundEngineMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "criteria": {
+    "minecraft/cow": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/cow"
+      }
+    },
+    "minecraft/sheep": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/sheep"
+      }
+    },
+    "minecraft/chicken": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/chicken"
+      }
+    },
+    "minecraft/pig": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/pig"
+      }
+    },
+    "minecraft/rabbit": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/rabbit"
+      }
+    },
+    "minecraft/bee": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/bee"
+      }
+    },
+    "naturalist/hedgehog": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/hedgehog"
+      }
+    },
+    "minecraft/cat": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/cat"
+      }
+    },
+    "crittersandcompanions/ferret": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/ferret"
+      }
+    },
+    "minecraft/donkey": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/donkey"
+      }
+    },
+    "naturalist/turkey": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/turkey"
+      }
+    },
+    "naturalist/bird": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/bird"
+      }
+    },
+    "naturalist/deer": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/deer"
+      }
+    },
+    "naturalist/boar": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/boar"
+      }
+    },
+    "naturalist/rat": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/rat"
+      }
+    },
+    "naturalist/mole": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/mole"
+      }
+    },
+    "naturalist/snake": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/snake"
+      }
+    },
+    "naturalist/lizard": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/lizard"
+      }
+    },
+    "minecraft/wolf": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/wolf"
+      }
+    },
+    "minecraft/fox": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/fox"
+      }
+    },
+    "naturalist/bear": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/bear"
+      }
+    },
+    "naturalist/black_bear": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/black_bear"
+      }
+    },
+    "naturalist/butterfly": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/butterfly"
+      }
+    },
+    "naturalist/firefly": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/firefly"
+      }
+    },
+    "naturalist/snail": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/snail"
+      }
+    },
+    "crittersandcompanions/snail": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/snail"
+      }
+    },
+    "crittersandcompanions/roly_poly": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/roly_poly"
+      }
+    },
+    "crittersandcompanions/ladybug": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/ladybug"
+      }
+    },
+    "crittersandcompanions/weevil": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/weevil"
+      }
+    },
+    "crittersandcompanions/stag_beetle": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/stag_beetle"
+      }
+    },
+    "crittersandcompanions/stick_bug": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/stick_bug"
+      }
+    },
+    "crittersandcompanions/jumping_spider": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/jumping_spider"
+      }
+    },
+    "minecraft/salmon": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/salmon"
+      }
+    },
+    "naturalist/bass": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/bass"
+      }
+    },
+    "naturalist/duck": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/duck"
+      }
+    },
+    "untitledduckmod/duck": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:untitledduckmod/duck"
+      }
+    },
+    "untitledduckmod/goose": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:untitledduckmod/goose"
+      }
+    },
+    "crittersandcompanions/dragonfly": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/dragonfly"
+      }
+    },
+    "crittersandcompanions/koi_fish": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/koi_fish"
+      }
+    },
+    "crittersandcompanions/otter": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/otter"
+      }
+    },
+    "minecraft/frog": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/frog"
+      }
+    },
+    "naturalist/catfish": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/catfish"
+      }
+    },
+    "naturalist/dragonfly": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/dragonfly"
+      }
+    },
+    "aquaculture/box_turtle": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:aquaculture/box_turtle"
+      }
+    },
+    "naturalist/alligator": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/alligator"
+      }
+    },
+    "naturalist/capybara": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/capybara"
+      }
+    },
+    "naturalist/tortoise": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/tortoise"
+      }
+    },
+    "minecraft/parrot": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/parrot"
+      }
+    },
+    "naturalist/jungle_scorpion": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/jungle_scorpion"
+      }
+    },
+    "crittersandcompanions/leaf_insect": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/leaf_insect"
+      }
+    },
+    "naturalist/tiger": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/tiger"
+      }
+    },
+    "aquaculture/arrau_turtle": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:aquaculture/arrau_turtle"
+      }
+    },
+    "naturalist/piranha": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/piranha"
+      }
+    },
+    "crittersandcompanions/red_panda": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/red_panda"
+      }
+    },
+    "minecraft/ocelot": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/ocelot"
+      }
+    },
+    "minecraft/panda": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/panda"
+      }
+    },
+    "naturalist/ostrich": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/ostrich"
+      }
+    },
+    "naturalist/komodo_dragon": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/komodo_dragon"
+      }
+    },
+    "naturalist/desert_scorpion": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/desert_scorpion"
+      }
+    },
+    "minecraft/armadillo": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/armadillo"
+      }
+    },
+    "naturalist/hippo": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/hippo"
+      }
+    },
+    "naturalist/elephant": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/elephant"
+      }
+    },
+    "naturalist/giraffe": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/giraffe"
+      }
+    },
+    "naturalist/lion": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/lion"
+      }
+    },
+    "naturalist/vulture": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/vulture"
+      }
+    },
+    "naturalist/zebra": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/zebra"
+      }
+    },
+    "naturalist/rhino": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/rhino"
+      }
+    },
+    "minecraft/goat": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/goat"
+      }
+    },
+    "minecraft/llama": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/llama"
+      }
+    },
+    "naturalist/mammoth": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/mammoth"
+      }
+    },
+    "crittersandcompanions/shima_enaga": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/shima_enaga"
+      }
+    },
+    "minecraft/polar_bear": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/polar_bear"
+      }
+    },
+    "minecraft/tropical_fish": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/tropical_fish"
+      }
+    },
+    "naturalist/crab": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/crab"
+      }
+    },
+    "minecraft/turtle": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/turtle"
+      }
+    },
+    "crittersandcompanions/sea_bunny": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/sea_bunny"
+      }
+    },
+    "minecraft/pufferfish": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/pufferfish"
+      }
+    },
+    "crittersandcompanions/dumbo_octopus": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:crittersandcompanions/dumbo_octopus"
+      }
+    },
+    "naturalist/great_white_shark": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/great_white_shark"
+      }
+    },
+    "minecraft/cod": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/cod"
+      }
+    },
+    "minecraft/squid": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/squid"
+      }
+    },
+    "naturalist/jellyfish": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/jellyfish"
+      }
+    },
+    "naturalist/anglerfish": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/anglerfish"
+      }
+    },
+    "naturalist/clam": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/clam"
+      }
+    },
+    "naturalist/giant_isopod": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/giant_isopod"
+      }
+    },
+    "naturalist/ray": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/ray"
+      }
+    },
+    "naturalist/starfish": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/starfish"
+      }
+    },
+    "minecraft/dolphin": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/dolphin"
+      }
+    },
+    "naturalist/blobfish": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/blobfish"
+      }
+    },
+    "naturalist/whale": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/whale"
+      }
+    },
+    "minecraft/bat": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/bat"
+      }
+    },
+    "minecraft/glow_squid": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/glow_squid"
+      }
+    },
+    "minecraft/axolotl": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/axolotl"
+      }
+    },
+    "minecraft/trader_llama": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/trader_llama"
+      }
+    },
+    "naturalist/ant": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/ant"
+      }
+    },
+    "minecraft/mooshroom": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/mooshroom"
+      }
+    },
+    "minecraft/strider": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/strider"
+      }
+    },
+    "minecraft/allay": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/allay"
+      }
+    },
+    "minecraft/tadpole": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/tadpole"
+      }
+    },
+    "naturalist/caterpillar": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:naturalist/caterpillar"
+      }
+    },
+    "minecraft/mule": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/mule"
+      }
+    },
+    "minecraft/skeleton_horse": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/skeleton_horse"
+      }
+    },
+    "minecraft/sniffer": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/sniffer"
+      }
+    }
+  }
+}

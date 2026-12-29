@@ -1,0 +1,376 @@
+{
+	autofocus_id: "7B62A9F3FA29C01E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tips_and_tricks"
+	group: "411D6FF2A029B620"
+	icon: {
+		count: 1
+		id: "minecraft:lantern"
+	}
+	id: "0B74176C98A69D57"
+	images: [
+		{
+			height: 0.5d
+			id: "5F9A9309678436AA"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: -1.25d
+		}
+		{
+			height: 0.5d
+			id: "6A0A6926CD1EA95C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.0d
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			height: 0.5d
+			id: "41E6EF3F0B42B9DB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.0d
+			x: 0.0d
+			y: 4.75d
+		}
+		{
+			height: 0.5d
+			id: "7FF5C1503E663402"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.0d
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "273E53717F4849CC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "01A3B1BD94FD9339"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "0BB12F4EC19DC4C2"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "68D2C9121DBBFA9A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 11.0d
+			y: 9.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:name_tag"
+			}
+			id: "17F2073152F3EA0C"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0ABD34348EBA692A"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			id: "03ED1F13168BBA73"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "72A2B7D8CDE11C0A"
+					type: "checkmark"
+				}
+			]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:iron_ore"
+			}
+			id: "7A22F81AB148DE2E"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "085A5E346C86484C"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:ender_eye"
+			}
+			id: "5F40F50694FAC15F"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "55009D44CBABD7CF"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:lever"
+			}
+			id: "4A7B4E534EFAC282"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "24A3F59BFA131A50"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:chest"
+			}
+			id: "543E579C6ADAE4E4"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "32C10D08604931DF"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:hopper"
+			}
+			id: "776A46069A4DDC6B"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "500031E95D60649C"
+					type: "checkmark"
+				}
+			]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			id: "7B62A9F3FA29C01E"
+			tasks: [
+				{
+					id: "74D52113C13E891C"
+					item: {
+						count: 1
+						id: "create:clipboard"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "6C5D769956821452"
+			tasks: [
+				{
+					id: "17D8C298A9A74CDD"
+					item: {
+						count: 1
+						id: "create:crafting_blueprint"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "71B012AA1180799B"
+			tasks: [
+				{
+					id: "4894CAAB5ED4DD3B"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:packing_tape"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "4A4A4DE59247CABB"
+			tasks: [
+				{
+					id: "41B550CCBB2D7DDF"
+					item: {
+						count: 1
+						id: "minecraft:clock"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			id: "56761A016BFFB6BA"
+			tasks: [
+				{
+					id: "2229C2C52BE5824B"
+					item: {
+						count: 1
+						id: "supplementaries:rope"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "42BBD6207F429974"
+			tasks: [
+				{
+					id: "296E34A691E45CD5"
+					item: {
+						count: 1
+						id: "friendsforlife:collar"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			id: "194F58702257E0D1"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6DAF5B45CEFFB3E0"
+					type: "checkmark"
+				}
+			]
+			x: -3.0d
+			y: 9.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:note_block"
+			}
+			id: "0103C1D67BBE9C3E"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "542B9975C9238C27"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "0EC997547CC15617"
+			tasks: [
+				{
+					id: "66DE267B365803D1"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.0d
+		}
+	]
+}

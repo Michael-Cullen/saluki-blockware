@@ -3,4 +3,6 @@ docs/
 README.md
 .gitignore
 .gitattributes
+sbw_tweaks/
 playtest.ps1
+save-quests.ps1

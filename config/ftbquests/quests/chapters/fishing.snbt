@@ -1,0 +1,1461 @@
+{
+	autofocus_id: "406351F6B4539DE0"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fishing"
+	group: "51187CE7A93D9FA1"
+	icon: {
+		count: 1
+		id: "aquaculture:iron_fishing_rod"
+	}
+	id: "19C767741860ECDE"
+	images: [
+		{
+			height: 0.5d
+			id: "42CBBC13BD900D10"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.778d
+			x: -4.111d
+			y: -7.0d
+		}
+		{
+			height: 0.5d
+			id: "5C40BBFF7C97ED11"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.889d
+			x: 4.694d
+			y: -7.0d
+		}
+		{
+			height: 0.8d
+			id: "6657B3F6717B6C45"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.8d
+			x: 0.0d
+			y: -0.4d
+		}
+		{
+			height: 0.3d
+			id: "08639BCF054FCF18"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.2d
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			height: 0.3d
+			id: "1BE726AC5EDEF9FA"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.6d
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			height: 0.3d
+			id: "4936483F7C37807C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 0.8d
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			height: 0.3d
+			id: "2D5C3EB121632D6A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.733d
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			height: 0.32d
+			id: "478F831EB966474E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.707d
+			x: -6.397d
+			y: 2.0d
+		}
+		{
+			height: 0.32d
+			id: "2F4F12A13C940DAB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.489d
+			x: -6.006d
+			y: 3.0d
+		}
+		{
+			height: 0.32d
+			id: "510698EBAFBDA1BB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.844d
+			x: -5.828d
+			y: 4.0d
+		}
+		{
+			height: 0.32d
+			id: "0375553678D0EEC2"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.956d
+			x: -6.272d
+			y: 5.0d
+		}
+		{
+			height: 0.32d
+			id: "589A38677253D231"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.067d
+			x: -6.717d
+			y: 6.0d
+		}
+		{
+			height: 0.32d
+			id: "77A39D54AF4437A3"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.209d
+			x: -6.646d
+			y: 7.0d
+		}
+		{
+			height: 0.32d
+			id: "3172C0DEAD5451B0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.173d
+			x: -6.663d
+			y: 8.0d
+		}
+		{
+			height: 0.32d
+			id: "517AE92812B9A58B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.88d
+			x: -5.81d
+			y: 9.0d
+		}
+		{
+			height: 0.32d
+			id: "7CB92A72AF9A1CD9"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.951d
+			x: -5.774d
+			y: 10.5d
+		}
+		{
+			height: 0.32d
+			id: "56C26D31FD34C697"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.347d
+			x: -6.077d
+			y: 12.0d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "65A64DC6F452FFF2"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 8.133d
+			x: -12.267d
+			y: -4.2d
+		}
+		{
+			dev: true
+			height: 0.6d
+			id: "7EA47D647B001145"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.867d
+			x: 12.633d
+			y: -5.0d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "265156EAC056FF46"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.4d
+			x: 12.9d
+			y: 2.5d
+		}
+		{
+			dev: true
+			height: 0.6d
+			id: "3B5CF3767DE76166"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.967d
+			x: 13.183d
+			y: 10.5d
+		}
+		{
+			dev: true
+			height: 0.6d
+			id: "38F30D98DA972301"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.467d
+			x: 11.933d
+			y: 14.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "407D947B6932BD9E"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2FCF57A625149A9D"
+					item: {
+						count: 1
+						id: "minecraft:fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["407D947B6932BD9E"]
+			id: "5F0667DE847E2E1F"
+			tasks: [
+				{
+					id: "67F3EA50BAA11D7E"
+					item: {
+						count: 1
+						id: "aquaculture:fish_fillet_raw"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["407D947B6932BD9E"]
+			id: "6A35EAAC75DB4A9F"
+			tasks: [
+				{
+					id: "37E945EBAFA3071D"
+					item: {
+						count: 1
+						id: "aquaculture:oak_fish_mount"
+					}
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:lily_pad"
+			}
+			id: "320DDA0D4CE24819"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "136713B49E011D46"
+					type: "checkmark"
+				}
+			]
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["407D947B6932BD9E"]
+			id: "62FF58B8172B945C"
+			tasks: [
+				{
+					id: "7031253E39616CAA"
+					item: {
+						count: 1
+						id: "aquaculture:iron_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["62FF58B8172B945C"]
+			id: "5015ACC77D3114B5"
+			tasks: [
+				{
+					id: "2BBA3B696C9EB18D"
+					item: {
+						count: 1
+						id: "aquaculture:tackle_box"
+					}
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5015ACC77D3114B5"]
+			id: "4537187F7B989C84"
+			tasks: [
+				{
+					id: "7680C06D0BE9D809"
+					item: {
+						count: 1
+						id: "aquaculture:iron_hook"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5015ACC77D3114B5"]
+			id: "21CC6514E8306464"
+			tasks: [
+				{
+					id: "13FCF939A05051FE"
+					item: {
+						count: 1
+						id: "aquaculture:worm_farm"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4537187F7B989C84"]
+			id: "406351F6B4539DE0"
+			tasks: [
+				{
+					id: "6E75E0DCDBE124B9"
+					item: {
+						count: 1
+						id: "aquaculture:light_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["21CC6514E8306464"]
+			id: "6EFF68C530B76D8F"
+			tasks: [
+				{
+					id: "623605149CA26159"
+					item: {
+						count: 1
+						id: "aquaculture:minnow"
+					}
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4537187F7B989C84"]
+			id: "189A5D487FA1471A"
+			tasks: [
+				{
+					id: "58A31266D6FB64E2"
+					item: {
+						count: 1
+						id: "aquaculture:gold_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["407D947B6932BD9E"]
+			hide_dependency_lines: true
+			id: "56C4B6D0749A07B7"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6CAFB2D60B29F778"
+					item: {
+						count: 1
+						id: "aquaculture:neptunes_bounty"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["56C4B6D0749A07B7"]
+			id: "73AA74BCFD67644D"
+			tasks: [
+				{
+					id: "0D949AE1B69C4D84"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_fishing_rod"
+					}
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["56C4B6D0749A07B7"]
+			icon: {
+				count: 1
+				id: "aquaculture:neptunium_helmet"
+			}
+			id: "2E8EBA5795CB8A62"
+			tasks: [
+				{
+					id: "777CA06A0CBE6400"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "58958388DB105816"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "1D3480FFDE4C4E3A"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "4A0D4CEEBBFEFE77"
+					item: {
+						count: 1
+						id: "aquaculture:neptunium_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:book"
+			}
+			id: "0EDA97278DDF54DD"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "15BD7CBF3DD42BBE"
+					type: "checkmark"
+				}
+			]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			id: "6B7DF8ABFAA82275"
+			size: 0.75d
+			tasks: [
+				{
+					id: "10B03FE53DD73232"
+					item: {
+						count: 1
+						id: "minecraft:cod"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			id: "5BFC62717B9976D0"
+			size: 0.75d
+			tasks: [
+				{
+					id: "24EDF707AA41B8F5"
+					item: {
+						count: 1
+						id: "minecraft:salmon"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "2DAD991FD46DB42A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "33BAAEA06091C517"
+					item: {
+						count: 1
+						id: "crittersandcompanions:koi_fish"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "36DFCDD4728214CF"
+			size: 0.75d
+			tasks: [
+				{
+					id: "446394B5851A68D9"
+					item: {
+						count: 1
+						id: "crittersandcompanions:clam"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "572EA1835060F82F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "52AD8AEB797FC39A"
+					item: {
+						count: 1
+						id: "minecraft:pufferfish"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			id: "773EF106CC3168D2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "28886A405FC405BF"
+					item: {
+						count: 1
+						id: "minecraft:tropical_fish"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			id: "48D6918982E30F3F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1F728D17777B60B4"
+					item: {
+						count: 1
+						id: "aquaculture:bluegill"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			id: "50BBE4AF92C4FDD0"
+			size: 0.75d
+			tasks: [
+				{
+					id: "631FA588E51E898D"
+					item: {
+						count: 1
+						id: "aquaculture:perch"
+					}
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			id: "03D58311C4BFEA96"
+			size: 0.75d
+			tasks: [
+				{
+					id: "37CC015E6C659214"
+					item: {
+						count: 1
+						id: "aquaculture:minnow"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "5D359B2F99E01954"
+			size: 0.75d
+			tasks: [
+				{
+					id: "428C6B7C975CF2F7"
+					item: {
+						count: 1
+						id: "aquaculture:carp"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "792E956531A25BC8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7C95AA1F5637E653"
+					item: {
+						count: 1
+						id: "aquaculture:brown_trout"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "5E062340256A5087"
+			size: 0.75d
+			tasks: [
+				{
+					id: "590C2DCA0A3D5D7D"
+					item: {
+						count: 1
+						id: "aquaculture:smallmouth_bass"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "3394055D9CDA8DA9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3BA97C92AC7BE674"
+					item: {
+						count: 1
+						id: "aquaculture:gar"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "71DC95497954200D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "60F49858E1A7095A"
+					item: {
+						count: 1
+						id: "aquaculture:muskellunge"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			id: "1B2CF9307A504083"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6FC1A70F6C332331"
+					item: {
+						count: 1
+						id: "aquaculture:catfish"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			id: "0C968B24EAFB609B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "223B60AFA0260FB0"
+					item: {
+						count: 1
+						id: "aquaculture:atlantic_herring"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			id: "68BB2AFF7C2CC443"
+			size: 0.75d
+			tasks: [
+				{
+					id: "749C8B2682DD96C0"
+					item: {
+						count: 1
+						id: "aquaculture:jellyfish"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "70AF6976DD9AD2E8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "749F7627207121C1"
+					item: {
+						count: 1
+						id: "aquaculture:red_grouper"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "3231BE85DBF59F6C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6C18BBCF5014AEC4"
+					item: {
+						count: 1
+						id: "aquaculture:atlantic_halibut"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			id: "18A2FF9446F9D837"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1394B294E2230FF8"
+					item: {
+						count: 1
+						id: "aquaculture:tuna"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			id: "5DC914557B486346"
+			size: 0.75d
+			tasks: [
+				{
+					id: "57703CB1E0CB03FC"
+					item: {
+						count: 1
+						id: "aquaculture:blackfish"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 5.0d
+		}
+		{
+			id: "38D9F6B62CE24863"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0BCA3C6A86D85C3E"
+					item: {
+						count: 1
+						id: "aquaculture:pollock"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "7955573F5A676287"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1F53E4976E59310B"
+					item: {
+						count: 1
+						id: "aquaculture:pink_salmon"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "4DE4FBC622FD0C6E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "503BA5DC8C4952BE"
+					item: {
+						count: 1
+						id: "aquaculture:rainbow_trout"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			id: "27FEB70138D4562C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0B074FB5A61E9F60"
+					item: {
+						count: 1
+						id: "aquaculture:atlantic_cod"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			id: "7DED4803116D0BD6"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2167236D23605D0E"
+					item: {
+						count: 1
+						id: "aquaculture:pacific_halibut"
+					}
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: 5.0d
+		}
+		{
+			id: "1B7B3BC0D9C99FE1"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1B1E492DA071DEA5"
+					item: {
+						count: 1
+						id: "aquaculture:leech"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "58249D214226543A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3632252770ED613D"
+					item: {
+						count: 1
+						id: "aquaculture:box_turtle"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			id: "416A0DE80066D32C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3E3894F42FE4C191"
+					item: {
+						count: 1
+						id: "aquaculture:synodontis"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 7.0d
+		}
+		{
+			id: "3611DA317FA9A948"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6E090338F2A0C07A"
+					item: {
+						count: 1
+						id: "aquaculture:boulti"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "553CA30C839901A1"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3180E67582A741B9"
+					item: {
+						count: 1
+						id: "aquaculture:bayad"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			id: "7DFFAC067D7307E1"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6163C1FD5C9E3333"
+					item: {
+						count: 1
+						id: "aquaculture:capitaine"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			id: "122AD9D7FFA6DABB"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7FFFF45448EC9F7A"
+					item: {
+						count: 1
+						id: "aquaculture:piranha"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 8.0d
+		}
+		{
+			id: "25A1C7EE4CE1F63C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "74BF372A446CCD68"
+					item: {
+						count: 1
+						id: "aquaculture:tambaqui"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "6986EB0119A41C79"
+			size: 0.75d
+			tasks: [
+				{
+					id: "193318DF8E924A9E"
+					item: {
+						count: 1
+						id: "aquaculture:arapaima"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			id: "7586AB68222C8EC5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "54B9EB3778EB57DF"
+					item: {
+						count: 1
+						id: "aquaculture:arrau_turtle"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "725D5054FBC15C02"
+			size: 0.75d
+			tasks: [
+				{
+					id: "569F77F68950D684"
+					item: {
+						count: 1
+						id: "aquaculture:brown_shrooma"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 9.0d
+		}
+		{
+			id: "5F894EF07C010F50"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3EFF68DF59C773CC"
+					item: {
+						count: 1
+						id: "aquaculture:red_shrooma"
+					}
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 9.0d
+		}
+		{
+			id: "531AE616495BD594"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3235F275ED207308"
+					item: {
+						count: 1
+						id: "naturalist:bass"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 10.5d
+		}
+		{
+			id: "4E02D3B62FB848A2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "372403EC2D7B466A"
+					item: {
+						count: 1
+						id: "naturalist:catfish"
+					}
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 10.5d
+		}
+		{
+			id: "1CEFEF09AA4A0A03"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6676D306E181E5F6"
+					item: {
+						count: 1
+						id: "naturalist:piranha"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 10.5d
+		}
+		{
+			id: "74345DE0A6D7348A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5C55CBD86E93D81B"
+					item: {
+						count: 1
+						id: "naturalist:anglerfish"
+					}
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 10.5d
+		}
+		{
+			id: "41F1DAA91F1FB8F4"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3631D911CB9DDA2B"
+					item: {
+						count: 1
+						id: "naturalist:blobfish"
+					}
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:anglerfish"
+			}
+			id: "4FDCFEAD660E3712"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "32821A7644A6F921"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			id: "65A2CD3CDADE5F8F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "32B26418C9AD9E17"
+					item: {
+						count: 1
+						id: "aquaculture:goldfish"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 12.0d
+		}
+		{
+			id: "35864E421182A3D4"
+			size: 0.75d
+			tasks: [
+				{
+					id: "165A66E793D40052"
+					item: {
+						count: 1
+						id: "aquaculture:box"
+					}
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 12.0d
+		}
+		{
+			id: "2ACEB083FE1CED94"
+			size: 0.75d
+			tasks: [
+				{
+					id: "489387F5E82C64F3"
+					item: {
+						count: 1
+						id: "aquaculture:lockbox"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 12.0d
+		}
+		{
+			id: "1CB49E86C1670911"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7A3878749131EDDB"
+					item: {
+						count: 1
+						id: "aquaculture:treasure_chest"
+					}
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 12.0d
+		}
+		{
+			id: "7A56C42547B64715"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4F3DAFBACD9EF7D1"
+					item: {
+						count: 1
+						id: "aquaculture:message_in_a_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 12.0d
+		}
+		{
+			id: "28FE0C0117CEB52E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "22F7600041031B09"
+					item: {
+						count: 1
+						id: "aquaculture:driftwood"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 12.0d
+		}
+		{
+			id: "3803A923156D18DC"
+			size: 0.75d
+			tasks: [
+				{
+					id: "302030676B9DDCC8"
+					item: {
+						count: 1
+						id: "aquaculture:tin_can"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 12.0d
+		}
+		{
+			id: "29FB7D27D68754F5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "128A8C805E34BBBE"
+					item: {
+						count: 1
+						id: "aquaculture:fish_bones"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 12.0d
+		}
+		{
+			id: "53B4E5D2BB60FE14"
+			size: 0.75d
+			tasks: [
+				{
+					id: "17A49B246DA7DDDE"
+					item: {
+						count: 1
+						id: "aquaculture:algae"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"6B7DF8ABFAA82275"
+				"5BFC62717B9976D0"
+				"2DAD991FD46DB42A"
+				"36DFCDD4728214CF"
+				"572EA1835060F82F"
+				"773EF106CC3168D2"
+				"48D6918982E30F3F"
+				"50BBE4AF92C4FDD0"
+				"03D58311C4BFEA96"
+				"5D359B2F99E01954"
+				"792E956531A25BC8"
+				"5E062340256A5087"
+				"3394055D9CDA8DA9"
+				"71DC95497954200D"
+				"1B2CF9307A504083"
+				"0C968B24EAFB609B"
+				"68BB2AFF7C2CC443"
+				"70AF6976DD9AD2E8"
+				"3231BE85DBF59F6C"
+				"18A2FF9446F9D837"
+				"5DC914557B486346"
+				"38D9F6B62CE24863"
+				"7955573F5A676287"
+				"4DE4FBC622FD0C6E"
+				"27FEB70138D4562C"
+				"7DED4803116D0BD6"
+				"1B7B3BC0D9C99FE1"
+				"58249D214226543A"
+				"416A0DE80066D32C"
+				"3611DA317FA9A948"
+				"553CA30C839901A1"
+				"7DFFAC067D7307E1"
+				"122AD9D7FFA6DABB"
+				"25A1C7EE4CE1F63C"
+				"6986EB0119A41C79"
+				"7586AB68222C8EC5"
+				"725D5054FBC15C02"
+				"5F894EF07C010F50"
+				"531AE616495BD594"
+				"4E02D3B62FB848A2"
+				"1CEFEF09AA4A0A03"
+				"74345DE0A6D7348A"
+				"41F1DAA91F1FB8F4"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "aquaculture:tuna"
+			}
+			id: "363AA4EF9290AE4B"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1D17CFE1B324FD50"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 14.0d
+		}
+	]
+}

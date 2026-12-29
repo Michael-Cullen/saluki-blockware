@@ -1,0 +1,2623 @@
+{
+	autofocus_id: "461FF9BB53D8ABF0"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "magic"
+	group: "51187CE7A93D9FA1"
+	icon: {
+		count: 1
+		id: "irons_spellbooks:copper_spell_book"
+	}
+	id: "64E183401BCC2C7B"
+	images: [
+		{
+			height: 0.5d
+			id: "04D68A24E375D8A0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			height: 0.5d
+			id: "0701933BF70884FF"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			height: 0.5d
+			id: "335C62DA2336537E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			height: 0.5d
+			id: "48EEFABC6E7AF34E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 29.5d
+		}
+		{
+			height: 0.5d
+			id: "12D15430E4F7E842"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			height: 0.5d
+			id: "3BDF00169F67057B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 24.5d
+		}
+		{
+			height: 0.5d
+			id: "2A970D3CFEDD725E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 9.0d
+			x: 0.0d
+			y: 50.25d
+		}
+		{
+			height: 0.5d
+			id: "259BC48751CA7C57"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.0d
+			x: 0.0d
+			y: 61.25d
+		}
+		{
+			height: 0.3d
+			id: "3A4CF09174C6E78D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.4d
+			x: -4.5d
+			y: 33.1d
+		}
+		{
+			height: 0.3d
+			id: "549BC948BE11A993"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.4d
+			x: -3.0d
+			y: 33.1d
+		}
+		{
+			height: 0.3d
+			id: "0798C65E5E7695AC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.4d
+			x: -1.5d
+			y: 33.1d
+		}
+		{
+			height: 0.3d
+			id: "65E234F4149A69E9"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.4d
+			x: 0.0d
+			y: 33.1d
+		}
+		{
+			height: 0.3d
+			id: "57F375A5ADE4975A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.4d
+			x: 1.5d
+			y: 33.1d
+		}
+		{
+			height: 0.3d
+			id: "45FB00786D2DF4B5"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.4d
+			x: 3.0d
+			y: 33.1d
+		}
+		{
+			height: 0.3d
+			id: "234A11875C1BA315"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.4d
+			x: 4.5d
+			y: 33.1d
+		}
+		{
+			height: 0.3d
+			id: "5C27C937C78A8F5B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 1.4d
+			x: 6.0d
+			y: 33.1d
+		}
+		{
+			height: 0.4d
+			id: "3067F1190CCE65E1"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 34.0d
+		}
+		{
+			height: 0.4d
+			id: "2EE2EA0F51B77367"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 35.5d
+		}
+		{
+			height: 0.4d
+			id: "49462FBEEB0C94FD"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 37.0d
+		}
+		{
+			height: 0.4d
+			id: "6B19EF5618A91875"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 38.5d
+		}
+		{
+			height: 0.4d
+			id: "5E1E0F72301692D3"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 40.0d
+		}
+		{
+			height: 0.4d
+			id: "01B92D8A1B2F3142"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 41.5d
+		}
+		{
+			height: 0.4d
+			id: "14EA119FB0E1676A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 43.0d
+		}
+		{
+			height: 0.4d
+			id: "01D11AF26EC8D54D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 44.5d
+		}
+		{
+			height: 0.4d
+			id: "5924370056483FD6"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: -6.5d
+			y: 46.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "25023D0F90738AFF"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "3EEB82C3B3E42920"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: 10.5d
+			y: 17.0d
+		}
+		{
+			dev: true
+			height: 1.8d
+			id: "2D932BA86ABD5655"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: 10.0d
+			y: 38.5d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "6D874867E5662243"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: -10.0d
+			y: 17.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "15758C4B51634F68"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.5d
+			x: -10.0d
+			y: 54.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "429A5F3E59CC5B10"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "7176E53040727A74"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.0d
+			x: 10.0d
+			y: 44.5d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "irons_spellbooks:scroll"
+			}
+			id: "7A21153010CC4599"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3F65C792084C5FED"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			id: "461FF9BB53D8ABF0"
+			tasks: [
+				{
+					id: "70FE88710332921A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:copper_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			id: "427C0C8E245304FA"
+			tasks: [
+				{
+					id: "1128E0DC59F5EFED"
+					item: {
+						count: 1
+						id: "irons_spellbooks:inscription_table"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"461FF9BB53D8ABF0"
+				"427C0C8E245304FA"
+			]
+			icon: {
+				count: 1
+				id: "minecraft:blaze_powder"
+			}
+			id: "34B0FA4F25B847FD"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "78C679112DF27E50"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["34B0FA4F25B847FD"]
+			icon: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			id: "00FA18F1785A7DCA"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3AC8A1AFAA95CC15"
+					type: "checkmark"
+				}
+			]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["34B0FA4F25B847FD"]
+			icon: {
+				count: 1
+				id: "minecraft:clock"
+			}
+			id: "0A92001433B61D76"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "08FECB5CC6D75D2E"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["34B0FA4F25B847FD"]
+			id: "741F8645A718CF02"
+			tasks: [
+				{
+					id: "4622DF146CF92B92"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["741F8645A718CF02"]
+			id: "3CCFEEF482AFBA2B"
+			tasks: [
+				{
+					id: "6D17D6472720171E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:graybeard_staff"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["741F8645A718CF02"]
+			id: "70710672C0100F3F"
+			tasks: [
+				{
+					id: "0D55CD9E5BCEB94E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wandering_magician_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "2C46DF7B811E3A64"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wandering_magician_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "2637C9C0D3027EA7"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wandering_magician_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "26C088CC4A85714F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wandering_magician_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:chest"
+			}
+			id: "3FBF6F9E67184E05"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "330A956C130F6AF4"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3FBF6F9E67184E05"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:priest_helmet"
+			}
+			id: "07EA522EE5037759"
+			tasks: [
+				{
+					id: "21B5786243106A35"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "irons_spellbooks:priest"
+					type: "observation"
+				}
+			]
+			x: -6.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3FBF6F9E67184E05"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:plagued_helmet"
+			}
+			id: "45AF463B4C3538EB"
+			tasks: [
+				{
+					id: "6A1E334B173779CC"
+					structure: "irons_spellbooks:mangrove_hut"
+					type: "structure"
+				}
+			]
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3FBF6F9E67184E05"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:cryomancer_helmet"
+			}
+			id: "4E52F0B98FFA4CD1"
+			tasks: [
+				{
+					id: "1C66BA05CC45CA84"
+					structure: "irons_spellbooks:mountain_tower"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3FBF6F9E67184E05"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:pyromancer_helmet"
+			}
+			id: "544625EBC8421448"
+			tasks: [
+				{
+					id: "228990D777740AB0"
+					structure: "irons_spellbooks:pyromancer_tower"
+					type: "structure"
+				}
+			]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3FBF6F9E67184E05"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:archevoker_helmet"
+			}
+			id: "333569FFD58DF137"
+			tasks: [
+				{
+					id: "04F1166F66106815"
+					structure: "irons_spellbooks:evoker_fort"
+					type: "structure"
+				}
+			]
+			x: 6.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			hide_dependency_lines: true
+			id: "1045DF10B7626C85"
+			tasks: [
+				{
+					id: "7A216E6A1B1AB4F8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:common_ink"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			hide_dependency_lines: true
+			id: "10B6B5AF12DFB773"
+			tasks: [
+				{
+					id: "2C98FB3E622EA42A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:uncommon_ink"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			hide_dependency_lines: true
+			id: "740A248363F75131"
+			tasks: [
+				{
+					id: "6A844BABCD94AF91"
+					item: {
+						count: 1
+						id: "irons_spellbooks:rare_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			hide_dependency_lines: true
+			id: "304611BF579BF873"
+			tasks: [
+				{
+					id: "03D03E583897DE88"
+					item: {
+						count: 1
+						id: "irons_spellbooks:epic_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			hide_dependency_lines: true
+			id: "09592231C323E485"
+			tasks: [
+				{
+					id: "3BDFAACA25D3FB1A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:legendary_ink"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["1045DF10B7626C85"]
+			hide_dependency_lines: true
+			id: "0FD89ABACFF5CCA7"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6B1DF7F2721E6B4A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll_forge"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			hide_dependency_lines: true
+			id: "632EE95340B0E12F"
+			tasks: [
+				{
+					id: "2EA61423FF6B9165"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cinder_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["632EE95340B0E12F"]
+			id: "03B5020FD71694AE"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "15D443BD9DEF70ED"
+					item: {
+						count: 1
+						id: "irons_spellbooks:alchemist_cauldron"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["0FD89ABACFF5CCA7"]
+			hide_dependency_lines: true
+			id: "2BF356DBD138AE72"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4836C66559F8AFB2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_anvil"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2BF356DBD138AE72"]
+			icon: {
+				count: 1
+				id: "minecraft:diamond_sword"
+			}
+			id: "3A8F80340607E969"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "06368C15307B1A71"
+					type: "checkmark"
+				}
+			]
+			x: -3.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["2BF356DBD138AE72"]
+			id: "2F20F8EE80B745D5"
+			tasks: [
+				{
+					id: "75C558ECCA178A35"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lesser_spell_slot_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"2BF356DBD138AE72"
+				"416EDB3114C0A406"
+			]
+			id: "655C7AF9FBCF714A"
+			tasks: [
+				{
+					id: "771A3EE3AF581CFF"
+					item: {
+						count: 1
+						id: "irons_spellbooks:upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["2BF356DBD138AE72"]
+			hide_dependency_lines: true
+			id: "416EDB3114C0A406"
+			tasks: [
+				{
+					id: "4C08D7747DC01E24"
+					item: {
+						count: 1
+						id: "irons_spellbooks:raw_mithril"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["2BF356DBD138AE72"]
+			hide_dependency_lines: true
+			id: "40C991552A18B7D7"
+			tasks: [
+				{
+					id: "0917A7F2323B7E54"
+					item: {
+						count: 1
+						id: "irons_spellbooks:shriving_stone"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["461FF9BB53D8ABF0"]
+			hide_dependency_lines: true
+			id: "3A9066030ADB395E"
+			tasks: [
+				{
+					id: "1B1EC45BDA850FC6"
+					item: {
+						count: 1
+						id: "irons_spellbooks:iron_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["3A9066030ADB395E"]
+			id: "75222934DBA563DA"
+			tasks: [
+				{
+					id: "69EE4475EEEBDF9F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:gold_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["75222934DBA563DA"]
+			id: "58FE0584EB93C724"
+			tasks: [
+				{
+					id: "21EED9770F8920F8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:diamond_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"58FE0584EB93C724"
+				"3DE8F18F95384D30"
+			]
+			id: "4E545CD82BD3C226"
+			tasks: [
+				{
+					id: "72ECFD56267BEA30"
+					item: {
+						count: 1
+						id: "irons_spellbooks:netherite_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			hide_dependency_lines: true
+			id: "3DE8F18F95384D30"
+			tasks: [
+				{
+					id: "2D13FE7F50BE3680"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ruined_book"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["7A21153010CC4599"]
+			hide_dependency_lines: true
+			id: "6142E2922AEACDDE"
+			tasks: [
+				{
+					id: "26E5814D61C8741F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:rotten_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 27.5d
+		}
+		{
+			dependencies: ["34B0FA4F25B847FD"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_spellbooks:blank_rune"
+			}
+			id: "56ABACF4397FC98F"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6DBB67416A78C119"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 31.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			id: "14ABEE055B83BCDF"
+			tasks: [
+				{
+					id: "6DBF2B8165D2D717"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wizard_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "747B3F2F1E8BC06C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wizard_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "6B227432A0419F9D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wizard_boots"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 31.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			id: "3955A06E8CB9377C"
+			tasks: [
+				{
+					id: "5EA28DAD311AF884"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blank_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 31.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			hide_dependency_lines: true
+			id: "3D1CDDB2EC26811A"
+			tasks: [
+				{
+					id: "29AF5528A51E8CC9"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["3D1CDDB2EC26811A"]
+			id: "0BB00C8B9CFAC42A"
+			tasks: [
+				{
+					id: "437724BA604DAF08"
+					item: {
+						count: 1
+						id: "irons_spellbooks:fire_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 35.5d
+		}
+		{
+			dependencies: ["0BB00C8B9CFAC42A"]
+			hide_dependency_lines: true
+			id: "4C682D8818C2DA13"
+			tasks: [
+				{
+					id: "7BE48FB3435E3D32"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyromancer_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 37.0d
+		}
+		{
+			dependencies: ["0BB00C8B9CFAC42A"]
+			hide_dependency_lines: true
+			id: "505B1EDC366FC7E2"
+			tasks: [
+				{
+					id: "718053338FCB0D09"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyromancer_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 38.5d
+		}
+		{
+			dependencies: ["0BB00C8B9CFAC42A"]
+			hide_dependency_lines: true
+			id: "18FFDC56AF460B13"
+			tasks: [
+				{
+					id: "300F19464D2E5397"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyromancer_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 40.0d
+		}
+		{
+			dependencies: ["0BB00C8B9CFAC42A"]
+			hide_dependency_lines: true
+			id: "3686DFFBBB07F95D"
+			tasks: [
+				{
+					id: "59A2B0E92283E536"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyromancer_boots"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 41.5d
+		}
+		{
+			dependencies: ["0BB00C8B9CFAC42A"]
+			hide_dependency_lines: true
+			id: "692B122975D91DB3"
+			tasks: [
+				{
+					id: "087B72FDA0B8DB6E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:fire_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 43.0d
+		}
+		{
+			dependencies: ["0BB00C8B9CFAC42A"]
+			hide_dependency_lines: true
+			id: "7FA70881D61AD4B6"
+			tasks: [
+				{
+					id: "4D49EB696171E102"
+					item: {
+						count: 1
+						id: "irons_spellbooks:pyrium_staff"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 44.5d
+		}
+		{
+			dependencies: ["3D1CDDB2EC26811A"]
+			hide_dependency_lines: true
+			id: "50E1D967AE531AD2"
+			tasks: [
+				{
+					id: "7894852F8D00170B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blaze_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 46.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			hide_dependency_lines: true
+			id: "52A5D6729839525C"
+			tasks: [
+				{
+					id: "0FEC2EB2B7A42167"
+					item: {
+						count: 1
+						id: "irons_spellbooks:frozen_bone"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["52A5D6729839525C"]
+			id: "13271DC496EF21FB"
+			tasks: [
+				{
+					id: "58BBE0F7BD0B9AA1"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ice_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 35.5d
+		}
+		{
+			dependencies: ["13271DC496EF21FB"]
+			hide_dependency_lines: true
+			id: "4469CC324C96006E"
+			tasks: [
+				{
+					id: "11D738F04FB4EB95"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cryomancer_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 37.0d
+		}
+		{
+			dependencies: ["13271DC496EF21FB"]
+			hide_dependency_lines: true
+			id: "2E147EE909231759"
+			tasks: [
+				{
+					id: "282AF27D8A52EEAE"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cryomancer_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 38.5d
+		}
+		{
+			dependencies: ["13271DC496EF21FB"]
+			hide_dependency_lines: true
+			id: "0383AF26358C689C"
+			tasks: [
+				{
+					id: "041EB0BE18D1E247"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cryomancer_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["13271DC496EF21FB"]
+			hide_dependency_lines: true
+			id: "670F7373A59D4773"
+			tasks: [
+				{
+					id: "06CE2167D2EA7E9A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cryomancer_boots"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 41.5d
+		}
+		{
+			dependencies: ["13271DC496EF21FB"]
+			hide_dependency_lines: true
+			id: "25C6A77AB29F0DEB"
+			tasks: [
+				{
+					id: "58C32B7E6E2EA253"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ice_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 43.0d
+		}
+		{
+			dependencies: ["13271DC496EF21FB"]
+			hide_dependency_lines: true
+			id: "79DC61A0DADE6994"
+			tasks: [
+				{
+					id: "3AD2FD11981E6C17"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ice_staff"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 44.5d
+		}
+		{
+			dependencies: ["52A5D6729839525C"]
+			hide_dependency_lines: true
+			id: "49D20D163E084918"
+			tasks: [
+				{
+					id: "7C94895D107D885C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ice_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			hide_dependency_lines: true
+			id: "00CACF41098B196D"
+			tasks: [
+				{
+					id: "6C43872B1CAAA5C1"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["00CACF41098B196D"]
+			id: "01360038E7F53E5E"
+			tasks: [
+				{
+					id: "531B7C0B4C93FF2F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_rune"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 35.5d
+		}
+		{
+			dependencies: ["01360038E7F53E5E"]
+			hide_dependency_lines: true
+			id: "76B6D4D27793CC62"
+			tasks: [
+				{
+					id: "5BD66CF90B73C9FE"
+					item: {
+						count: 1
+						id: "irons_spellbooks:electromancer_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 37.0d
+		}
+		{
+			dependencies: ["01360038E7F53E5E"]
+			hide_dependency_lines: true
+			id: "6CCDB55F3A32228F"
+			tasks: [
+				{
+					id: "1DBB5C9B6FD8F211"
+					item: {
+						count: 1
+						id: "irons_spellbooks:electromancer_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 38.5d
+		}
+		{
+			dependencies: ["01360038E7F53E5E"]
+			hide_dependency_lines: true
+			id: "3C27CD8F5324E114"
+			tasks: [
+				{
+					id: "0148FA43CCCA10C3"
+					item: {
+						count: 1
+						id: "irons_spellbooks:electromancer_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 40.0d
+		}
+		{
+			dependencies: ["01360038E7F53E5E"]
+			hide_dependency_lines: true
+			id: "0C918C3B7AB9BB70"
+			tasks: [
+				{
+					id: "1F1BA4FEA0C7FC5A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:electromancer_boots"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 41.5d
+		}
+		{
+			dependencies: ["01360038E7F53E5E"]
+			hide_dependency_lines: true
+			id: "722060B68651B38F"
+			tasks: [
+				{
+					id: "0539DEA30065915C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 43.0d
+		}
+		{
+			dependencies: ["01360038E7F53E5E"]
+			hide_dependency_lines: true
+			id: "566DED27D14ECC91"
+			tasks: [
+				{
+					id: "1A95A61283B91AF2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:lightning_rod"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 44.5d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			hide_dependency_lines: true
+			id: "17DFDD7E4CBE0BF7"
+			tasks: [
+				{
+					id: "0A3E094BCB558AB1"
+					item: {
+						count: 1
+						id: "irons_spellbooks:divine_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["17DFDD7E4CBE0BF7"]
+			id: "32A942727CC6C614"
+			tasks: [
+				{
+					id: "7B1470BBF05345A2"
+					item: {
+						count: 1
+						id: "irons_spellbooks:holy_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 35.5d
+		}
+		{
+			dependencies: ["32A942727CC6C614"]
+			hide_dependency_lines: true
+			id: "05AF6A76A7D66A22"
+			tasks: [
+				{
+					id: "039F2811F0FB7AB8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:priest_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 37.0d
+		}
+		{
+			dependencies: ["32A942727CC6C614"]
+			hide_dependency_lines: true
+			id: "55CE1DF59C391339"
+			tasks: [
+				{
+					id: "2EACEE916CA3D31F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:priest_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 38.5d
+		}
+		{
+			dependencies: ["32A942727CC6C614"]
+			hide_dependency_lines: true
+			id: "5F737E9E2B6770BE"
+			tasks: [
+				{
+					id: "5728E7729A253E57"
+					item: {
+						count: 1
+						id: "irons_spellbooks:priest_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["32A942727CC6C614"]
+			hide_dependency_lines: true
+			id: "01FC0F4F8944AEC9"
+			tasks: [
+				{
+					id: "166EA03D8FFC6D0E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:priest_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 41.5d
+		}
+		{
+			dependencies: ["32A942727CC6C614"]
+			hide_dependency_lines: true
+			id: "51747BE3AFC604A6"
+			tasks: [
+				{
+					id: "7F9EC56F838A0AA3"
+					item: {
+						count: 1
+						id: "irons_spellbooks:holy_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 43.0d
+		}
+		{
+			dependencies: ["17DFDD7E4CBE0BF7"]
+			hide_dependency_lines: true
+			id: "006845AD5E368B45"
+			tasks: [
+				{
+					id: "4718F186888FC3F6"
+					item: {
+						count: 1
+						id: "irons_spellbooks:villager_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			hide_dependency_lines: true
+			id: "21BA351BAB8D6CE1"
+			tasks: [
+				{
+					id: "5DCF397F93E1FDF8"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["21BA351BAB8D6CE1"]
+			id: "1A6292DA074AF5D8"
+			tasks: [
+				{
+					id: "7A04DA90C1792A95"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ender_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 35.5d
+		}
+		{
+			dependencies: ["1A6292DA074AF5D8"]
+			hide_dependency_lines: true
+			id: "227D19398A7C8E2B"
+			tasks: [
+				{
+					id: "53CCFA822CF6E42C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:shadowwalker_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 37.0d
+		}
+		{
+			dependencies: ["1A6292DA074AF5D8"]
+			hide_dependency_lines: true
+			id: "047ECBCDFBB8F7B1"
+			tasks: [
+				{
+					id: "11801ECFF5848B04"
+					item: {
+						count: 1
+						id: "irons_spellbooks:shadowwalker_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 38.5d
+		}
+		{
+			dependencies: ["1A6292DA074AF5D8"]
+			hide_dependency_lines: true
+			id: "2A62DF326AC8CA98"
+			tasks: [
+				{
+					id: "0B22DCB9129B9256"
+					item: {
+						count: 1
+						id: "irons_spellbooks:shadowwalker_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 40.0d
+		}
+		{
+			dependencies: ["1A6292DA074AF5D8"]
+			hide_dependency_lines: true
+			id: "6C871F1B03BC6BFD"
+			tasks: [
+				{
+					id: "11582CC58535CD73"
+					item: {
+						count: 1
+						id: "irons_spellbooks:shadowwalker_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 41.5d
+		}
+		{
+			dependencies: ["1A6292DA074AF5D8"]
+			hide_dependency_lines: true
+			id: "7606324A1A76F4CC"
+			tasks: [
+				{
+					id: "27FF9F3777F47678"
+					item: {
+						count: 1
+						id: "irons_spellbooks:ender_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 43.0d
+		}
+		{
+			dependencies: ["21BA351BAB8D6CE1"]
+			hide_dependency_lines: true
+			id: "03B35DA9A82C68E9"
+			tasks: [
+				{
+					id: "7AEBDFF126B0835E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:dragonskin_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 46.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			hide_dependency_lines: true
+			id: "77307E01B2D05329"
+			tasks: [
+				{
+					id: "724D24A439439BE1"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blood_vial"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["77307E01B2D05329"]
+			id: "56BEEC8C0709F9DE"
+			tasks: [
+				{
+					id: "02D3477E41D3AAF3"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blood_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 35.5d
+		}
+		{
+			dependencies: ["56BEEC8C0709F9DE"]
+			hide_dependency_lines: true
+			id: "71D727AA03643B3C"
+			tasks: [
+				{
+					id: "477943E6CE7AC1E6"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cultist_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 37.0d
+		}
+		{
+			dependencies: ["56BEEC8C0709F9DE"]
+			hide_dependency_lines: true
+			id: "3DE3110022F32EB3"
+			tasks: [
+				{
+					id: "4367B9CAB65BA836"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cultist_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 38.5d
+		}
+		{
+			dependencies: ["56BEEC8C0709F9DE"]
+			hide_dependency_lines: true
+			id: "7DF33155D71E8DA2"
+			tasks: [
+				{
+					id: "045D2E6ACA7FC22E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cultist_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["56BEEC8C0709F9DE"]
+			hide_dependency_lines: true
+			id: "7748F1306E4088DD"
+			tasks: [
+				{
+					id: "721170E716963E4C"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cultist_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 41.5d
+		}
+		{
+			dependencies: ["56BEEC8C0709F9DE"]
+			hide_dependency_lines: true
+			id: "4D9A0963187982BF"
+			tasks: [
+				{
+					id: "50BCA0C2C75B4BE8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blood_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 43.0d
+		}
+		{
+			dependencies: ["56BEEC8C0709F9DE"]
+			hide_dependency_lines: true
+			id: "13D88B214D13737F"
+			tasks: [
+				{
+					id: "4E839D7AB0F85CC8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:blood_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 44.5d
+		}
+		{
+			dependencies: ["77307E01B2D05329"]
+			hide_dependency_lines: true
+			id: "0A27C54A7FC5C271"
+			tasks: [
+				{
+					id: "237CF4FE81D90AD8"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cursed_doll_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 46.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			hide_dependency_lines: true
+			id: "258CA7C5133EC609"
+			tasks: [
+				{
+					id: "732501DD6E9D5897"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 34.0d
+		}
+		{
+			dependencies: ["258CA7C5133EC609"]
+			id: "03A42A35B525FA3F"
+			tasks: [
+				{
+					id: "234CBC655D1D2528"
+					item: {
+						count: 1
+						id: "irons_spellbooks:evocation_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 35.5d
+		}
+		{
+			dependencies: ["03A42A35B525FA3F"]
+			hide_dependency_lines: true
+			id: "785C08EBD3DF1464"
+			tasks: [
+				{
+					id: "4B88EAA27CF6A0C1"
+					item: {
+						count: 1
+						id: "irons_spellbooks:archevoker_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 37.0d
+		}
+		{
+			dependencies: ["03A42A35B525FA3F"]
+			hide_dependency_lines: true
+			id: "1BC8E4856CBB98DB"
+			tasks: [
+				{
+					id: "20D4CB4EF207EB4A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:archevoker_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 38.5d
+		}
+		{
+			dependencies: ["03A42A35B525FA3F"]
+			hide_dependency_lines: true
+			id: "43B1858852BF6787"
+			tasks: [
+				{
+					id: "6E4DAAFBEBB54219"
+					item: {
+						count: 1
+						id: "irons_spellbooks:archevoker_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 40.0d
+		}
+		{
+			dependencies: ["03A42A35B525FA3F"]
+			hide_dependency_lines: true
+			id: "5861E69FA8C4FC59"
+			tasks: [
+				{
+					id: "0D006A9C12231766"
+					item: {
+						count: 1
+						id: "irons_spellbooks:archevoker_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 41.5d
+		}
+		{
+			dependencies: ["03A42A35B525FA3F"]
+			hide_dependency_lines: true
+			id: "54CC3F4E56CBBF63"
+			tasks: [
+				{
+					id: "3D3754DF09BB9432"
+					item: {
+						count: 1
+						id: "irons_spellbooks:evocation_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 43.0d
+		}
+		{
+			dependencies: ["258CA7C5133EC609"]
+			hide_dependency_lines: true
+			id: "4A0F4326E2B7A0C5"
+			tasks: [
+				{
+					id: "5FACE6E10E684430"
+					item: {
+						count: 1
+						id: "irons_spellbooks:evoker_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 46.0d
+		}
+		{
+			dependencies: ["56ABACF4397FC98F"]
+			hide_dependency_lines: true
+			id: "04A116056712D1A9"
+			tasks: [
+				{
+					id: "1DBA73A6FE00D505"
+					item: {
+						count: 1
+						id: "minecraft:poisonous_potato"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 34.0d
+		}
+		{
+			dependencies: ["04A116056712D1A9"]
+			id: "71C34A3483DF37D7"
+			tasks: [
+				{
+					id: "0EB1A60B9B4BA3EA"
+					item: {
+						count: 1
+						id: "irons_spellbooks:nature_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 35.5d
+		}
+		{
+			dependencies: ["71C34A3483DF37D7"]
+			hide_dependency_lines: true
+			id: "117B8175C6F7930D"
+			tasks: [
+				{
+					id: "53F2BC448C2EA6C1"
+					item: {
+						count: 1
+						id: "irons_spellbooks:plagued_helmet"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 37.0d
+		}
+		{
+			dependencies: ["71C34A3483DF37D7"]
+			hide_dependency_lines: true
+			id: "2C8F0B293A5257B5"
+			tasks: [
+				{
+					id: "2EACA2CE7E288FBB"
+					item: {
+						count: 1
+						id: "irons_spellbooks:plagued_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 38.5d
+		}
+		{
+			dependencies: ["71C34A3483DF37D7"]
+			hide_dependency_lines: true
+			id: "3C9C8E176A3C74CD"
+			tasks: [
+				{
+					id: "52556AC88B471CB4"
+					item: {
+						count: 1
+						id: "irons_spellbooks:plagued_leggings"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 40.0d
+		}
+		{
+			dependencies: ["71C34A3483DF37D7"]
+			hide_dependency_lines: true
+			id: "10F6D241E1706C7B"
+			tasks: [
+				{
+					id: "68E9F2A0B938AB07"
+					item: {
+						count: 1
+						id: "irons_spellbooks:plagued_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 41.5d
+		}
+		{
+			dependencies: ["71C34A3483DF37D7"]
+			hide_dependency_lines: true
+			id: "23D8E1161BC2D1FB"
+			tasks: [
+				{
+					id: "5ECCA9BF3FB75219"
+					item: {
+						count: 1
+						id: "irons_spellbooks:nature_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 43.0d
+		}
+		{
+			dependencies: ["04A116056712D1A9"]
+			hide_dependency_lines: true
+			id: "1DA355E09AED9839"
+			tasks: [
+				{
+					id: "4550C49F2F94A04F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:druidic_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 46.0d
+		}
+		{
+			dependencies: [
+				"3D1CDDB2EC26811A"
+				"0BB00C8B9CFAC42A"
+				"4C682D8818C2DA13"
+				"505B1EDC366FC7E2"
+				"18FFDC56AF460B13"
+				"3686DFFBBB07F95D"
+				"692B122975D91DB3"
+				"7FA70881D61AD4B6"
+				"50E1D967AE531AD2"
+				"52A5D6729839525C"
+				"13271DC496EF21FB"
+				"4469CC324C96006E"
+				"2E147EE909231759"
+				"0383AF26358C689C"
+				"670F7373A59D4773"
+				"25C6A77AB29F0DEB"
+				"79DC61A0DADE6994"
+				"49D20D163E084918"
+				"00CACF41098B196D"
+				"01360038E7F53E5E"
+				"76B6D4D27793CC62"
+				"6CCDB55F3A32228F"
+				"3C27CD8F5324E114"
+				"0C918C3B7AB9BB70"
+				"722060B68651B38F"
+				"566DED27D14ECC91"
+				"17DFDD7E4CBE0BF7"
+				"32A942727CC6C614"
+				"05AF6A76A7D66A22"
+				"55CE1DF59C391339"
+				"5F737E9E2B6770BE"
+				"01FC0F4F8944AEC9"
+				"51747BE3AFC604A6"
+				"006845AD5E368B45"
+				"21BA351BAB8D6CE1"
+				"1A6292DA074AF5D8"
+				"227D19398A7C8E2B"
+				"047ECBCDFBB8F7B1"
+				"2A62DF326AC8CA98"
+				"6C871F1B03BC6BFD"
+				"7606324A1A76F4CC"
+				"03B35DA9A82C68E9"
+				"77307E01B2D05329"
+				"56BEEC8C0709F9DE"
+				"71D727AA03643B3C"
+				"3DE3110022F32EB3"
+				"7DF33155D71E8DA2"
+				"7748F1306E4088DD"
+				"4D9A0963187982BF"
+				"13D88B214D13737F"
+				"0A27C54A7FC5C271"
+				"258CA7C5133EC609"
+				"03A42A35B525FA3F"
+				"785C08EBD3DF1464"
+				"1BC8E4856CBB98DB"
+				"43B1858852BF6787"
+				"5861E69FA8C4FC59"
+				"54CC3F4E56CBBF63"
+				"4A0F4326E2B7A0C5"
+				"04A116056712D1A9"
+				"71C34A3483DF37D7"
+				"117B8175C6F7930D"
+				"2C8F0B293A5257B5"
+				"3C9C8E176A3C74CD"
+				"10F6D241E1706C7B"
+				"23D8E1161BC2D1FB"
+				"1DA355E09AED9839"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "irons_spellbooks:arcane_rune"
+			}
+			id: "7CE223CD86CEEC43"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1084DD0B25582696"
+					type: "checkmark"
+				}
+			]
+			x: 1.0d
+			y: 48.0d
+		}
+		{
+			id: "30AED1F992F835C4"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0F44AB0812494052"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_hatch"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["30AED1F992F835C4"]
+			id: "4AEE686E7A2C3647"
+			tasks: [
+				{
+					id: "136ED69FF12433C0"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_lantern"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["30AED1F992F835C4"]
+			id: "1B6B8EE606D22C0E"
+			tasks: [
+				{
+					count: 2L
+					id: "75947BBB5504BEF8"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 52.0d
+		}
+		{
+			dependencies: ["30AED1F992F835C4"]
+			id: "0C7B208E3B76226C"
+			tasks: [
+				{
+					id: "2021E1908563402C"
+					item: {
+						count: 1
+						id: "create_dragons_plus:blaze_upgrade_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["0C7B208E3B76226C"]
+			id: "304C99A938B83AE1"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "276BD75EAD0362CB"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 56.5d
+		}
+		{
+			dependencies: ["304C99A938B83AE1"]
+			id: "7D1CEE6CC3EC555C"
+			tasks: [
+				{
+					id: "7355AC9BB1991486"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:enchanting_template"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 56.5d
+		}
+		{
+			dependencies: [
+				"7D1CEE6CC3EC555C"
+				"0C7B208E3B76226C"
+			]
+			id: "1571DD8D46FFFC20"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7780D79DF63861FF"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_forger"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 56.5d
+		}
+		{
+			dependencies: ["30AED1F992F835C4"]
+			hide_dependency_lines: true
+			id: "63DCA4BA361EB74D"
+			tasks: [
+				{
+					id: "48941D04F0AA42ED"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 54.0d
+		}
+		{
+			dependencies: ["304C99A938B83AE1"]
+			id: "60EB6D6B8E409A34"
+			tasks: [
+				{
+					id: "1BB482B99E1BD58A"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 58.5d
+		}
+		{
+			dependencies: ["1571DD8D46FFFC20"]
+			id: "798828DE00BABD2D"
+			tasks: [
+				{
+					id: "690572782D93E44E"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_block"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 58.5d
+		}
+		{
+			dependencies: ["741F8645A718CF02"]
+			hide_dependency_lines: true
+			id: "708503293ADB7267"
+			tasks: [
+				{
+					id: "53DDE030DA8EAA08"
+					item: {
+						count: 1
+						id: "irons_spellbooks:wayward_compass"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 63.5d
+		}
+		{
+			dependencies: ["708503293ADB7267"]
+			icon: {
+				count: 1
+				id: "minecraft:skeleton_skull"
+			}
+			id: "72AA2D9083DFB3A9"
+			tasks: [
+				{
+					id: "0D6324F7361BD1F5"
+					structure: "irons_spellbooks:catacombs"
+					type: "structure"
+				}
+			]
+			x: -3.0d
+			y: 63.5d
+		}
+		{
+			dependencies: ["72AA2D9083DFB3A9"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:blood_staff"
+			}
+			id: "7C9E12ACF3386CB7"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "irons_spellbooks:dead_king"
+					id: "5C37B6905AF8F48D"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 63.5d
+		}
+		{
+			dependencies: ["7C9E12ACF3386CB7"]
+			id: "2C0E05C76794B883"
+			tasks: [
+				{
+					id: "1B406CB3B035127F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:necronomicon_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 63.5d
+		}
+		{
+			dependencies: ["632EE95340B0E12F"]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "minecraft:blackstone"
+			}
+			id: "082B154AA43A90F9"
+			tasks: [
+				{
+					id: "57E43B8C6AF3A388"
+					structure: "irons_spellbooks:citadel"
+					type: "structure"
+				}
+			]
+			x: -6.0d
+			y: 66.5d
+		}
+		{
+			dependencies: ["082B154AA43A90F9"]
+			id: "2CC44D34E5839681"
+			tasks: [
+				{
+					id: "0800183E43189317"
+					item: {
+						count: 1
+						id: "irons_spellbooks:cinderous_soulcaller"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 66.5d
+		}
+		{
+			dependencies: ["2CC44D34E5839681"]
+			icon: {
+				count: 1
+				id: "irons_spellbooks:pyrium_ingot"
+			}
+			id: "7751B8972C529D0F"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					entity: "irons_spellbooks:fire_boss"
+					id: "65AE29C58E739B03"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 66.5d
+		}
+		{
+			dependencies: ["2BF356DBD138AE72"]
+			hide_dependency_lines: true
+			id: "75C2BB081BAF1009"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "05B97A67BA94DC39"
+					item: {
+						count: 1
+						id: "irons_spellbooks:eldritch_manuscript"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 66.5d
+		}
+	]
+}

@@ -1,0 +1,7 @@
+[worldgen.v1.toggles]
+	galena = false
+	lignite = false
+	lithium_ore = false
+	bauxite = false
+	fireclay = false
+	nether_fireclay = false

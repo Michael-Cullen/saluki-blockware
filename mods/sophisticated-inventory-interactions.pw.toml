@@ -1,0 +1,13 @@
+name = "Sophisticated Inventory Interactions"
+filename = "sophisticatedinventoryinteractions-1.21.1-0.1.17.241.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/orgY0JIo/versions/CnsvPHk5/sophisticatedinventoryinteractions-1.21.1-0.1.17.241.jar"
+hash-format = "sha512"
+hash = "b23ff04e9daf99a653bcb1ee6e13fb33a6305d9f85e3a6deaabde36203281a070e02f03633ca83562dcd1c7b45afe48e036bf160e9a05362a98f13df045cc8d1"
+
+[update]
+[update.modrinth]
+mod-id = "orgY0JIo"
+version = "CnsvPHk5"

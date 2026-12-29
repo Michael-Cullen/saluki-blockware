@@ -1,0 +1,2830 @@
+{
+	autofocus_id: "765A205409ECF41F"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "wildlife_and_photography"
+	group: "51187CE7A93D9FA1"
+	icon: {
+		count: 1
+		id: "minecraft:spyglass"
+	}
+	id: "715AE6A368494852"
+	images: [
+		{
+			height: 0.5d
+			id: "2F59FD656B1062C4"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.72d
+			x: 0.86d
+			y: -1.5d
+		}
+		{
+			height: 0.5d
+			id: "5F68D3D750B6863D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.83d
+			x: 1.915d
+			y: 1.75d
+		}
+		{
+			height: 0.5d
+			id: "7F0EAEFB5B2C6AFB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.55d
+			x: 1.275d
+			y: 8.25d
+		}
+		{
+			height: 0.3d
+			id: "0FC4B49880BA6F7C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 22.0d
+		}
+		{
+			height: 0.3d
+			id: "3596434AF7AB3E4F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 23.5d
+		}
+		{
+			height: 0.4d
+			id: "550755678F10E813"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.94d
+			x: 0.97d
+			y: 20.75d
+		}
+		{
+			height: 0.3d
+			id: "2E31C076AFB8A446"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 9.5d
+		}
+		{
+			height: 0.3d
+			id: "6904EFFEC77D0071"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 10.5d
+		}
+		{
+			height: 0.3d
+			id: "3BC5A57B363365C8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 11.5d
+		}
+		{
+			height: 0.3d
+			id: "4D6DE4D84BB434E4"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 12.5d
+		}
+		{
+			height: 0.3d
+			id: "1977713D0E4DD8C0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 13.5d
+		}
+		{
+			height: 0.3d
+			id: "7C5D291533D4E211"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 14.5d
+		}
+		{
+			height: 0.3d
+			id: "29BCF46C978DBE7B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 15.5d
+		}
+		{
+			height: 0.3d
+			id: "18E96A097193188E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 16.5d
+		}
+		{
+			height: 0.3d
+			id: "7740D21C81ED23F8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 17.5d
+		}
+		{
+			height: 0.3d
+			id: "7483A35CD59C11D7"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 18.5d
+		}
+		{
+			height: 0.3d
+			id: "4112A69C1191AA8D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 19.5d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "4DF265756EE98C99"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 16.0d
+			y: -0.75d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "790795381612EB31"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 16.0d
+			y: 1.95d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "2CDE8CC4E238B8BB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 16.0d
+			y: 4.6d
+		}
+		{
+			dev: true
+			height: 1.8d
+			id: "4C10054D3537EC02"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 16.0d
+			y: 9.9d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "712C73336E74F4D8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 16.0d
+			y: 12.25d
+		}
+		{
+			dev: true
+			height: 1.8d
+			id: "5A52A93F6C2692D7"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 16.0d
+			y: 15.2d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "32208DB70A1E728D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 16.0d
+			y: 17.75d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "6051BDF09FF21E74"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 16.0d
+			y: 20.45d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:writable_book"
+			}
+			id: "0CFE85D6AFB32F87"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					advancement: "sbw:quests/any_animal"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:writable_book"
+					}
+					id: "2BA81A10231C5EDF"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1B13B8BE232275B5"
+			tasks: [
+				{
+					id: "696034C291DCACB5"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "499982D01804B389"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7128A3BF2EA75F37"
+					item: {
+						count: 1
+						id: "exposure:camera"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["499982D01804B389"]
+			id: "521B85E9BBD57F20"
+			tasks: [
+				{
+					id: "320C87F7A96CE633"
+					item: {
+						count: 1
+						id: "exposure:black_and_white_film"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["521B85E9BBD57F20"]
+			id: "14CC215ACEFCE378"
+			tasks: [
+				{
+					id: "30344144142FB5EF"
+					item: {
+						count: 1
+						id: "exposure:lightroom"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["14CC215ACEFCE378"]
+			id: "765A205409ECF41F"
+			tasks: [
+				{
+					id: "1C8369C825D64343"
+					item: {
+						count: 1
+						id: "exposure:photograph_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["14CC215ACEFCE378"]
+			id: "7F72364855C18ED5"
+			tasks: [
+				{
+					id: "78EC0646979D5304"
+					item: {
+						count: 1
+						id: "exposure:album"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["499982D01804B389"]
+			icon: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
+			id: "7612220F8064C76E"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "76C509968CED2A19"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["499982D01804B389"]
+			id: "3B279DB561268BBB"
+			tasks: [
+				{
+					id: "068AAD7AFCBF5875"
+					item: {
+						count: 1
+						id: "exposure:camera_stand"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"499982D01804B389"
+				"14CC215ACEFCE378"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "minecraft:red_stained_glass_pane"
+			}
+			id: "200FAEA7A067C9B4"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6534400B4F8ABDEF"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["14CC215ACEFCE378"]
+			id: "7AE69F4E479D18D4"
+			tasks: [
+				{
+					id: "668A7D5D75B1FD91"
+					item: {
+						count: 1
+						id: "exposure:color_film"
+					}
+					type: "item"
+				}
+				{
+					id: "7F9DF694AF44ED0C"
+					item: {
+						count: 1
+						id: "exposure:developed_color_film"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "54CB278ACBB57ABD"
+			rewards: [
+				{
+					count: 3
+					id: "168AB1FB936797A8"
+					item: {
+						count: 1
+						id: "exposure_polaroid:instant_black_and_white_slide"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2AF9D1FAA6F77DED"
+					item: {
+						count: 1
+						id: "exposure_polaroid:instant_camera"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:lead"
+			}
+			id: "6A6FA112B69DF23E"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/trader_llama"
+					icon: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					id: "04ED69DF9087B982"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:ant"
+			}
+			id: "609CC2BA5B19DB2C"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/ant"
+					icon: {
+						count: 1
+						id: "naturalist:ant"
+					}
+					id: "7CE9503270911405"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 22.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:red_mushroom"
+			}
+			id: "32FD89136FED39B2"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/mooshroom"
+					icon: {
+						count: 1
+						id: "minecraft:red_mushroom"
+					}
+					id: "2CA48DB4104F02F0"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:warped_fungus_on_a_stick"
+			}
+			id: "1F25FB92376F4104"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/strider"
+					icon: {
+						count: 1
+						id: "minecraft:warped_fungus_on_a_stick"
+					}
+					id: "6EAB9CE12F53835B"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 22.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:amethyst_shard"
+			}
+			id: "3D77C2AAB359FAA9"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/allay"
+					icon: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					id: "4636A9B18FE1109E"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 22.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:tadpole_bucket"
+			}
+			id: "35A8EB0462BC9192"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/tadpole"
+					icon: {
+						count: 1
+						id: "minecraft:tadpole_bucket"
+					}
+					id: "1556C757BB231111"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 23.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:caterpillar"
+			}
+			id: "23A26B73A19A01A7"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/caterpillar"
+					icon: {
+						count: 1
+						id: "naturalist:caterpillar"
+					}
+					id: "4F34D79E8E8E533E"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 23.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			id: "64849DDB5DA44897"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/mule"
+					icon: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					id: "5F3BAA54B3991A41"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 23.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			id: "5E928555BCBF2ED2"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/skeleton_horse"
+					icon: {
+						count: 1
+						id: "minecraft:bone"
+					}
+					id: "301DBA71DC0F5A1C"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 23.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:sniffer_egg"
+			}
+			id: "36F25498722590BA"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/sniffer"
+					icon: {
+						count: 1
+						id: "minecraft:sniffer_egg"
+					}
+					id: "5C117673EBB1C361"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 23.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cow_spawn_egg"
+			}
+			id: "41C73AAACE8C6898"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/cow"
+					icon: {
+						count: 1
+						id: "minecraft:cow_spawn_egg"
+					}
+					id: "797D02628B493407"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:white_wool"
+			}
+			id: "65391A512AD37549"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/sheep"
+					icon: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					id: "5070BDF31FBBF9F8"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:chicken_spawn_egg"
+			}
+			id: "180C28C1364D321D"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/chicken"
+					icon: {
+						count: 1
+						id: "minecraft:chicken_spawn_egg"
+					}
+					id: "44702FC3E32D8E96"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:pig_spawn_egg"
+			}
+			id: "5A49C95861332BDB"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/pig"
+					icon: {
+						count: 1
+						id: "minecraft:pig_spawn_egg"
+					}
+					id: "0EDF67C66DC4770D"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:rabbit_spawn_egg"
+			}
+			id: "7324AB02D7F94568"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/rabbit"
+					icon: {
+						count: 1
+						id: "minecraft:rabbit_spawn_egg"
+					}
+					id: "55EF2A13C63F23F3"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:bee_nest"
+			}
+			id: "6BD95B14FF082A84"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/bee"
+					icon: {
+						count: 1
+						id: "minecraft:bee_nest"
+					}
+					id: "7200AC3CE850117B"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:hedgehog"
+			}
+			id: "7C142571F3FF363F"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/hedgehog"
+					icon: {
+						count: 1
+						id: "naturalist:hedgehog"
+					}
+					id: "3536827C3455869C"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cat_spawn_egg"
+			}
+			id: "4567E833129CB517"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/cat"
+					icon: {
+						count: 1
+						id: "minecraft:cat_spawn_egg"
+					}
+					id: "55C235282D1B698D"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:ferret_spawn_egg"
+			}
+			id: "07A9E745E6B24CFC"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/ferret"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:ferret_spawn_egg"
+					}
+					id: "305DC9ABF27B9725"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:donkey_spawn_egg"
+			}
+			id: "10995D38576211ED"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/donkey"
+					icon: {
+						count: 1
+						id: "minecraft:donkey_spawn_egg"
+					}
+					id: "2EFDB51A35CE1056"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:turkey_spawn_egg"
+			}
+			id: "2C769CE13869F8A0"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/turkey"
+					icon: {
+						count: 1
+						id: "naturalist:turkey_spawn_egg"
+					}
+					id: "0D523C429A4DE323"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:bird_spawn_egg"
+			}
+			id: "004053EB79D24FF8"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/bird"
+					icon: {
+						count: 1
+						id: "naturalist:bird_spawn_egg"
+					}
+					id: "3433BD91D64D345F"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:antler"
+			}
+			id: "56749A70B1A16B86"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/deer"
+					icon: {
+						count: 1
+						id: "naturalist:antler"
+					}
+					id: "3AC1D5A68722BA0C"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:boar_spawn_egg"
+			}
+			id: "7F898EE469846B36"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/boar"
+					icon: {
+						count: 1
+						id: "naturalist:boar_spawn_egg"
+					}
+					id: "23DF767EB03BA06D"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:rat"
+			}
+			id: "1C516760D4324A78"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/rat"
+					icon: {
+						count: 1
+						id: "naturalist:rat"
+					}
+					id: "700E5BD2C9C5F48C"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:mole_spawn_egg"
+			}
+			id: "03169B91F686D8E2"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/mole"
+					icon: {
+						count: 1
+						id: "naturalist:mole_spawn_egg"
+					}
+					id: "3A2D075577EDCAFC"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:snake_spawn_egg"
+			}
+			id: "09B8800B4A6E758C"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/snake"
+					icon: {
+						count: 1
+						id: "naturalist:snake_spawn_egg"
+					}
+					id: "480D9A14C3D1138C"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:lizard_spawn_egg"
+			}
+			id: "38630E4F67260A1C"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/lizard"
+					icon: {
+						count: 1
+						id: "naturalist:lizard_spawn_egg"
+					}
+					id: "70A1F1DC0558E7F2"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:wolf_spawn_egg"
+			}
+			id: "533F6574115DB828"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/wolf"
+					icon: {
+						count: 1
+						id: "minecraft:wolf_spawn_egg"
+					}
+					id: "13CEAAA61BB85CA5"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:fox_spawn_egg"
+			}
+			id: "66E9B20554079769"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/fox"
+					icon: {
+						count: 1
+						id: "minecraft:fox_spawn_egg"
+					}
+					id: "4B55E52B40DDA427"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:plush_bear"
+			}
+			id: "2723A196335F1FFF"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/bear"
+					icon: {
+						count: 1
+						id: "naturalist:plush_bear"
+					}
+					id: "12BF9C64B1C43867"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:black_bear_spawn_egg"
+			}
+			id: "683949C7E49EEED0"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/black_bear"
+					icon: {
+						count: 1
+						id: "naturalist:black_bear_spawn_egg"
+					}
+					id: "0086021293A1EA9A"
+					type: "advancement"
+				}
+			]
+			x: 11.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:butterfly"
+			}
+			id: "15D74A75A7C723B7"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/butterfly"
+					icon: {
+						count: 1
+						id: "naturalist:butterfly"
+					}
+					id: "66919A7405C6BC52"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:firefly"
+			}
+			id: "09FB858DEF5A605C"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/firefly"
+					icon: {
+						count: 1
+						id: "naturalist:firefly"
+					}
+					id: "318909CE61AC80CD"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:snail"
+			}
+			id: "1BDB4789B258D4F7"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/snail"
+					icon: {
+						count: 1
+						id: "naturalist:snail"
+					}
+					id: "39D4199F750B8BAA"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:snail_spawn_egg"
+			}
+			id: "50D01BB7B072089C"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/snail"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:snail_spawn_egg"
+					}
+					id: "47E7C4813ADEBDB9"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:roly_poly_spawn_egg"
+			}
+			id: "20BB927705C33E44"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/roly_poly"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:roly_poly_spawn_egg"
+					}
+					id: "61367FD47B4F1DC8"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:ladybug_spawn_egg"
+			}
+			id: "5D9D2F5CA199F354"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/ladybug"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:ladybug_spawn_egg"
+					}
+					id: "63A1C5A036908B25"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:weevil_spawn_egg"
+			}
+			id: "7758DC43D89506E0"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/weevil"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:weevil_spawn_egg"
+					}
+					id: "7AB4E2BCD8A0F2EA"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:stag_beetle_spawn_egg"
+			}
+			id: "4A5DE8C54E1C1FE7"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/stag_beetle"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:stag_beetle_spawn_egg"
+					}
+					id: "1E6232EA584A765E"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:stick_bug_spawn_egg"
+			}
+			id: "4A24411A1F679D68"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/stick_bug"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:stick_bug_spawn_egg"
+					}
+					id: "26AC1B842267C826"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:jumping_spider_spawn_egg"
+			}
+			id: "24C47189F510388F"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/jumping_spider"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:jumping_spider_spawn_egg"
+					}
+					id: "511010D76F5284F6"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:salmon_bucket"
+			}
+			id: "3A1253316036F4A7"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/salmon"
+					icon: {
+						count: 1
+						id: "minecraft:salmon_bucket"
+					}
+					id: "1204FBD7F9D4EE85"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:bass_bucket"
+			}
+			id: "77416B32B834F72B"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/bass"
+					icon: {
+						count: 1
+						id: "naturalist:bass_bucket"
+					}
+					id: "7017AD96A47F926F"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:duck_bucket"
+			}
+			id: "70DDA9F80E4ECA47"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/duck"
+					icon: {
+						count: 1
+						id: "naturalist:duck_bucket"
+					}
+					id: "47354C066DAC3B58"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "untitledduckmod:duck_egg"
+			}
+			id: "6DAD504039D36690"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "untitledduckmod/duck"
+					icon: {
+						count: 1
+						id: "untitledduckmod:duck_egg"
+					}
+					id: "56905E83AEA038CB"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "untitledduckmod:goose_egg"
+			}
+			id: "75606C862A3C45B6"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "untitledduckmod/goose"
+					icon: {
+						count: 1
+						id: "untitledduckmod:goose_egg"
+					}
+					id: "0C009891A777E7A5"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:dragonfly_spawn_egg"
+			}
+			id: "0DF97896D8B4EC02"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/dragonfly"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:dragonfly_spawn_egg"
+					}
+					id: "346AFC1F07A0AAF7"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:koi_fish_bucket"
+			}
+			id: "56521A6574237B35"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/koi_fish"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:koi_fish_bucket"
+					}
+					id: "00F6B4846A37E462"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:otter_spawn_egg"
+			}
+			id: "12422FC1E47BCC77"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/otter"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:otter_spawn_egg"
+					}
+					id: "35B8F5EA38FCA9C1"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:frog_spawn_egg"
+			}
+			id: "620EA62EE23276DF"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/frog"
+					icon: {
+						count: 1
+						id: "minecraft:frog_spawn_egg"
+					}
+					id: "4A7C8CC120BC6159"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:catfish_bucket"
+			}
+			id: "4725FDF3FF7B5D23"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/catfish"
+					icon: {
+						count: 1
+						id: "naturalist:catfish_bucket"
+					}
+					id: "6C7A067C21065FE7"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 13.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:dragonfly"
+			}
+			id: "2415D65BE8EF70E3"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/dragonfly"
+					icon: {
+						count: 1
+						id: "naturalist:dragonfly"
+					}
+					id: "6323D351D1C6881D"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:box_turtle_spawn_egg"
+			}
+			id: "64200B5B2E088432"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "aquaculture/box_turtle"
+					icon: {
+						count: 1
+						id: "aquaculture:box_turtle_spawn_egg"
+					}
+					id: "0A2E5EC63C700811"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:alligator_egg"
+			}
+			id: "7A5FD1FC6DBAA123"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/alligator"
+					icon: {
+						count: 1
+						id: "naturalist:alligator_egg"
+					}
+					id: "6F6AC1453D931FA5"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:capybara_spawn_egg"
+			}
+			id: "65F8D321C9A2ECB9"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/capybara"
+					icon: {
+						count: 1
+						id: "naturalist:capybara_spawn_egg"
+					}
+					id: "544DA9865AC0039E"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 13.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:tortoise_egg"
+			}
+			id: "7C0DB8E4A7AE60AC"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/tortoise"
+					icon: {
+						count: 1
+						id: "naturalist:tortoise_egg"
+					}
+					id: "34125293DDD7DA28"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:parrot_spawn_egg"
+			}
+			id: "62B559EAB747F0CF"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/parrot"
+					icon: {
+						count: 1
+						id: "minecraft:parrot_spawn_egg"
+					}
+					id: "4B643895C960181B"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:scorpion"
+			}
+			id: "6D76F6EC707D380E"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/jungle_scorpion"
+					icon: {
+						count: 1
+						id: "naturalist:scorpion"
+					}
+					id: "6935120218F4E882"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:leaf_insect_spawn_egg"
+			}
+			id: "4B72D2487D803741"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/leaf_insect"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:leaf_insect_spawn_egg"
+					}
+					id: "32E7F0959D1E312E"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:tiger_spawn_egg"
+			}
+			id: "4909E9EF041206A2"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/tiger"
+					icon: {
+						count: 1
+						id: "naturalist:tiger_spawn_egg"
+					}
+					id: "3AAB29B89D09565C"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "aquaculture:arrau_turtle_spawn_egg"
+			}
+			id: "5EF6E5A0243E4F49"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "aquaculture/arrau_turtle"
+					icon: {
+						count: 1
+						id: "aquaculture:arrau_turtle_spawn_egg"
+					}
+					id: "1E9185FA78CB040B"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:piranha_bucket"
+			}
+			id: "157BE2887362B857"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/piranha"
+					icon: {
+						count: 1
+						id: "naturalist:piranha_bucket"
+					}
+					id: "47BDB942346A67F0"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:red_panda_spawn_egg"
+			}
+			id: "0CF8CC7CD4D04C72"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/red_panda"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:red_panda_spawn_egg"
+					}
+					id: "742E0C11F9B30E89"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:ocelot_spawn_egg"
+			}
+			id: "29FB6F0A8F978B59"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/ocelot"
+					icon: {
+						count: 1
+						id: "minecraft:ocelot_spawn_egg"
+					}
+					id: "5B2BAC9FE754B957"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:bamboo"
+			}
+			id: "119A2DBE3B2E17B8"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/panda"
+					icon: {
+						count: 1
+						id: "minecraft:bamboo"
+					}
+					id: "399C9218026DBB78"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:ostrich_egg"
+			}
+			id: "2776A47FA002DF7D"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/ostrich"
+					icon: {
+						count: 1
+						id: "naturalist:ostrich_egg"
+					}
+					id: "2DD46767EBFC6EF4"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:komodo_dragon_spawn_egg"
+			}
+			id: "31510A56CF3AE20F"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/komodo_dragon"
+					icon: {
+						count: 1
+						id: "naturalist:komodo_dragon_spawn_egg"
+					}
+					id: "70D45BE9043903D8"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:desert_scorpion_spawn_egg"
+			}
+			id: "56284C94EB9B6B4B"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/desert_scorpion"
+					icon: {
+						count: 1
+						id: "naturalist:desert_scorpion_spawn_egg"
+					}
+					id: "753AD088453CB56F"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:armadillo_scute"
+			}
+			id: "7BF8886826557877"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/armadillo"
+					icon: {
+						count: 1
+						id: "minecraft:armadillo_scute"
+					}
+					id: "17DE4AB695AD278C"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:hippo_spawn_egg"
+			}
+			id: "7F59D07DFC26D2A6"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/hippo"
+					icon: {
+						count: 1
+						id: "naturalist:hippo_spawn_egg"
+					}
+					id: "5F0EA239301B416D"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:elephant_spawn_egg"
+			}
+			id: "172D5073904C56E4"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/elephant"
+					icon: {
+						count: 1
+						id: "naturalist:elephant_spawn_egg"
+					}
+					id: "210AF52D02D6C6CF"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:giraffe_spawn_egg"
+			}
+			id: "7C7748873A621181"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/giraffe"
+					icon: {
+						count: 1
+						id: "naturalist:giraffe_spawn_egg"
+					}
+					id: "6B55C5E3DCD7B28C"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:lion_spawn_egg"
+			}
+			id: "2E3C9D94C0691607"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/lion"
+					icon: {
+						count: 1
+						id: "naturalist:lion_spawn_egg"
+					}
+					id: "00058A178CE15F46"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:vulture_spawn_egg"
+			}
+			id: "04A9CEEA3449B4D2"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/vulture"
+					icon: {
+						count: 1
+						id: "naturalist:vulture_spawn_egg"
+					}
+					id: "119A155F983C3AEF"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:zebra_spawn_egg"
+			}
+			id: "2D6785968E1150EE"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/zebra"
+					icon: {
+						count: 1
+						id: "naturalist:zebra_spawn_egg"
+					}
+					id: "0B8B760ABC3CDE85"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:rhino_spawn_egg"
+			}
+			id: "439E6A2639CC5284"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/rhino"
+					icon: {
+						count: 1
+						id: "naturalist:rhino_spawn_egg"
+					}
+					id: "7FC53BD81E9D4BD4"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:goat_horn"
+			}
+			id: "25C36E63A5004962"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/goat"
+					icon: {
+						count: 1
+						id: "minecraft:goat_horn"
+					}
+					id: "0E038AB6E9FAC34B"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:llama_spawn_egg"
+			}
+			id: "38574489A4332A21"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/llama"
+					icon: {
+						count: 1
+						id: "minecraft:llama_spawn_egg"
+					}
+					id: "11C7D52193BBC7A6"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 16.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:mammoth_meat"
+			}
+			id: "4E355AF9F1DB11A1"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/mammoth"
+					icon: {
+						count: 1
+						id: "naturalist:mammoth_meat"
+					}
+					id: "6406A21CF141D998"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:shima_enaga_spawn_egg"
+			}
+			id: "36974264ED888989"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/shima_enaga"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:shima_enaga_spawn_egg"
+					}
+					id: "2DA4AAD333B9A332"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 16.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:polar_bear_spawn_egg"
+			}
+			id: "2D07D11111FA9FC4"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/polar_bear"
+					icon: {
+						count: 1
+						id: "minecraft:polar_bear_spawn_egg"
+					}
+					id: "59FFEA93EE959244"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 16.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:tropical_fish_bucket"
+			}
+			id: "10843526DFD64F42"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/tropical_fish"
+					icon: {
+						count: 1
+						id: "minecraft:tropical_fish_bucket"
+					}
+					id: "7F35B28760AC7791"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:crab"
+			}
+			id: "0033C1BFD77CEA19"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/crab"
+					icon: {
+						count: 1
+						id: "naturalist:crab"
+					}
+					id: "213887BAB480B6E1"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 17.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:turtle_egg"
+			}
+			id: "324EB942C612C84B"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/turtle"
+					icon: {
+						count: 1
+						id: "minecraft:turtle_egg"
+					}
+					id: "6CF7F7DB7FE8DF9F"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 17.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:sea_bunny_bucket"
+			}
+			id: "7AC7689BAD0F7F7D"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/sea_bunny"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:sea_bunny_bucket"
+					}
+					id: "4ACE922B2383FEE5"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 17.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:pufferfish_bucket"
+			}
+			id: "0890960FB8A29D0E"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/pufferfish"
+					icon: {
+						count: 1
+						id: "minecraft:pufferfish_bucket"
+					}
+					id: "5F71A5B3E9108C75"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 17.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "crittersandcompanions:dumbo_octopus_bucket"
+			}
+			id: "19E77E32AB24B2DD"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "crittersandcompanions/dumbo_octopus"
+					icon: {
+						count: 1
+						id: "crittersandcompanions:dumbo_octopus_bucket"
+					}
+					id: "4AF9E561D111498B"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 17.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:great_white_shark_spawn_egg"
+			}
+			id: "1D344B6CD074DDB4"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/great_white_shark"
+					icon: {
+						count: 1
+						id: "naturalist:great_white_shark_spawn_egg"
+					}
+					id: "125F22522D60ECBC"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 17.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:cod_bucket"
+			}
+			id: "540B1827F999C105"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/cod"
+					icon: {
+						count: 1
+						id: "minecraft:cod_bucket"
+					}
+					id: "27824AB8F8EDBB56"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:ink_sac"
+			}
+			id: "703E7921C502E0AC"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/squid"
+					icon: {
+						count: 1
+						id: "minecraft:ink_sac"
+					}
+					id: "6A6B86C201430971"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:jellyfish_bucket"
+			}
+			id: "5EBF03F8F27CD57E"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/jellyfish"
+					icon: {
+						count: 1
+						id: "naturalist:jellyfish_bucket"
+					}
+					id: "7A48FA88D5B4E88E"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:anglerfish_bucket"
+			}
+			id: "6597E62DB2CC1234"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/anglerfish"
+					icon: {
+						count: 1
+						id: "naturalist:anglerfish_bucket"
+					}
+					id: "1B7982F768D9E4C7"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:clam_spawn_egg"
+			}
+			id: "63DB9802BF488CF2"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/clam"
+					icon: {
+						count: 1
+						id: "naturalist:clam_spawn_egg"
+					}
+					id: "199491791CD142DC"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:giant_isopod_bucket"
+			}
+			id: "301D47A70EA4A642"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/giant_isopod"
+					icon: {
+						count: 1
+						id: "naturalist:giant_isopod_bucket"
+					}
+					id: "4942DD1BB0FD0595"
+					type: "advancement"
+				}
+			]
+			x: 5.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:ray_bucket"
+			}
+			id: "304AE84EF84EDF10"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/ray"
+					icon: {
+						count: 1
+						id: "naturalist:ray_bucket"
+					}
+					id: "6E08E6316C356837"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:orange_starfish"
+			}
+			id: "004C35677B97A7E6"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/starfish"
+					icon: {
+						count: 1
+						id: "naturalist:orange_starfish"
+					}
+					id: "2BE2930417BB499C"
+					type: "advancement"
+				}
+			]
+			x: 7.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:dolphin_spawn_egg"
+			}
+			id: "7AEEA7DA450F06BA"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/dolphin"
+					icon: {
+						count: 1
+						id: "minecraft:dolphin_spawn_egg"
+					}
+					id: "6BE648CA8F2371C5"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:blobfish_bucket"
+			}
+			id: "049125A6B05915C9"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/blobfish"
+					icon: {
+						count: 1
+						id: "naturalist:blobfish_bucket"
+					}
+					id: "70174FA8D594AF4C"
+					type: "advancement"
+				}
+			]
+			x: 9.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "naturalist:whale_spawn_egg"
+			}
+			id: "46081152BEF95B50"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "naturalist/whale"
+					icon: {
+						count: 1
+						id: "naturalist:whale_spawn_egg"
+					}
+					id: "3D164C39E2E4AAA1"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 18.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:bat_spawn_egg"
+			}
+			id: "53FD37C31670CD65"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/bat"
+					icon: {
+						count: 1
+						id: "minecraft:bat_spawn_egg"
+					}
+					id: "56D8338ACA2CB570"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:glow_ink_sac"
+			}
+			id: "207F588D3A659ECF"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/glow_squid"
+					icon: {
+						count: 1
+						id: "minecraft:glow_ink_sac"
+					}
+					id: "3A4FFEB16A96415A"
+					type: "advancement"
+				}
+			]
+			x: 1.0d
+			y: 19.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:axolotl_bucket"
+			}
+			id: "4D3FC7181CFB4772"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/axolotl"
+					icon: {
+						count: 1
+						id: "minecraft:axolotl_bucket"
+					}
+					id: "22376C99E50ECB32"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 19.5d
+		}
+		{
+			dependencies: [
+				"6A6FA112B69DF23E"
+				"609CC2BA5B19DB2C"
+				"32FD89136FED39B2"
+				"1F25FB92376F4104"
+				"3D77C2AAB359FAA9"
+				"35A8EB0462BC9192"
+				"23A26B73A19A01A7"
+				"64849DDB5DA44897"
+				"5E928555BCBF2ED2"
+				"36F25498722590BA"
+				"41C73AAACE8C6898"
+				"65391A512AD37549"
+				"180C28C1364D321D"
+				"5A49C95861332BDB"
+				"7324AB02D7F94568"
+				"6BD95B14FF082A84"
+				"7C142571F3FF363F"
+				"4567E833129CB517"
+				"07A9E745E6B24CFC"
+				"10995D38576211ED"
+				"2C769CE13869F8A0"
+				"004053EB79D24FF8"
+				"56749A70B1A16B86"
+				"7F898EE469846B36"
+				"1C516760D4324A78"
+				"03169B91F686D8E2"
+				"09B8800B4A6E758C"
+				"38630E4F67260A1C"
+				"533F6574115DB828"
+				"66E9B20554079769"
+				"2723A196335F1FFF"
+				"683949C7E49EEED0"
+				"15D74A75A7C723B7"
+				"09FB858DEF5A605C"
+				"1BDB4789B258D4F7"
+				"50D01BB7B072089C"
+				"20BB927705C33E44"
+				"5D9D2F5CA199F354"
+				"7758DC43D89506E0"
+				"4A5DE8C54E1C1FE7"
+				"4A24411A1F679D68"
+				"24C47189F510388F"
+				"3A1253316036F4A7"
+				"77416B32B834F72B"
+				"70DDA9F80E4ECA47"
+				"6DAD504039D36690"
+				"75606C862A3C45B6"
+				"0DF97896D8B4EC02"
+				"56521A6574237B35"
+				"12422FC1E47BCC77"
+				"620EA62EE23276DF"
+				"4725FDF3FF7B5D23"
+				"2415D65BE8EF70E3"
+				"64200B5B2E088432"
+				"7A5FD1FC6DBAA123"
+				"65F8D321C9A2ECB9"
+				"7C0DB8E4A7AE60AC"
+				"62B559EAB747F0CF"
+				"6D76F6EC707D380E"
+				"4B72D2487D803741"
+				"4909E9EF041206A2"
+				"5EF6E5A0243E4F49"
+				"157BE2887362B857"
+				"0CF8CC7CD4D04C72"
+				"29FB6F0A8F978B59"
+				"119A2DBE3B2E17B8"
+				"2776A47FA002DF7D"
+				"31510A56CF3AE20F"
+				"56284C94EB9B6B4B"
+				"7BF8886826557877"
+				"7F59D07DFC26D2A6"
+				"172D5073904C56E4"
+				"7C7748873A621181"
+				"2E3C9D94C0691607"
+				"04A9CEEA3449B4D2"
+				"2D6785968E1150EE"
+				"439E6A2639CC5284"
+				"25C36E63A5004962"
+				"38574489A4332A21"
+				"4E355AF9F1DB11A1"
+				"36974264ED888989"
+				"2D07D11111FA9FC4"
+				"10843526DFD64F42"
+				"0033C1BFD77CEA19"
+				"324EB942C612C84B"
+				"7AC7689BAD0F7F7D"
+				"0890960FB8A29D0E"
+				"19E77E32AB24B2DD"
+				"1D344B6CD074DDB4"
+				"540B1827F999C105"
+				"703E7921C502E0AC"
+				"5EBF03F8F27CD57E"
+				"6597E62DB2CC1234"
+				"63DB9802BF488CF2"
+				"301D47A70EA4A642"
+				"304AE84EF84EDF10"
+				"004C35677B97A7E6"
+				"7AEEA7DA450F06BA"
+				"049125A6B05915C9"
+				"46081152BEF95B50"
+				"53FD37C31670CD65"
+				"207F588D3A659ECF"
+				"4D3FC7181CFB4772"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			id: "68D1356F7C2D3738"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "33DA1954318ACAAD"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 25.5d
+		}
+	]
+}

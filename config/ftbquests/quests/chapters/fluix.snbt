@@ -1,0 +1,270 @@
+{
+	autofocus_id: "784C4B9378E0EDD4"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fluix"
+	group: "30F9C72AF818266D"
+	icon: {
+		count: 1
+		id: "ae2:fluix_crystal"
+	}
+	id: "4451E218F5794F82"
+	images: [
+		{
+			height: 0.6d
+			id: "106853BF979C6D67"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.1d
+			x: 7.5d
+			y: -1.6d
+		}
+		{
+			dev: true
+			height: 0.6d
+			id: "3EB2EB7BDB2A0628"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 11.5d
+			x: 7.5d
+			y: 1.2d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "64F7023BF7D6DA3C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.05d
+			x: 1.02d
+			y: 2.41d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "1FCC8DF72B7CF73F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 3.23d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "5188A4DAAD2761FA"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 3.35d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "73AC12D23166F9DA"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 3.23d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "23A71D1F94CDDD42"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 3.35d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "518CE399DAF285F1"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 9.85d
+			x: 4.42d
+			y: 4.86d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "7A53B2FF1701535C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 5.8d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "22C4270253613203"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 5.92d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "10E1ED9B7907C1BB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 5.8d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "67D1510017446A36"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 5.67d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "13AB02CC36665261"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 2.8d
+			x: 0.9d
+			y: 7.56d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "7AA0B69D17A93F17"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 8.38d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "437AFACE764E884C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 8.5d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "3273264DE2C10776"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 8.38d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "7233507E57571009"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 8.62d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "ae2:fluix_crystal"
+			}
+			id: "784C4B9378E0EDD4"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "27BAC4F4100D6F38"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

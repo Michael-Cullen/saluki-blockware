@@ -1,0 +1,1195 @@
+{
+	autofocus_id: "72558499C2BBD678"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "workshop_guides"
+	group: "411D6FF2A029B620"
+	icon: {
+		count: 1
+		id: "create:goggles"
+	}
+	id: "13005DD3F1B20393"
+	images: [
+		{
+			height: 0.5d
+			id: "51BDA2ED4A5BAAD1"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.0d
+			x: 0.0d
+			y: -1.25d
+		}
+		{
+			height: 0.5d
+			id: "54D5D3EEDF9997CC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.0d
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			height: 0.5d
+			id: "5160FE1F3BF83750"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 7.0d
+			x: 0.0d
+			y: 4.75d
+		}
+		{
+			height: 0.5d
+			id: "74FC49D3E586BF3F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.0d
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			height: 0.5d
+			id: "702A062EA898134F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 10.0d
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			height: 0.35d
+			id: "2C57BC8554FD14F0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.5d
+			x: -5.0d
+			y: 14.0d
+		}
+		{
+			height: 0.35d
+			id: "2AD02D7CD598E93B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.5d
+			x: -5.0d
+			y: 15.0d
+		}
+		{
+			height: 0.35d
+			id: "093C9FB34CBCB1E3"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.5d
+			x: -5.0d
+			y: 16.0d
+		}
+		{
+			height: 0.35d
+			id: "1EF3E68A3CE21597"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.5d
+			x: -5.0d
+			y: 17.0d
+		}
+		{
+			height: 0.35d
+			id: "2FB85CA4FA343AF3"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.5d
+			x: -5.0d
+			y: 18.0d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "0E656AE5C4E1C2D4"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "376C80F9110B1D0F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "6AB88D5189394672"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "3E3D68B184B66940"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "70DFADD76622524D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 12.0d
+			y: 15.5d
+		}
+	]
+	order_index: 0
+	quest_links: [
+		{
+			id: "3EF8A4B374A928D8"
+			linked_quest: "66C22F55114CB691"
+			shape: "circle"
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			id: "6A941B1208A0257C"
+			linked_quest: "2E54D6541956E8AA"
+			shape: "square"
+			x: -2.0d
+			y: 6.0d
+		}
+	]
+	quests: [
+		{
+			id: "6AF5CDE5B01405FF"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "02897C1A1137435D"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			id: "5D7F5D454FE349F8"
+			tasks: [
+				{
+					id: "15C4D9F514B7920E"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "06940C3E616EB681"
+			tasks: [
+				{
+					id: "4B0C45A4561ECB48"
+					item: {
+						count: 1
+						id: "create:large_water_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "337260D4762B39D2"
+			tasks: [
+				{
+					id: "13FB0975A82DE043"
+					item: {
+						count: 1
+						id: "create:windmill_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "33A74BA742C6724C"
+			tasks: [
+				{
+					id: "6778A517BD583B46"
+					item: {
+						count: 1
+						id: "create:gearbox"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "3E8B070891AFF352"
+			tasks: [
+				{
+					id: "08D9CABB9835E2A2"
+					item: {
+						count: 1
+						id: "create:gearshift"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "451440E1A2F9E414"
+			tasks: [
+				{
+					id: "3159DB3F7AA4BB6B"
+					item: {
+						count: 1
+						id: "create:clutch"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "2260BF26FE04320E"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6B471406AC7CCC00"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			id: "75F6D6B6482A97C4"
+			tasks: [
+				{
+					id: "60629E7F095E5266"
+					item: {
+						count: 1
+						id: "create:depot"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			id: "7F8C24A6D90E4E47"
+			tasks: [
+				{
+					id: "660178EDEACB36A7"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "72558499C2BBD678"
+			tasks: [
+				{
+					id: "6BB9BE627DCDFA12"
+					item: {
+						count: 1
+						id: "create:chute"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "2318DBBAB428E9F8"
+			tasks: [
+				{
+					id: "2B19D6FBD8694510"
+					item: {
+						count: 1
+						id: "create:filter"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "79CC5E065255BA40"
+			tasks: [
+				{
+					id: "0D3D200130549EF3"
+					item: {
+						count: 1
+						id: "create:item_vault"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "00DE81674BE95D4F"
+			tasks: [
+				{
+					id: "422B72F4D9F0879D"
+					item: {
+						count: 1
+						id: "create:weighted_ejector"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "593F7AFBC52DFE5D"
+			tasks: [
+				{
+					id: "31107DD13AB87C1B"
+					item: {
+						count: 1
+						id: "create:linear_chassis"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			id: "4D4D2BFC8C3C6F78"
+			tasks: [
+				{
+					id: "36D544D5CA289146"
+					item: {
+						count: 1
+						id: "create:mechanical_piston"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "3459838613E1A72C"
+			tasks: [
+				{
+					id: "61EB1CECE118B1CD"
+					item: {
+						count: 1
+						id: "create:rope_pulley"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			id: "319707B2E916BD10"
+			tasks: [
+				{
+					id: "224E71C36C745F45"
+					item: {
+						count: 1
+						id: "create:cart_assembler"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "7F70E75070730F44"
+			tasks: [
+				{
+					id: "7CE42445507E0F20"
+					item: {
+						count: 1
+						id: "create:contraption_controls"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "3BB8E8F4D70FDB9F"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "656EE3883A9A1E19"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			id: "5B38EF1944D6D66B"
+			tasks: [
+				{
+					id: "5CC705112DC295C0"
+					item: {
+						count: 1
+						id: "create:item_drain"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 9.0d
+		}
+		{
+			id: "3788405F0130FE8C"
+			tasks: [
+				{
+					id: "18AEAC8882B988F3"
+					item: {
+						count: 1
+						id: "create:spout"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "68C30D14CDB12C01"
+			tasks: [
+				{
+					id: "14255B91F7D3DAE6"
+					item: {
+						count: 1
+						id: "create:smart_fluid_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			id: "3392A902CE3AAC4B"
+			tasks: [
+				{
+					id: "76CEF85E9BB6658E"
+					item: {
+						count: 1
+						id: "create:hose_pulley"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			id: "6A7ED4BE59493BC1"
+			size: 0.75d
+			tasks: [
+				{
+					id: "625C77AC3037A6E6"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 14.0d
+		}
+		{
+			id: "2BB6BBF3C94C88D7"
+			size: 0.75d
+			tasks: [
+				{
+					id: "009A830CB7C908FB"
+					item: {
+						count: 1
+						id: "create:millstone"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 14.0d
+		}
+		{
+			id: "41D1BABFEE557AE3"
+			size: 0.75d
+			tasks: [
+				{
+					id: "371BDB3B2A16A68C"
+					item: {
+						count: 1
+						id: "create:mechanical_harvester"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			id: "43CFB80563C5DF40"
+			size: 0.75d
+			tasks: [
+				{
+					id: "51D56FFD81A920FC"
+					item: {
+						count: 1
+						id: "create:mechanical_plough"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 14.0d
+		}
+		{
+			id: "70F9BA69388CBB6F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5807339843E4A2E3"
+					item: {
+						count: 1
+						id: "create:portable_storage_interface"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			id: "25A31246D230A1C5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "125623C878837752"
+					item: {
+						count: 1
+						id: "create:contraption_controls"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 14.0d
+		}
+		{
+			id: "6EB4965BB681A62E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5374BD7805DEC9F4"
+					item: {
+						count: 1
+						id: "create:crushing_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			id: "4D20E108B6AFA8DC"
+			size: 0.75d
+			tasks: [
+				{
+					id: "04E943EC4904F994"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 15.0d
+		}
+		{
+			id: "09EC2B4D3DF082D9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6D64F2384BC34F0B"
+					item: {
+						count: 1
+						id: "industrialforegoing:pitiful_generator"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 15.0d
+		}
+		{
+			id: "16D0F1E0C848A744"
+			size: 0.75d
+			tasks: [
+				{
+					id: "59E6FFBFE346F4A5"
+					item: {
+						count: 1
+						id: "create_mechanical_extruder:mechanical_extruder"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			id: "5F21CB5754DA287D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "797845EC11DAB886"
+					item: {
+						count: 1
+						id: "create:mechanical_drill"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 15.0d
+		}
+		{
+			id: "124783DC18BF2C5F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2C23CC9EC96C322A"
+					item: {
+						count: 1
+						id: "industrialforegoing:fluid_extractor"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			id: "66C08A7FE7EB133A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "288C083025D96F22"
+					item: {
+						count: 1
+						id: "ae2:charger"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 15.0d
+		}
+		{
+			id: "0BC73D25826B09A3"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0C2BE3BD82E5394B"
+					item: {
+						count: 1
+						id: "create:mechanical_saw"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 16.0d
+		}
+		{
+			id: "39C6941C36FC33A2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "52ABA2EDA86B1787"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 16.0d
+		}
+		{
+			id: "656CDFE58180D6B8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2C2D7E525C70E431"
+					item: {
+						count: 1
+						id: "create:encased_fan"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			id: "25C9F0706585D48C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "48C129DD4327E7D2"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 16.0d
+		}
+		{
+			id: "4DEFE1ED1DE1A187"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7B6AE4FF9B80AE17"
+					item: {
+						count: 1
+						id: "ae2:meteorite_compass"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 16.0d
+		}
+		{
+			id: "466DCF7BFCCE3448"
+			size: 0.75d
+			tasks: [
+				{
+					id: "10DBD0E220D19D84"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 17.0d
+		}
+		{
+			id: "2AFBBED680027BF5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7FAF512570A23467"
+					item: {
+						count: 1
+						id: "create:mechanical_pump"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 17.0d
+		}
+		{
+			id: "52FAF89CE1BFC070"
+			size: 0.75d
+			tasks: [
+				{
+					id: "26C3E17E8DCCAE37"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			id: "5FF19DB48AD7F75F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "53C7ADBD3032DD0D"
+					item: {
+						count: 1
+						id: "create:item_drain"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 17.0d
+		}
+		{
+			id: "34C1664198EE788B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "032CAA33EEE23FD6"
+					item: {
+						count: 1
+						id: "create:spout"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 17.0d
+		}
+		{
+			id: "62531C33AEC4E0CA"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4809A845AC945F24"
+					item: {
+						count: 1
+						id: "create:portable_fluid_interface"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 17.0d
+		}
+		{
+			id: "01A72CE9BDFA8079"
+			size: 0.75d
+			tasks: [
+				{
+					id: "653FE022B638A8B7"
+					item: {
+						count: 1
+						id: "create:smart_fluid_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 17.0d
+		}
+		{
+			id: "2AB5DADE34729119"
+			size: 0.75d
+			tasks: [
+				{
+					id: "007E73F0548D8DCA"
+					item: {
+						count: 1
+						id: "create:hose_pulley"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 17.0d
+		}
+		{
+			id: "084A67F4B0425A93"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6A17BC2E78911953"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 18.0d
+		}
+		{
+			id: "08175BCFCBAEAD8F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1555D995627C6CFF"
+					item: {
+						count: 1
+						id: "create:track_signal"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 18.0d
+		}
+		{
+			id: "3091D21CB0DED704"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3AAAF7EEB7EA3E04"
+					item: {
+						count: 1
+						id: "create:track_observer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			id: "0FD8579EC2E38870"
+			size: 0.75d
+			tasks: [
+				{
+					id: "404B64B476FD8D91"
+					item: {
+						count: 1
+						id: "simulated:iron_handle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 18.0d
+		}
+		{
+			id: "3992BCAD62A6F17B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "67F2252E2D9BBB83"
+					item: {
+						count: 1
+						id: "create:controls"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			id: "1526DE5B1323F899"
+			size: 0.75d
+			tasks: [
+				{
+					id: "32FF9198517EDB5E"
+					item: {
+						count: 1
+						id: "simulated:physics_assembler"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 18.0d
+		}
+		{
+			id: "3DFE45AB4364DF1A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "70838B94B71EDCAE"
+					item: {
+						count: 1
+						id: "simulated:swivel_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 18.0d
+		}
+		{
+			id: "166490668E483A94"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4C818066A8192050"
+					item: {
+						count: 1
+						id: "simulated:steering_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 18.0d
+		}
+		{
+			id: "12847934645B5335"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4C9D232369007B6E"
+					item: {
+						count: 1
+						id: "simulated:torsion_spring"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"6A7ED4BE59493BC1"
+				"2BB6BBF3C94C88D7"
+				"41D1BABFEE557AE3"
+				"43CFB80563C5DF40"
+				"70F9BA69388CBB6F"
+				"25A31246D230A1C5"
+				"6EB4965BB681A62E"
+				"4D20E108B6AFA8DC"
+				"09EC2B4D3DF082D9"
+				"16D0F1E0C848A744"
+				"5F21CB5754DA287D"
+				"124783DC18BF2C5F"
+				"66C08A7FE7EB133A"
+				"0BC73D25826B09A3"
+				"39C6941C36FC33A2"
+				"656CDFE58180D6B8"
+				"25C9F0706585D48C"
+				"4DEFE1ED1DE1A187"
+				"466DCF7BFCCE3448"
+				"2AFBBED680027BF5"
+				"52FAF89CE1BFC070"
+				"5FF19DB48AD7F75F"
+				"34C1664198EE788B"
+				"62531C33AEC4E0CA"
+				"01A72CE9BDFA8079"
+				"2AB5DADE34729119"
+				"084A67F4B0425A93"
+				"08175BCFCBAEAD8F"
+				"3091D21CB0DED704"
+				"0FD8579EC2E38870"
+				"3992BCAD62A6F17B"
+				"1526DE5B1323F899"
+				"3DFE45AB4364DF1A"
+				"166490668E483A94"
+				"12847934645B5335"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "sbw:andesite_machine"
+			}
+			id: "3DF7590064EB1B18"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "142D2688ADE2D3AF"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 20.5d
+		}
+	]
+}
