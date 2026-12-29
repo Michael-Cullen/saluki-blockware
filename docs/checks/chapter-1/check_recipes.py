@@ -1,9 +1,9 @@
 """Checks chapter 1 against the recipes a server really loaded (see dump.js).
 
-1. Every gated item is made only by cutting its machine or applying one part to it,
-   and no two parts of a machine overlap.
-2. All three machines, and everything they unlock, can be reached from raw
-   materials with no loop, and the first Andesite Machine needs no gated item.
+1. Every gated item is made only by cutting its frame or applying one part to it,
+   and no two parts of a frame overlap.
+2. All three frames, and everything they unlock, can be reached from raw
+   materials with no loop, and the first Andesite Frame needs no gated item.
 3. The Extruder makes only the five agreed outputs, and rubber and obsidian have one route.
 """
 import json
@@ -11,7 +11,7 @@ import sys
 
 dump = json.load(open(sys.argv[1], encoding='utf-8'))
 recipes, tags = dump['recipes'], dump['tags']
-A, C, L = 'sbw:andesite_machine', 'sbw:copper_machine', 'sbw:locomotive_machine'
+A, C, L = 'sbw:andesite_frame', 'sbw:copper_frame', 'sbw:locomotive_frame'
 GATED = {
     A: '''create:mechanical_press create:mechanical_mixer create:mechanical_saw create:mechanical_drill
           create:encased_fan create:deployer create:millstone create:crushing_wheel
@@ -96,7 +96,7 @@ def needs(recipe):
 
 
 # ---- 1. gates
-for machine, items in GATED.items():
+for frame, items in GATED.items():
     for item in items.split():
         made = [(k, r) for k, r in recipes.items() if item in outputs(r)]
         if not made:
@@ -104,10 +104,10 @@ for machine, items in GATED.items():
         for k, r in made:
             inputs = set().union(*([n[1] for n in needs(r)] or [set()])) if r['type'] in STATION else set()
             ours = r['type'] in ('minecraft:stonecutting', 'create:item_application')
-            if not (ours and machine in inputs) and not (item in HANDLES and inputs & HANDLES and k == 'simulated:handle_undye'):
-                problems.append(f'{item}: {k} is not a one-step conversion of {machine}')
+            if not (ours and frame in inputs) and not (item in HANDLES and inputs & HANDLES and k == 'simulated:handle_undye'):
+                problems.append(f'{item}: {k} is not a one-step conversion of {frame}')
     parts = [(k, options(r['ingredients'][1])[1]) for k, r in recipes.items()
-             if r['type'] == 'create:item_application' and machine in options(r['ingredients'][0])[1]]
+             if r['type'] == 'create:item_application' and frame in options(r['ingredients'][0])[1]]
     for n, (k, p) in enumerate(parts):
         if not p:
             problems.append(f'{k} applies a part that does not exist')
@@ -136,7 +136,7 @@ def reach(banned=frozenset()):
 
 
 if A not in reach({i for v in GATED.values() for i in v.split()})[0]:
-    problems.append(f'loop: the first {A} needs an item that only a machine can make')
+    problems.append(f'loop: the first {A} needs an item that only a frame can make')
 have, fluids, how = reach()
 targets = [A, C, L] + [i for v in GATED.values() for i in v.split()]
 targets += ['sbw:axial_mechanism', 'sbw:hydraulic_mechanism', 'sbw:hardened_mechanism']
