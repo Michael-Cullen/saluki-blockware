@@ -1,0 +1,298 @@
+{
+	autofocus_id: "5EAD4F8CBE9098CB"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "computation"
+	group: "30F9C72AF818266D"
+	icon: {
+		count: 1
+		id: "ad_astra:tier_1_rocket"
+	}
+	id: "6422EEA67A0C9C99"
+	images: [
+		{
+			height: 0.6d
+			id: "0BADF3687A15C5A9"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.4d
+			x: 7.5d
+			y: -1.6d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "6A3C2D910142562C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 11.5d
+			x: 7.5d
+			y: 1.35d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "04334DB5E76AE548"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.0d
+			x: 1.5d
+			y: 2.71d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "3A1B476D99BBF8E9"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 3.65d
+		}
+		{
+			dev: true
+			height: 0.5d
+			id: "68D9E2A4EECE29AB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 3.4d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "4771A3EC0732E4EC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 3.65d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "16880AC46F97F1E4"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 3.65d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "2E2133496EAD46C8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.8d
+			x: 2.9d
+			y: 5.16d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "0D57799808CF4451"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 2.35d
+			x: 0.68d
+			y: 5.81d
+		}
+		{
+			dev: true
+			height: 0.5d
+			id: "1AE913A74B6563C3"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.6d
+			x: 3.3d
+			y: 6.5d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "762B37AF49D8604B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.6d
+			x: 3.3d
+			y: 7.43d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "56424EF700E272E4"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.3d
+			x: 9.15d
+			y: 5.81d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "0E01D4264AC006AA"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.6d
+			x: 11.3d
+			y: 6.63d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "1160CC87F0B91301"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.6d
+			x: 11.3d
+			y: 7.8d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "3DBC67E5E597D14F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 2.8d
+			x: 0.9d
+			y: 9.21d
+		}
+		{
+			dev: true
+			height: 0.5d
+			id: "7EFD7529F6EE7AD0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 9.9d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "22F44DE2BDF0CE70"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 10.15d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "3BD468E08625B5C5"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 10.15d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "2BB69896FFA9089F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 10.15d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "ad_astra:tier_1_rocket"
+			}
+			id: "5EAD4F8CBE9098CB"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2E9061A04BE22BC0"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,354 @@
+{
+	autofocus_id: "270F79D1E6AC6C03"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trade"
+	group: "708B75D444B259EE"
+	icon: {
+		count: 1
+		id: "minecraft:gold_nugget"
+	}
+	id: "2C737E096BA3753F"
+	images: [
+		{
+			height: 0.6d
+			id: "7045683F7D52A215"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.55d
+			x: 7.5d
+			y: -1.6d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "1EE0319899D06925"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 11.5d
+			x: 7.5d
+			y: 1.35d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "2EEC0967C656AAFF"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.15d
+			x: 1.58d
+			y: 2.71d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "53F1D108BDA0D99D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 3.52d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "0AABE6C09C402AD4"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 3.77d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "7DCDC253F4C51828"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 3.77d
+		}
+		{
+			dev: true
+			height: 0.75d
+			id: "59ED304A5906E55A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 3.52d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "50AFA1B850D7F9D8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 2.5d
+			y: 5.41d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "1589149FBC401A63"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 0.95d
+			x: -0.03d
+			y: 6.06d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "1D58A77413D35466"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.933333333d
+			x: 1.97d
+			y: 7.0d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "625AB5D71DF13A76"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 1.6d
+			x: 5.63d
+			y: 6.06d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "5A489B5BE37D9F5E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.933333333d
+			x: 7.3d
+			y: 7.0d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "24FA16FA9AB811FB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 1.65d
+			x: 10.99d
+			y: 6.06d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "67EF43716FA095C0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.933333333d
+			x: 12.63d
+			y: 7.13d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "3CD1669A4FD6316F"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 5.6d
+			x: 2.3d
+			y: 8.66d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "56E1E79B266137E6"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 9.6d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "0633FB789C125E18"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 9.6d
+		}
+		{
+			dev: true
+			height: 1.25d
+			id: "6D6B74A711DF8D59"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 9.73d
+		}
+		{
+			dev: true
+			height: 0.42d
+			id: "317A8D2CC1B5F80B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 4.3d
+			x: 1.65d
+			y: 11.36d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "2749884D0A109EB8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 1.43d
+			y: 12.3d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "414B10550EB575E8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 5.42d
+			y: 12.3d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "7427DF022755972C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 9.43d
+			y: 12.3d
+		}
+		{
+			dev: true
+			height: 1.0d
+			id: "6C9D099B3E9727F7"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 3.85d
+			x: 13.43d
+			y: 12.3d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				count: 1
+				id: "minecraft:gold_nugget"
+			}
+			id: "270F79D1E6AC6C03"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "039511F658F5C0F8"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

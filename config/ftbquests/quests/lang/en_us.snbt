@@ -1,0 +1,2882 @@
+{
+	chapter.0B74176C98A69D57.chapter_subtitle: ["Small things you'd be annoyed to learn late"]
+	chapter.0B74176C98A69D57.title: "Tips and Tricks"
+	chapter.1000DE47C7BFA185.chapter_subtitle: ["From a handful of clay to a factory that runs itself"]
+	chapter.1000DE47C7BFA185.title: "Chapter 1: Andesite"
+	chapter.13005DD3F1B20393.chapter_subtitle: ["How Create's machines work together"]
+	chapter.13005DD3F1B20393.title: "Workshop Guides"
+	chapter.1367DC18371A5819.chapter_subtitle: ["Your first night, and the morning after"]
+	chapter.1367DC18371A5819.title: "Getting Settled"
+	chapter.198809D9C5C8E423.chapter_subtitle: ["Learn to cook, then cook everything"]
+	chapter.198809D9C5C8E423.title: "The Kitchen"
+	chapter.19C767741860ECDE.chapter_subtitle: ["Every fish, where it lives and how to land it"]
+	chapter.19C767741860ECDE.title: "Fishing"
+	chapter.286D2C03D5940601.chapter_subtitle: ["Things that fly, float, roll and occasionally land"]
+	chapter.286D2C03D5940601.title: "Aeronautics"
+	chapter.2C737E096BA3753F.chapter_subtitle: ["Coins, licences and imports, still a plan"]
+	chapter.2C737E096BA3753F.title: "Trade"
+	chapter.35FB1607E7E946C1.chapter_subtitle: ["Ideas to borrow, in any order"]
+	chapter.35FB1607E7E946C1.title: "Building and Decoration"
+	chapter.36A33646E7A0E225.chapter_subtitle: ["The second tier, still being designed"]
+	chapter.36A33646E7A0E225.title: "Brass"
+	chapter.3C0C27A44A71E2FB.chapter_subtitle: ["The whole pack on one page"]
+	chapter.3C0C27A44A71E2FB.title: "Overview"
+	chapter.41517429E17C7296.chapter_subtitle: ["Pack a bag, find a horse and see what's past the next hill."]
+	chapter.41517429E17C7296.title: "Out and About"
+	chapter.4451E218F5794F82.chapter_subtitle: ["The fifth tier, mostly undecided"]
+	chapter.4451E218F5794F82.title: "Fluix"
+	chapter.45B792B42108CFA1.chapter_subtitle: ["The third tier, still being designed"]
+	chapter.45B792B42108CFA1.title: "Steel"
+	chapter.532F81B77516D191.chapter_subtitle: ["The fourth tier, in outline only"]
+	chapter.532F81B77516D191.title: "Electrical"
+	chapter.5A821D4BCF687119.chapter_subtitle: ["Seven of them, and thirty ways to make them worse"]
+	chapter.5A821D4BCF687119.title: "Guns"
+	chapter.6422EEA67A0C9C99.chapter_subtitle: ["The finale, name not final"]
+	chapter.6422EEA67A0C9C99.title: "Computation"
+	chapter.64E183401BCC2C7B.chapter_subtitle: ["Scrolls, schools and a cauldron you should not look into"]
+	chapter.64E183401BCC2C7B.title: "Magic"
+	chapter.715AE6A368494852.chapter_subtitle: ["Look closely, take a picture, leave everything where it was."]
+	chapter.715AE6A368494852.title: "Wildlife and Photography"
+	chapter.74F1FC4D77082EC8.chapter_subtitle: ["Old things with useful habits. Finders keepers."]
+	chapter.74F1FC4D77082EC8.title: "Artifacts"
+	chapter_group.05621ACDAA4F8CF6.title: "Ideas"
+	chapter_group.30F9C72AF818266D.title: "Main Progression"
+	chapter_group.35A4746F8379CBEE.title: "Start Here"
+	chapter_group.411D6FF2A029B620.title: "Help"
+	chapter_group.4A2630D7278C6CC1.title: "Collections"
+	chapter_group.51187CE7A93D9FA1.title: "Side Paths"
+	chapter_group.708B75D444B259EE.title: "Trade"
+	image.0025516381F0685C.title: "One or two finds"
+	image.00577FE871A0CE21.title: "&7[ 4 Coke ] >\nCoal in a coke oven. It\nalso gives creosote to\nburn and gas that needs\nan exhaust."
+	image.0090FA070EA01B7D.title: "&7No arrows. Everything here is open from\nthe first minute, in any order."
+	image.00B0A86EDAA803BF.title: "&7To decide: should each step\nof parts need a tier machine?"
+	image.00DB2E3E2CBDA8C5.title: "&7[ Coil recipes ]\nSteps that only a powered\ncoil can do."
+	image.01179890CB0ECD7A.title: "Still to come"
+	image.0135622EB278B83E.title: "A Station or Harbour"
+	image.016C47C6F9CBEE6C.title: "Cheap"
+	image.01A3B1BD94FD9339.title: "&7Left for other pages: the Toolbox and\nlabels are in Building, backpacks and\nwaypoints are in Out and About."
+	image.01A58191E3454C37.title: "&7[ 1 Sky stone dust ] >\nCrushing gives the stone\nback, so it's a loop to\nautomate rather than a\npile to mine."
+	image.01B92D8A1B2F3142.title: "Boots"
+	image.01D11AF26EC8D54D.title: "Staff"
+	image.02041AC7857CE234.title: "Worth a Slot"
+	image.0231CD927213B4DE.title: "Artifacts"
+	image.0256F03FE2EE1A16.title: "&7The hand-crafting quests moved here\nfrom Workshop Guides. Players opened\nthis chapter owning no machine, and\nit asked them for four farms."
+	image.02AFAA8D5260986F.title: "Rice and Rolls"
+	image.02B207039FEBAB94.title: "&7Left and right can be done in either\norder, but only the left is needed\nfor brass. Tiles that repeat, like\nthe second fan, are links."
+	image.02FD0D1C1CC0BF59.title: "Special trips"
+	image.0375553678D0EEC2.title: "Cold Ocean"
+	image.03A9A92785702083.title: "Wheels"
+	image.04334DB5E76AE548.title: "&7The last stretch"
+	image.044CCD3A0C937EB1.title: "All the Parts"
+	image.046C369B4DDC204B.title: "&7[ New ground ]\nOil. Find it, pump it, distil it, then\nturn it into plastic in a heated vat."
+	image.04D68A24E375D8A0.title: "Your First Spell"
+	image.04D718384DEACD89.title: "&7These use the mod's own\nadvancements, so they tick\nthemselves. All optional fun."
+	image.055DD6AF60BB358C.title: "&7[ Other generators ]\nWhich of the Mycelial\nGenerators stay, if\nthere's to be one main way\nto make power."
+	image.06048DA0308640CB.title: "The Nether"
+	image.061629BABC6570F2.title: "All Fifteen Breeds"
+	image.0633FB789C125E18.title: "&7[ A safety net ]\nIf a resource turns out\nscarce after the world is\nmade, a card can fix it."
+	image.069F802A8D66EDCC.title: "&7Above: slow, careful guns.\nBelow: close and fast ones.\nTiers run left to right."
+	image.06D879F64BBC8664.title: "&7Arrows go from a machine to the job\nit does. The four supplies used to\nhave none. Goals still count in any\norder. Only the finish waits."
+	image.0701933BF70884FF.title: "People to Know"
+	image.075441FFEF27DD0B.title: "Soups and Stews"
+	image.0787E0F4660E3C5E.title: "&7For you to decide"
+	image.07972CEDC26F58DA.title: "Hands"
+	image.0798C65E5E7695AC.title: "Lightning"
+	image.07CCE9CF9A3E7EFC.title: "Fish Off the Fire"
+	image.07DC44AC7D068962.title: "Nether or workshop"
+	image.07F652A1F08CF35E.title: "&7[ Zinc Machine ]\nDeposit mining, so ore stops running out, and Massive\nTurbines."
+	image.081E68392039CA06.title: "On Land and Water"
+	image.08639BCF054FCF18.title: "Common"
+	image.0875C4886FE2EC51.title: "A Garden or Greenhouse"
+	image.08A9E5632F54A8C6.title: "&7[ A little FE ]\nA Pitiful Generator runs\nthe AE2 charger. Nothing\nelse here needs FE."
+	image.090A845558908E29.title: "Carry More"
+	image.093C9FB34CBCB1E3.title: "Andesite: Made or found parts"
+	image.09AC5F7965EB2F1A.title: "By Hand"
+	image.09F8A5B9DE3B4C1D.title: "A Room That Looks Lived In"
+	image.0A31387C2E941657.title: "Draft"
+	image.0AA502976F0A0F25.title: "Radio"
+	image.0AABE6C09C402AD4.title: "&7[ Licence ] >\nBought once for each\ntrade, such as farming,\ncooking or mining. It allows\nselling those goods."
+	image.0B2B79AF0E5CA9B0.title: "&7[ The branches ]\nTwo ideas: one from\nIndustrial Foregoing, one\nfrom the End. Neither is\nsettled."
+	image.0B45FBB9ADA918EA.title: "&7[ 2 Meteoric Slurry ] >\nDust and water in a mixer.\nFirst new fluid."
+	image.0BADF3687A15C5A9.title: "Computation: still to come"
+	image.0BB12F4EC19DC4C2.title: "&7From your first list: Via Romana, Quark,\nTorchmaster, Carry On and the two\nbiome compasses aren't in the pack.\nCompass and map went too: the minimap\nalready shows position and biome."
+	image.0CD997B2E860BEBA.title: "Storage You Want to Show Off"
+	image.0D3D1427508790EC.title: "Lift"
+	image.0D3F412F2A039C44.title: "Plates and Salads"
+	image.0D57799808CF4451.title: "&7Arithmetic"
+	image.0D78259F618F1D9B.title: "Mineshafts and dungeons"
+	image.0E01D4264AC006AA.title: "&7[ How it works ]\nFeed the computer scanned samples of many\ndifferent things."
+	image.0E656AE5C4E1C2D4.title: "&7This page used to be half hand-\ncrafting. That's in Chapter 1 now.\nThis is for looking things up while\nyou build, and gates nothing."
+	image.0E6C0762AD34EB18.title: "Locomotive"
+	image.0E733AA0C1312D50.title: "&7One-step cooking, kept apart so the big\ngrid below is only real dishes.\nTwo mods each have a Cooked Duck. Both are here."
+	image.0EE1D2D9B7C77848.title: "Computation"
+	image.0F1F1183A07C0059.title: "&7[ 8 Steel Machine ]\nMilestone. Opens the\nbigger steelworks and oil."
+	image.0F4CECE174FF8B60.title: "&7Getting the first electricity"
+	image.0FAE68426306C336.title: "Thrust"
+	image.0FC4B49880BA6F7C.title: "Go Somewhere Special"
+	image.1016D163D3F5A82D.title: "&7Opens with the Locomotive\nMachine. The assembler, wheel,\nswivel, spring and handles all\nneed it."
+	image.1017BC4711160EC9.title: "Walls Worth Looking At"
+	image.106853BF979C6D67.title: "Fluix: still to come"
+	image.109037A01CAB993D.title: "&7Food and bed used hidden goals, so a\nclick showed nothing. Food is now a\ncampfire. The bed asks you to sleep,\nso any colour counts."
+	image.10BF226AB101DBCB.title: "&7Gears are pages that aren't built. They're optional,\nand their names open the plans without ticking\nanything. When a tier is ready, swap its gear for a\nhexagon with its machine as the goal."
+	image.10E1ED9B7907C1BB.title: "&7[ Crafting on request ] >\nPatterns that call a\nCreate line, so old\nfactories keep their use."
+	image.110201DF142F5B1A.title: "&7[ Oil at sea ]\nIs it findable with the\nscanner? If not, add a\nsmall deposit structure."
+	image.1160CC87F0B91301.title: "&7[ For and against ]\nIt rewards everything the player has built and\ncollected. Nobody has tested it, and the scanning\nmod's part in it needs checking."
+	image.11868C8E4E29017A.title: "Alloy and Mechanisms"
+	image.12CDF2792AC5F3CB.title: "&7[ The tool ]\nNone chosen."
+	image.12D15430E4F7E842.title: "Making It Stronger"
+	image.13067E0E1C77B2E2.title: "Digging"
+	image.135777DC2C8906A5.title: "&7[ New ground ]\nNether vines, harvested by a moving machine, then\nlava. The quest should offer several ways to get\nlava."
+	image.136798E0E1EA1857.title: "Tonight"
+	image.1367FD2A54421FBC.title: "Tomorrow"
+	image.137005BACD9A5942.title: "&7Main line: Precision Mechanism to Brass Machine"
+	image.1378403AA14720AF.title: "&7[ New ground ]\nNot chosen."
+	image.13AB02CC36665261.title: "&7Not decided"
+	image.13EF4B342237539E.title: "&7[ 2 Fireproof bricks ] >\nBlast ordinary brick\nblocks. Decided: no\nfireclay deposits."
+	image.141E7B692AD55D01.title: "&7To decide: the Upgraded Saddle costs\ndiamonds, and carts, horseshoes and\ngliders all sit behind it. It gives\nhorses something to save for, but it\nkeeps carts out of the first\nevenings."
+	image.14AAC16FBC6093E6.title: "&7[ 3 Charged certus ] >\nThe one step that needs\nFE. A good place to teach\nthe charger."
+	image.14EA119FB0E1676A.title: "Orb"
+	image.15758C4B51634F68.title: "&7This part was meant to open with\nthe Brass Machine. That gate isn't\nbuilt, so only the bastion slows it."
+	image.1589149FBC401A63.title: "&7Sell"
+	image.163AD55A6100A450.title: "&7Floating is in the physics, but\nhow well a hull floats is\nuntested. Try a small raft."
+	image.166ED17FA2EE1263.title: "&7Fan and millstone need Create power, so they\ncome later. No line to the Create chapters yet.\nDecision: should they have one?"
+	image.16880AC46F97F1E4.title: "&7[ The Moon ]\nThe end of the main line,\nand the last quest in the\nbook."
+	image.17CAD0D08318CF47.title: "Basic materials"
+	image.17E7229BE2ADAFDC.title: "&7Needs the Artifacts mod, which is\nnot in the playtest pack yet.\nNothing here can be finished until\nit is added."
+	image.1822EC93BA676E47.title: "Shipwrecks, ocean ruins and buried treasure"
+	image.183E837A4E2A8EDA.title: "&7[ Risk ]\nGoing past the speed limit may\nbreak Create's balance. Playtest\nit before gating much behind it."
+	image.185EB8EB3799E211.title: "&7[ A meteorite ]\nThe compass from chapter\n1 finds one. Its certus\nblocks are the free start.\nNo budding certus, so\nmore has to be made."
+	image.18E96A097193188E.title: "Snow and Mountains"
+	image.195817734FD7C54D.title: "Flight"
+	image.1977713D0E4DD8C0.title: "Swamps"
+	image.1A2CA3E3A5CF2A56.title: "&7Before the first quest"
+	image.1A3E217230176EA6.title: "&7The first five quests keep their wording and IDs.\nTwo facts corrected in the knife quest: ham from\npigs about half the time, and only some animals.\nThree of the five had no text, so those are new."
+	image.1AE087B98B93C00A.title: "&7Eight upgrades that change how a\ntrip goes, cheapest on the left. Not\na full upgrade collection: the rest\nare mostly furnaces, filters and\nstack sizes, which suit a storage\npage better."
+	image.1AE913A74B6563C3.title: "&7[ How it works ]\nLines that do sums with numbers as items."
+	image.1B1333E4139AEE52.title: "Routes"
+	image.1B20A582FD988E2F.title: "Steel"
+	image.1B5FD0DC6C7BB150.title: "&7[ Industrial Foregoing ]\nThe machines that need FE\nand plastic."
+	image.1BCE7604BA8B824D.title: "&7Not decided"
+	image.1BE042F5BBBD97C8.title: "Electrical: still to come"
+	image.1BE726AC5EDEF9FA.title: "Uncommon"
+	image.1C6676FB4BC5DC9A.title: "&7[ The mechanism ]\nNo recipe and no final\nname. \"Electrical\" is a\nplaceholder."
+	image.1CBF4223B0C83C36.title: "Western"
+	image.1CFCD06FDEF7A8DE.title: "Aeronautics"
+	image.1D58A77413D35466.title: "&7[ One quest per licence ]\nThe goal takes the coins, the\nreward is the licence. The quest\nbook is the shop counter."
+	image.1D6887C9538E8A0B.title: "&7If the brass tier later makes\nelectron tubes harder, the\nDisplay Board moves with\nthem. Check it then."
+	image.1DF2E9DBD09E04E5.title: "&7[ 5 Hot air ] >\nThe blast stove runs on\ncreosote at first, then on\nthe furnace's own gas."
+	image.1DFCF4430C90186A.title: "Steering"
+	image.1DFD8272F09BE3B5.title: "Never Run Out"
+	image.1EE0319899D06925.title: "&7Trade runs beside the main line and never on it. No main recipe will\nask for a coin. It's for speeding up, for skipping work you dislike,\nand for selling what you have too much of."
+	image.1EF3E68A3CE21597.title: "Copper"
+	image.1F6AB5B5EC36CFB5.title: "&7[ Why first ]\nPlastic is wanted again in the next\ntier, twice."
+	image.1FCC8DF72B7CF73F.title: "&7[ Way in ]\nProcessors from the\nElectrical tier's chip line."
+	image.202135837178E342.title: "Make It Go"
+	image.20DAA6B7AB0FCA60.title: "&7For you to decide"
+	image.20E073DBE0B7DC46.title: "Copper"
+	image.213518A8B79A1153.title: "Power"
+	image.217402317D1FA491.title: "Before You Go"
+	image.22BDF8EA4FE52E4E.title: "Keep a Horse"
+	image.22C4270253613203.title: "&7[ Moving ] >\nImport, export and\nstorage buses, joined to\nthe Create lines that\nalready run."
+	image.22F44DE2BDF0CE70.title: "&7[ Which idea ]\nI'd try training runs first:\nit gives the side pages a\npart in the ending."
+	image.23152BB8BE1BF8C1.title: "&7[ New ground ]\nCold rooms."
+	image.2348088FD7072A8D.title: "Hands"
+	image.234A11875C1BA315.title: "Evocation"
+	image.237A230CE2030C16.title: "&7What it hands on"
+	image.238E99125B1910D7.title: "Trick Shots"
+	image.23A71D1F94CDDD42.title: "&7[ Already familiar ]\nCertus, sky stone and the\ncharger all came up in the\nbrass tier."
+	image.23CD7252A4967270.title: "Modifiers"
+	image.24FA16FA9AB811FB.title: "&7Market"
+	image.25023D0F90738AFF.title: "&7The first spell needs only copper,\npaper and a looted scroll,\nso this opens on day one."
+	image.251056009BBE5C96.title: "&7A furniture mod and a string\nlight mod from the early\nideas aren't in the pack,\nso nothing here needs them.\nTo decide: add them, or let\nthis list stand?"
+	image.254696D329D089BD.title: "Three or more"
+	image.259BC48751CA7C57.title: "Old and Unfriendly"
+	image.265156EAC056FF46.title: "&7Columns are rough, from the game's weights:\ncommon 40 or more, uncommon 20 to 30,\nrare 8 to 15, very rare 5 or less.\nKoi and Clams replace about one catch\nin seven, everywhere."
+	image.272DB8297B822CBA.title: "&7[ Copper branch ]\nMixing, spouting and piping\nare used in nearly every\nstep below."
+	image.273E53717F4849CC.title: "&7Four short lists, no order. Gears are\nadvice you tick. Squares are items\nto make, so a click shows the recipe."
+	image.2749884D0A109EB8.title: "&7[ Shop mods ]\nIf quests are the counter,\nare the parked shop mods\nneeded? I'd say no."
+	image.275C3F7EBD780228.title: "&7[ 6 Molten steel ] >\nIron, flux, coke dust and\nhot air. Pipe it straight to\nthe spout."
+	image.2760FF8EB836F35D.title: "Found while exploring"
+	image.28EE75F6A6D431F5.title: "&7No rewards anywhere on this page.\nDecision: does cooking everything\ndeserve a trophy? Sixty is a guess."
+	image.290AE72E0EAC6A30.title: "&7It is all luck: most places give a\ncertain artifact only 2 to 10 times\nin 100 chests. That is why nothing\nelse in the book asks for one."
+	image.29166C1255CE55FA.title: "&7No rewards. The finished\nroom is the reward."
+	image.296E83560283CF62.title: "&7The horse medkit has no quest. It\nneeds a Regeneration potion, so it\ncomes much later than everything\nbeside it."
+	image.2975FB4510081C0A.title: "Necklace"
+	image.2995EE0C1342F32B.title: "&7[ Motors and pumps ]\nRotation where a shaft\ncan't reach. A motor must\nalways return less than\nthe alternator used."
+	image.29BCF46C978DBE7B.title: "Savanna and Desert"
+	image.2A970D3CFEDD725E.title: "Enchanting by the Bucket"
+	image.2AA4764AF02365FE.title: "Tips and Tricks"
+	image.2AA7E32A4F34EC1A.title: "&7[ Machine names ]\n\"Aviation\" and \"Frosium\"\nare placeholders."
+	image.2ACFC66B6BB11A1F.title: "&7Beside step 3: making certus"
+	image.2AD02D7CD598E93B.title: "Andesite: Raw parts"
+	image.2B324840DC6578C0.title: "Controls for a console, all brass"
+	image.2B79D16BDD0E9918.title: "&7[ Branch A's name ]\n\"Relay\" is a placeholder.\nNames must be final\nbefore the official world."
+	image.2BB69896FFA9089F.title: "&7[ Late tools ]\nLaser drills and Infinity\ntools are off. They could\nreturn here."
+	image.2C4A4F06B94A9414.title: "&7[ Electric heat ]\nYou liked an electric Blaze\nBurner. The only one\nfound gives normal heat,\nnever superheat."
+	image.2C4E692075D7934B.title: "&7[ Processors ]\nBoard and silicon make the\nAE2 processors, so Fluix\ncan't be skipped to."
+	image.2C57BC8554FD14F0.title: "Andesite: Stonecutter"
+	image.2CDE8CC4E238B8BB.title: "&7Photos are never a goal, so nobody\nis stuck on a bad shot. Photo\nunlocks were read in the code.\nPlease try one with each camera."
+	image.2CF56016199727AB.title: "Fluix"
+	image.2D5C3EB121632D6A.title: "Very rare"
+	image.2D932BA86ABD5655.title: "&7Columns are schools.\nRows are equipment slots.\nBlanks are real: the mod has no\nstaff or book for that school.\nNot in the grid: general books,\nboss prizes and the ninth school."
+	image.2E036663B93CA397.title: "Strongholds and ancient cities"
+	image.2E2133496EAD46C8.title: "&7Two ideas for the hard part"
+	image.2E31C076AFB8A446.title: "Fields and Farms"
+	image.2E8DE93A08D52EDE.title: "&7[ Side page ]\nFlying already has its own guide,\nso this can stay short."
+	image.2EE2EA0F51B77367.title: "Rune"
+	image.2EEC0967C656AAFF.title: "&7How money moves"
+	image.2F4F12A13C940DAB.title: "River or pond"
+	image.2F59FD656B1062C4.title: "Find Them"
+	image.2F5A6F6E5B59B1AC.title: "Light a Room"
+	image.2F5F18F52464F9BF.title: "Trade, later"
+	image.2FB85CA4FA343AF3.title: "Locomotive"
+	image.3015523AD4B968A2.title: "Pillager outposts and mansions"
+	image.3067F1190CCE65E1.title: "Focus"
+	image.310A84D340BE7F00.title: "Three or more"
+	image.3172C0DEAD5451B0.title: "Jungle"
+	image.317A8D2CC1B5F80B.title: "&7For you to decide"
+	image.317E1AFAB23C7531.title: "Baking and Sweets"
+	image.31CD4E65FAE7F994.title: "&7[ Lead ]\nComes from ordinary ore, because deposit mining isn't\nopen yet."
+	image.32208DB70A1E728D.title: "&7Also left out: the plain horse\n(always swapped for a breed), zombie\nhorse, starshell turtle (its forest\nis not installed), golems, villagers\nand monsters."
+	image.3273264DE2C10776.title: "&7[ What the tier opens ]\nBeyond the network itself,\nnothing is listed."
+	image.32EB7E35D2088B63.title: "&7Cryogenic"
+	image.334ADACE7D7ED28D.title: "Guns"
+	image.335C62DA2336537E.title: "Write Your Own"
+	image.335CDD464E50C6CB.title: "Other"
+	image.339F99124EA8C5F2.title: "Your First Balloon"
+	image.34286C03EABF7B51.title: "Take Your Time"
+	image.34287D5339A01ABF.title: "Get Close"
+	image.34B79CADAEE2CBF1.title: "&7The three line rewards are the ones\nyou agreed. Nothing else on this\npage gives a reward."
+	image.34BFC85E5C20CD2B.title: "Brass: still to come"
+	image.34DAE1327AAA50E8.title: "Every Dish"
+	image.353FC6C9CEE3C362.title: "&7The chip line"
+	image.3576F9EB9A81B025.title: "&7Left out: only the Mimic Spawn Egg,\nwhich is creative only. All 48\nartifacts are here."
+	image.3596434AF7AB3E4F.title: "Make It Happen"
+	image.35FD2F2B62A5682F.title: "&7[ 8 Brass Machine ]\nMilestone. Opens arms,\nsequenced gearshifts,\nspeed controllers, brass\nfunnels and tunnels, the\ntrade station and\nEnchantment Industry."
+	image.376C80F9110B1D0F.title: "&7Each circle is the first thing to\nread in its row. No arrows, because\nnone of these needs another."
+	image.38F30D98DA972301.title: "&7No reward yet. Decision: is there\na trophy worth giving?"
+	image.3A1B476D99BBF8E9.title: "&7[ The hard part ] >\nSomething that asks for\nthe whole factory at once.\nNot chosen, see below."
+	image.3A4CF09174C6E78D.title: "Fire"
+	image.3AA535445A6035D2.title: "&7Each item goal is the first or key item of its page,\nso most of the map fills in as people play. Artifacts,\nTips and the unbuilt tiers are ticked by hand."
+	image.3AABAEE0872481DD.title: "Other"
+	image.3AE7AD6932A96AC8.title: "&7[ 1 Cast iron ] >\nIron and coal, pressed\nwith heat. Enough for the\nstarter equipment."
+	image.3AF019452012D382.title: "One or two finds"
+	image.3B17C281D4FE3BAF.title: "&7[ What machines open ]\nSteel, Polymer, Aviation and\nFrosium each need a clear\nlist."
+	image.3B3DFA1891C1C700.title: "Head"
+	image.3B5CF3767DE76166.title: "&7Two mods each have a Catfish and a Piranha.\nThe gear warns players which row wants which."
+	image.3B848D6193C980CE.title: "&7[ Opens ]\nThe Industrial Foregoing machines\nthat are staying, and probably\nBuzzy Beez."
+	image.3BA6A4B0FB597CD2.title: "&7[ 3 Magnets ] >\nNickel, steel and silicon.\nNickel is the only new metal\nin this tier."
+	image.3BC5A57B363365C8.title: "Bugs and Snails"
+	image.3BD468E08625B5C5.title: "&7[ After the Moon ]\nDo the other planets\ncount, or is the Moon the\nfinish?"
+	image.3BDF00169F67057B.title: "Books for Any School"
+	image.3CD1669A4FD6316F.title: "&7Why it's shaped like this"
+	image.3D08A66052A6E22D.title: "Brass"
+	image.3D29A90ACBFD9AB7.title: "Learn to Cook"
+	image.3DBC67E5E597D14F.title: "&7Not decided"
+	image.3DFD6A0A779217C2.title: "&7Names are links to pages. They were checked in the\nmod's code but not clicked in game yet."
+	image.3E02BC83FC740714.title: "Sensors"
+	image.3E151CE29C357203.title: "After the Locomotive Machine"
+	image.3E3D68B184B66940.title: "&7Belts, glue, drills and trains each\nhave more to them. Trains and flight\nbelong in their own chapter."
+	image.3E962F8288280C0B.title: "Basic materials"
+	image.3EB2EB7BDB2A0628.title: "&7Only the milestone is chosen. The rest of this page lists what a plan\nwould need to answer."
+	image.3EEB82C3B3E42920.title: "&7No machine gates here yet.\nThe Nether, Ancient Cities and\nnetherite do the pacing instead.\nTo decide: gate the Scroll Forge?"
+	image.3F4595CC6223D367.title: "&7Only the tick finishes the tree farm.\nThe oak slab is optional, there so a\nclick shows a recipe. The book can't\nask for 'any slab' and do that too."
+	image.3F762886864AF0AA.title: "What Holds It Together"
+	image.3F83DE0E142BE645.title: "&7[ 6 Electron tube ] >\nMolten iron is spouted on.\nFirst use of the foundry,\nwhich an ordinary Blaze\nBurner can heat."
+	image.3F981C3F9DD77028.title: "Damage"
+	image.40787CF37442A5B7.title: "&7[ 5 Rose quartz ] >\nPolished by putting Ionised\nRedstone on certus. This\nreplaces sanding by hand."
+	image.4079BDC844C7952E.title: "&7[ Blank board ] >\nPlastic and gold."
+	image.4112A69C1191AA8D.title: "Caves"
+	image.414B10550EB575E8.title: "&7[ Which goods ]\nThe earlier list ran to\nabout 130 cards. I'd start\nwith 20 to 30."
+	image.415CDAB634DC1926.title: "&7[ Milestone reward ]\nThe plan gives 16\nPrecision Mechanisms. The\nnew rule is no mechanisms\nas rewards. I'd drop it."
+	image.41E6EF3F0B42B9DB.title: "Worth Carrying"
+	image.429A5F3E59CC5B10.title: "&7The mod's own guide book needs\nPatchouli, which isn't installed.\nThis page has to teach it all."
+	image.42C114D09AF115A7.title: "&7[ Coolant ]\nWhich fluid cools the\nmechanism. It has to be\nrenewable."
+	image.42CBBC13BD900D10.title: "Learn to Fish"
+	image.42EACB728F75F29F.title: "&7Across is where you wear it. Down is\nwhere you have the best odds of\nfinding it, easiest trips first. The\ncampsites can give any of them, so\nnobody is stuck on one place."
+	image.437AFACE764E884C.title: "&7[ Branches ]\nNone planned. An Ender\nmechanism has been\nmentioned."
+	image.4389E02C44E1EE76.title: "Steel: still to come"
+	image.43A785838BF5A523.title: "Building"
+	image.44687B94A0202DA8.title: "Workshop Guides"
+	image.448B2415F8736448.title: "&7Left out: dyed and copper\nversions of the same part.\nThey only change the look."
+	image.44F38A5B824423AA.title: "Where to next? Click a name to open its page"
+	image.453137354F31E88A.title: "&7[ Deposit mining ]\nThe mod for it isn't in the\ntest pack yet, so branch B\ncan't be written until it is."
+	image.45E9CD826003C961.title: "Handling"
+	image.45FB00786D2DF4B5.title: "Blood"
+	image.4641A244239980D0.title: "Once You Have Brass"
+	image.468E3781E9B6E945.title: "On impact"
+	image.46FFFBCF41006FDD.title: "&7These parts only need brass\ntoday. Avionic Mechanisms\naren't in the pack yet.\nTo decide: which parts should\nwait for them?"
+	image.4739D02AD614D875.title: "Four Supplies"
+	image.4771A3EC0732E4EC.title: "&7[ Rocket ] >\nBuilt with Ad Astra's\nmachines, on FE at full\nsize."
+	image.478F831EB966474E.title: "Anywhere"
+	image.48019C187A8757D9.title: "&7Rows are the job a part does.\nLeft half opens with the\nLocomotive Machine, right half\nwith brass."
+	image.482246ED5FAA696E.title: "&7Avionic"
+	image.48268DC925AB762A.title: "Three or more"
+	image.4897090BA5A68D6F.title: "&7[ Lead Machine ]\nPackagers, frogports, factory gauges and\nComputerCraft. This is where a base starts to run\nitself."
+	image.48EEFABC6E7AF34E.title: "Eight Schools"
+	image.4936483F7C37807C.title: "Rare"
+	image.49462FBEEB0C94FD.title: "Hat"
+	image.49589358150A86E3.title: "Pasta"
+	image.49EEBE5B4C17CAEE.title: "Belt"
+	image.4A694A72833B9AE0.title: "Head"
+	image.4A78FA484AE64E2D.title: "&7[ Wires ]\nCreate Crafts and\nAdditions is the plan, but it\nisn't in the test pack yet."
+	image.4ABA42D610A8CF63.title: "&7This needs a proper way on to the\nbrass chapter once it exists. The\nCharger left this page: nothing uses\nit yet, so the brass guide should\nintroduce it."
+	image.4BFE491215411786.title: "&7[ 7 Precision Mechanism ] >\nStarts from an Axial\nMechanism, so the chapter\n1 line still matters. A\ndeployer holds the\nscrewdriver."
+	image.4C10054D3537EC02.title: "&7Rows are where to look. Left to\nright is roughly common to rare. It\nis a guide only, because the odds\nchange from biome to biome. To test:\nwhether cats turn up in our\nvillages."
+	image.4D6DE4D84BB434E4.title: "Rivers"
+	image.4D7DE4934414CAEE.title: "&7First steel, with no steel to start from"
+	image.4DCD5FC1F070B927.title: "Ready for Chapter 1"
+	image.4DF265756EE98C99.title: "&7Each animal ticks when its Field\nGuide page opens, by spyglass or by\nphoto. A hidden advancement does it,\nwith one line per animal. Killing\nnever counts."
+	image.4E18BF48216330CA.title: "Bigger Ideas"
+	image.4E2707908E4EDAB6.title: "&7To test: Lucky Scarf and\nSuperstitious Hat are reported to\ngive no bonus in a newer version of\nthe mod. The Chorus Totem may drop\nyou on the Nether roof."
+	image.4E382768A2F3F66A.title: "&7Room for more rows below.\nA kitchen row was left out\nbecause cooking has a page."
+	image.4E38B1FD975B2EAB.title: "Feasts"
+	image.4E93F5D0623E7E10.title: "&7[ First furnace ]\nBy the files, coking makes\nvery little creosote. Time a\nstart from empty tanks\nbefore writing step 5."
+	image.4EE2412BE6DB605F.title: "Special trips"
+	image.4EE7062C5F0CCF80.title: "&7Branch B: Magmatic Mechanism"
+	image.4F0968B4F1EED3EB.title: "Go and Look"
+	image.4F11C50FD2D6C567.title: "&7[ Alternator gate ]\nThe turbine's generator\nneeds its own gate, or\nelectricity arrives two\ntiers early."
+	image.4F29F8BC36BB516E.title: "&7This page is a plan. The start of the tier is worked out, the\nbranches are only sketched. Read the top row left to right: it\nanswers how to make the first steel when every steel machine\nwants steel."
+	image.4F5C10F4C5560347.title: "&7[ The tier's tool ]\nEvery tier so far has one.\nThis one doesn't."
+	image.502D03E6A0D5BEE1.title: "&7Balloon first: it hovers while\nyou think. Planes and\nhelicopters punish mistakes."
+	image.50468B6A0B46C313.title: "Temples, igloos and ruined portals"
+	image.50AFA1B850D7F9D8.title: "&7What the page would hold"
+	image.50D30B8090CE7A53.title: "&7Left out: Fairy Dust, Heavy\nBolt and Infinity. The mod has\nnames for them, but no items."
+	image.50FEEF6A1FDF75EA.title: "&7[ Turbines ]\nThey turn here. Their electricity waits for the\nElectrical tier."
+	image.510698EBAFBDA1BB.title: "Ocean or beach"
+	image.5160FE1F3BF83750.title: "Machines That Move"
+	image.517AE92812B9A58B.title: "Mushroom Fields"
+	image.5188A4DAAD2761FA.title: "&7[ Milestone ]\nThe ME Controller. The\nnetwork starts here and\nnot earlier."
+	image.518CE399DAF285F1.title: "&7A possible order  (my guess, not agreed)"
+	image.518F31435CBEAE90.title: "Know Where You Are"
+	image.51BDA2ED4A5BAAD1.title: "Power"
+	image.51BDD26D14B08164.title: "&7Difficulty is a count, not a taste test: how\nmany different hard-to-find things a dish needs,\ntraced through its parts. Create, Nether and\ndungeon dishes go last whatever the count."
+	image.51DFCD7088358949.title: "After the Locomotive Machine"
+	image.52BE1030E721EBC6.title: "&7Missing on purpose: a checklist of\nevery place to find. It would suit\nthis page, but world generation is\nnot locked yet, and one place that\nnever spawns would spoil the set."
+	image.5313F745B9E62851.title: "&7Rows are the job it does.\nColumns run from cheap parts\nto Nether and deep sea parts.\nThe order is my judgement."
+	image.535C1AB9D6A6634E.title: "Basics"
+	image.53B7A3B312538AE8.title: "Nether or workshop"
+	image.53BD501303CC0F89.title: "Magic"
+	image.53F1D108BDA0D99D.title: "&7[ Make too much ] >\nAny farm or line can end\nup here."
+	image.5464693410D4425C.title: "&7[ 4 Ionised Redstone ] >\nSlurry and charged\ncertus. The crystal comes\nback, so it's another loop."
+	image.54666D2298EAE386.title: "&7[ 2 Tesla Coil ] >\nOne automated recipe step,\nand it must never need a\nmagnet itself."
+	image.549BC948BE11A993.title: "Ice"
+	image.54D5D3EEDF9997CC.title: "Moving Items"
+	image.54DC0CCCFBECA6B8.title: "Special trips"
+	image.54F72F1B080434B8.title: "Things That Move"
+	image.550755678F10E813.title: "Special Finds"
+	image.554E1C11645A752D.title: "&7[ One broken recipe ]\nA chip part still needs\naluminium, which the pack\ndoesn't have. It blocks the\nwhole line."
+	image.5578BCC46F4E717F.title: "&7Lines only where one thing\nreally uses another: barrels,\ntable, brush, and the\nturn table and pulley."
+	image.557C4EA64485EFB5.title: "&7[ 7 Steel Mechanism ] >\nStarts from a Precision\nMechanism. Steel, coolant\nand lava are poured on,\nthen it's pressed."
+	image.56424EF700E272E4.title: "&7Training runs"
+	image.5682575816D515F6.title: "With brass"
+	image.56C26D31FD34C697.title: "Optional junk"
+	image.56E1E79B266137E6.title: "&7[ Never a gate ]\nSomeone who ignores\nmoney must still finish the\npack."
+	image.57253B2413F21090.title: "&7[ Opens ]\nFrostworks: machines past 256\nRPM, and rotation stored as liquid\nnitrogen."
+	image.577923885E875EAE.title: "&7[ Steam and turbines ]\nBigger versions of what the brass tier built. No new\npower source, so the player spends the effort on\nsteel."
+	image.57E3A2F9636A8DC8.title: "&7[ The tier's power ]\nSteam engines replace a field of water wheels here.\nProbably a row of its own, since every branch wants\nit."
+	image.57F375A5ADE4975A.title: "Ender"
+	image.583D32C8FCCFA076.title: "One or two finds"
+	image.58828758EA5BF9B8.title: "Pony"
+	image.589A38677253D231.title: "Swamp"
+	image.58E8AA2A95CC00C4.title: "With brass"
+	image.5924370056483FD6.title: "Book"
+	image.595BCE4CFC81A025.title: "&7The main path is the middle row. The top row has\nno lines because nothing on it waits for the path.\nCopper sits on the path because brass needs fluids."
+	image.599F61987EC6FB33.title: "&7[ New ground ]\nNether wart and glow berries, plus pulp from plants.\nTwo fluids go into each mechanism."
+	image.59ED304A5906E55A.title: "&7[ Spend ]\nOn imports, conveniences,\nor melted back into metal."
+	image.5A489B5BE37D9F5E.title: "&7[ One quest per raw good ]\nA card, bought once, then that\ngood can be ordered again and\nagain. Dirt, sand, stone and so on."
+	image.5A52A93F6C2692D7.title: "&7To decide: there are two duck mods,\nso two Ducks. Any animal whose name\nis used by two mods has its mod in\nbrackets. For Catfish, Piranha and\nJellyfish, the other one is in\nFishing."
+	image.5AD4DDE4BB9C00AB.title: "&7The last quest asked for alloy, which\nChapter 1 teaches. It's a shopping list\nnow. Its two shafts are gone, because\nyou can't make shafts before alloy."
+	image.5B5E56BF2EE60AA7.title: "Wildlife and\nPhotography"
+	image.5C27C937C78A8F5B.title: "Nature"
+	image.5C2F0EFCC6C67362.title: "&7To decide: is Guns fine this early? Is the last tier\nstill called Computation? The map uses it for now."
+	image.5C372363B378ED24.title: "Out and\nAbout"
+	image.5C40BBFF7C97ED11.title: "Worth the Wait"
+	image.5C44A15966766322.title: "&7This page is a plan, laid out roughly where the quests would go.\nRead the main line left to right, then the two branches under it.\nAmounts are left out because most aren't fixed."
+	image.5C97E3548E86E7E1.title: "When you're stuck"
+	image.5D0A696818B4B614.title: "Animal Feed"
+	image.5D10C54184A605A8.title: "The Kitchen"
+	image.5D8E00D291768A52.title: "&7A rough outline. The power plan is agreed. The mechanism, its\nbranches and the tool are not. Nothing below has been tried in\ngame."
+	image.5E1E0F72301692D3.title: "Legs"
+	image.5E401EFBAF886BF8.title: "Steer It"
+	image.5E877A357367E35C.title: "&7River currents get no mention.\nNobody has checked in play what they\ndo to a boat, so add a line here if\nthey turn out to matter."
+	image.5EBE148B881613FF.title: "&7What the electricity is for"
+	image.5F68D3D750B6863D.title: "Photograph Them"
+	image.5F9A9309678436AA.title: "Finding Things Out"
+	image.60516FF1DD33F41F.title: "&7The numbers come from the\nmods' code. Nobody has flown\nthis exact balloon here yet.\nPlease try it once."
+	image.6051BDF09FF21E74.title: "&7To decide: ribbits. They are\nvillagers more than animals, so they\nare out for now."
+	image.612DFDD0B9FF6FA0.title: "Special trips"
+	image.61B92539AE486610.title: "&7The left group needs only\noverworld materials, some cut\nin a stonecutter. The right\ngroup needs the Nether or\nyour first machines.\nNothing here waits for brass."
+	image.61C52419516B8915.title: "Pantry"
+	image.625AB5D71DF13A76.title: "&7Import"
+	image.63227BC11A586CA2.title: "Copper for Brass"
+	image.63A4E49BC3B29962.title: "Feet"
+	image.6473EE9A4016A544.title: "Consoles"
+	image.64B5C0839392578B.title: "The End"
+	image.64F7023BF7D6DA3C.title: "&7What's known"
+	image.65A64DC6F452FFF2.title: "&7Six quests moved here from the Kitchen page\nwith their wording and IDs kept. The fillet, Tackle\nBox and Iron Hook ones explain crafting, which\nthe book avoids elsewhere.\nDecision: trim those three lines?"
+	image.65C754BECEE29DBD.title: "&7[ Chips ]\nThe line below, and the way\ninto the next tier."
+	image.65CBEF21419BFA4E.title: "&7[ Opens ]\nThe later Aeronautics parts. The\nearly ones stay with trains in\nchapter 1."
+	image.65E234F4149A69E9.title: "Holy"
+	image.663FCBDB73E63C34.title: "&7Rows are the five classes, because\nclass decides what a horse is for.\nLeft to right: breeds you can meet\non plains, then forest or meadow,\nthen harder country. Ties are\nalphabetical. Each square ticks when\nsomeone on the team owns that breed."
+	image.6657B3F6717B6C45.title: "Every Fish"
+	image.669F6AC7DA058CD3.title: "Electrical"
+	image.66A0C8A13C2B4A7C.title: "Pick a project and try one thing"
+	image.66CE7085A36C579E.title: "&7Three separate things to do, and\nnone depends on another. Each starts\nwith a circle, so a player can pick\none and ignore the rest."
+	image.672151B83432CBD2.title: "&7No chain here on purpose.\nEach row is a project,\nnot a list to finish."
+	image.675C809320D197EA.title: "Signals"
+	image.67A57CE21ED5D333.title: "Pantry"
+	image.67D1510017446A36.title: "&7[ Going further ]\nWireless access, or a link\nbetween bases."
+	image.67EF43716FA095C0.title: "&7[ One-off buys ]\nBeds, locators and other\nconveniences. Nothing here\nshould beat something you can\nmake."
+	image.682600366DCD418F.title: "&7[ 1 Pitiful Generator ] >\nBurns coal. The same one\nthat ran the charger, so\nnobody starts from\nnothing."
+	image.68D2C9121DBBFA9A.title: "&7The waterfall tip is from your playtest.\nDecide: is a player tip enough, or\nshould the pack turn it down?"
+	image.68D9E2A4EECE29AB.title: "&7[ Navigation computer ] >\nThe final main item."
+	image.6904EFFEC77D0071.title: "Woodland"
+	image.6920CCB22B6A74C9.title: "Belt"
+	image.6A0A6926CD1EA95C.title: "Less Clicking"
+	image.6A3C2D910142562C.title: "&7\"Computation\" is a working name for the last tier. The end point is\nfixed: a navigation computer, a rocket, and the Moon. How the player\nearns the computer is not."
+	image.6AA1CE901AA8260A.title: "&7Hold This Height is pieced\ntogether from two help texts.\nNobody has tried it yet. It may\nbob up and down."
+	image.6AB88D5189394672.title: "&7One old quest is gone: Put It to Work,\nwhich asked for any one of 18 things.\nThe grid at the bottom replaces it."
+	image.6B19EF5618A91875.title: "Robe"
+	image.6C5B629BFAD23A36.title: "&7[ Etched board ] >\nAcid on the blank board.\nThe vat gets a second\njob."
+	image.6C8580031F8EAA25.title: "Getting\nSettled"
+	image.6C9D099B3E9727F7.title: "&7[ The coin ]\nWhich item is money isn't\nsettled, so nothing is\nnamed here."
+	image.6D0DE6C2968D8C81.title: "&7Under the whole page: steam"
+	image.6D2C718576DCC5EC.title: "&7[ To Electrical ]\nSteel, plastic, a nickel-lined vat, and turbines that\nare already turning."
+	image.6D56E328BBA21A7F.title: "&7New: iron and graves. The playtest\nshowed that iron runs short early, and\nthe book had nothing about either."
+	image.6D6B74A711DF8D59.title: "&7[ Coins are metal ]\nMelting coins, from the\nmiddle tiers on, keeps\nprices tied to something\nreal."
+	image.6D874867E5662243.title: "&7Create: Wizardry isn't in the\npack, so nothing here uses it.\nInk already runs through pipes,\nSpouts and Item Drains."
+	image.6D885EE25AF5346E.title: "Chapter 1: Andesite"
+	image.6E0F4E7B4C4882ED.title: "Race"
+	image.6E35733998A22E32.title: "&7Polymer"
+	image.6E3D460221FDBBBA.title: "&7[ Acid ] >\nSulfur, nitrate dust and\nwater, in the vat from the\nsteel tier."
+	image.6F1A4079B217BD5A.title: "&7The mod says villages have\nartifacts. Ours do not, because the\nreplacement villages use their own\nchests, so no row mentions them."
+	image.702A062EA898134F.title: "Everything a Machine Can Become"
+	image.7045683F7D52A215.title: "Trade: still to come"
+	image.70DFADD76622524D.title: "&7Left to right is a guess at how early\nyou'll want each one. The press is\nfirst because Chapter 1 starts there."
+	image.712C73336E74F4D8.title: "&7To decide: camels. They only come\nfrom vanilla desert villages, which\nare switched off, so nobody can find\none and there is no square. Letting\nthem spawn in deserts would fix it."
+	image.7137FEBEDF40A420.title: "From day one"
+	image.71393E9CD112832C.title: "Optional Travel"
+	image.7176E53040727A74.title: "&7Left out: rings, elixirs and\nmagic swords. They could be\na second collection."
+	image.71C95C2FA276ACB7.title: "Three or more"
+	image.71FFBC5A27B893C7.title: "&7[ Meteorites ]\nOne holds enough certus\nfor the first machine. Are\nthere enough for every\nteam on a shared server?"
+	image.7233507E57571009.title: "&7[ Create or AE2? ]\nShould autocrafting\nreplace Create lines or\nonly call them? I'd say\nonly call them."
+	image.72388B5007D97EDA.title: "Meat Off the Fire"
+	image.723D9B2343847E28.title: "&7Branch A: moving things"
+	image.72B1C08F20965B04.title: "Feet"
+	image.7327DC95EB1EDB98.title: "&7[ A Blaze Burner ]\nBrass is mixed with heat,\nso the first Nether trip\ncomes before this tier."
+	image.732820EDB75AD912.title: "&7[ Two recipes ]\nWhat ties Enchantment\nIndustry to the Brass\nMachine, and mining to the\nZinc Machine."
+	image.7397B3322DE780EB.title: "&7The path goes to the press on\npurpose. In the last playtest it\nwasn't clear what the first machine\nshould become. It can't be undone."
+	image.73A4165CA201A9DA.title: "One or two finds"
+	image.73AC12D23166F9DA.title: "&7[ Power ]\nFE, from more turbines\nand alternators."
+	image.7427DF022755972C.title: "&7[ Prices ]\nNone set. They need a\nplaytest with real farm\noutput."
+	image.746800129A211BA5.title: "&7[ Seeds, grown with water ]\nOne crystal becomes two. Not needed for the first\nBrass Machine, but needed soon after, so it should\nsit beside the line and not on it."
+	image.7483A35CD59C11D7.title: "Open Sea"
+	image.74A7B5FB3358E3AC.title: "Eat Well"
+	image.74FC49D3E586BF3F.title: "Fluids"
+	image.750209E8D54D281A.title: "Your First Machine"
+	image.75EA70122DA85E9F.title: "&7No machine gates here yet.\nThe parts chain does the\npacing: simple, mechanical,\nclockwork, then netherite."
+	image.7610E922ED14A70B.title: "Pantry"
+	image.762B37AF49D8604B.title: "&7[ For and against ]\nA true logistics puzzle. It's also hard to read, and\neasy to look up."
+	image.7657E25108591504.title: "Hands Off"
+	image.76FFFDF60B0B4B30.title: "Before Brass"
+	image.7740D21C81ED23F8.title: "Coast and Warm Sea"
+	image.7756386F236EE638.title: "Drinks"
+	image.779E28AD7BB5ABE9.title: "&7[ Electro Energetics ]\nIt's in the test pack. Keep\nit as a side page, or drop\nit? On default settings it\ncan make power from\nnothing."
+	image.77A39D54AF4437A3.title: "Desert"
+	image.77EFCD15C7599CE1.title: "Fishing"
+	image.790795381612EB31.title: "&7Field Guide only reports new finds,\nso a small script ticks the ones a\nplayer already had, just after they\nlog in. To test: the script has not\nbeen run in game yet."
+	image.790E9CDC9ED42975.title: "&7[ 4 Alternator ]\nFits on the steam turbines.\nThe boiler stays where it\nis, and FE comes out."
+	image.7A53B2FF1701535C.title: "&7[ Storage ] >\nOne drive and one\nterminal. Everything in one\nlist."
+	image.7A73CF24011C434B.title: "&7Power"
+	image.7AA0B69D17A93F17.title: "&7[ The mechanism ]\nNo recipe, no name, no\ntool."
+	image.7ABC2A561FA7946A.title: "&7Three branches"
+	image.7BFA3E1352898FEE.title: "Rare parts"
+	image.7C1E420F789F41A0.title: "War"
+	image.7C4CCEB697BC4EB0.title: "Pantry"
+	image.7C5D291533D4E211.title: "Jungle"
+	image.7CA00121B4408774.title: "Joining"
+	image.7CB92A72AF9A1CD9.title: "Never on a hook"
+	image.7DCDC253F4C51828.title: "&7[ Coins ] >\nBy hand at first. The\ntrade station, from the\nBrass Machine, sells\nautomatically."
+	image.7EA47D647B001145.title: "&7The chest odds are worked out from the\nfishing tables, not tested in play."
+	image.7EFD7529F6EE7AD0.title: "&7[ The name ]\nWorking title only."
+	image.7F066A70760DEB52.title: "&7[ 3 Flux ] >\nLimestone crushed into\nlimesand. Limestone can be\nmade from honey and lava,\nwhich links back to the\nbees."
+	image.7F0EAEFB5B2C6AFB.title: "Every Animal"
+	image.7F6AA0AA273F4FA9.title: "Necklace"
+	image.7F833845262D0A36.title: "Building"
+	image.7FF5C1503E663402.title: "Around the Base"
+	quest.0033C1BFD77CEA19.title: "Crab"
+	quest.004053EB79D24FF8.title: "Bird"
+	quest.00479FF6C2335618.quest_desc: [
+		"Two Docking Connectors pull into line and lock, and then items and fluids can pass between ship and shore."
+		""
+		"Come in slowly and nearly straight. They'll do the last bit for you."
+	]
+	quest.00479FF6C2335618.title: "Tie Up at the Dock"
+	quest.004BDB36D254F5D2.quest_desc: ["A quiet evening's work, and supper for the kitchen. Every kind of fish has a home somewhere."]
+	quest.004BDB36D254F5D2.title: "Fishing"
+	quest.004C35677B97A7E6.title: "Starfish"
+	quest.006845AD5E368B45.quest_desc: ["A Priest gives you this for a translated Archevoker's Logbook. The Evoker Fort quest near the top says where to find one."]
+	quest.00CACF41098B196D.quest_desc: [
+		"Big hits on a few targets. Start with Electrocute."
+		""
+		"The bottle is filled by using an empty one on a charged creeper. That hurts it a little and doesn't calm it down, so bring a shield and raise it straight after. Fill one, then back off until it stops hissing."
+	]
+	quest.00CACF41098B196D.title: "Lightning"
+	quest.00DE81674BE95D4F.quest_desc: [
+		"Throws items, animals and you across a gap. Sneak and right-click the landing spot while holding it, then place it in line with that spot."
+		""
+		"Give it power to wind it up. After that, anything you drop on it sets it off. A redstone signal holds it still."
+	]
+	quest.00E22107DE3ABA52.quest_desc: [
+		"Everyone gets their own loot from the same chest, so nobody has to race you to it. Leave it standing for whoever comes next."
+		""
+		"Bring torches, food and something to fight with."
+	]
+	quest.00E22107DE3ABA52.title: "Somewhere Worth Finding"
+	quest.00FA18F1785A7DCA.quest_desc: [
+		"Spells from a book cost mana, and then need a moment before you can cast them again. You start with 100, and an empty bar takes about 50 seconds to fill."
+		""
+		"A bigger bar fills just as quickly, so more mana also means more mana per second."
+	]
+	quest.00FA18F1785A7DCA.title: "Mana"
+	quest.0103C1D67BBE9C3E.quest_desc: [
+		"Waterfall beside the workshop? Open the sound muffler from the button in your inventory and turn that one sound down."
+		""
+		"An anchor does it only around one spot, so the rest of the world stays as loud as it should be."
+	]
+	quest.0103C1D67BBE9C3E.title: "Turn Down the Waterfall"
+	quest.0129259BE6BBFB85.quest_desc: ["Small habits that save time everywhere. Worth a look before your second evening, not after your tenth."]
+	quest.0129259BE6BBFB85.title: "Tips and Tricks"
+	quest.01E524523C574B04.quest_desc: [
+		"Goes on a fence post, two to a post, and can point any way you like."
+		""
+		"Put one at every fork between your base and the station. Nobody will have to ask the way twice."
+	]
+	quest.01E524523C574B04.title: "Which Way Is Home?"
+	quest.01EEDD9D93970247.quest_desc: [
+		"A seat you can actually sit on, in sixteen colours. Set a row into the floor for a sunken sofa."
+		""
+		"Animals that wander onto one sit down and stay there, until you sit in it yourself."
+	]
+	quest.01FA6A8E61D4672F.quest_desc: [
+		"Blow a powered fan through a lit campfire at raw meat or fish fillets, and a whole stack cooks at once."
+		""
+		"Don't use lava. It burns meat to nothing."
+	]
+	quest.01FA6A8E61D4672F.title: "Smoke by the Stack"
+	quest.023C97B3742F3D0D.quest_desc: [
+		"The egg is in an ice spider den, covered in frost. Breaking the frost can bring out a spider."
+		""
+		"If the egg stays behind, mine it again with Silk Touch. Without that you get nothing."
+	]
+	quest.023C97B3742F3D0D.title: "Handle With Care"
+	quest.025106C360D37953.quest_desc: [
+		"Redstone into the side of a mount steers that wheel towards the signal. Redstone from above is the brake."
+		""
+		"Steer the front pair only. Steer all four the same way and it goes sideways like a crab."
+	]
+	quest.025106C360D37953.title: "Steer and Stop"
+	quest.025F9EB1A9006402.quest_desc: [
+		"Click the propeller with a Wrench to flip the way it pushes. Reversing the shaft does the same."
+		""
+		"Goggles show you the thrust, so check it on the ground before you take it up."
+	]
+	quest.025F9EB1A9006402.title: "Going Backwards?"
+	quest.0271D2DE72585726.quest_desc: ["Begins with a scroll from a chest, so it can start any time. Later on it joins your machines, once you can pump experience through a pipe."]
+	quest.0271D2DE72585726.title: "Magic"
+	quest.027EC9AB519AEC4E.quest_desc: [
+		"The same modifier can go in more than once, and most of them add up. Two Scattershots means six extra pellets."
+		""
+		"Filling every slot with one idea usually beats five different ones."
+	]
+	quest.027EC9AB519AEC4E.title: "Doubling Up"
+	quest.030DE11A9586E849.quest_desc: [
+		"Turn a big propeller to face up and you have a helicopter, but an ordinary bearing tips over with the ship. The Gyroscopic Propeller Bearing keeps its blades upright."
+		""
+		"Two that spin opposite ways stop the body from spinning too."
+	]
+	quest.030DE11A9586E849.title: "No Balloon Needed"
+	quest.03169B91F686D8E2.title: "Mole"
+	quest.035C7C07E00C0DD0.quest_desc: [
+		"Nervous? Once the craft is assembled, and before you add any heat, put a Rope Connector on the ground and another on the deck. Click one and then the other with a Rope Coupling."
+		""
+		"Swap one for a Rope Winch and you can reel the ship in. Shears cut the rope."
+	]
+	quest.035C7C07E00C0DD0.title: "Tie It Down"
+	quest.035E32557DE8D67A.quest_desc: [
+		"Pumps, pipes, spouts and tanks. Once liquids can move themselves, kitchens and farms get easier."
+		""
+		"It's part of Chapter 1, and brass needs it, so do this before you move on."
+	]
+	quest.035E32557DE8D67A.title: "Copper Machine"
+	quest.03AF4E2893DB4B17.quest_desc: [
+		"This is your first cooker. Right-click to lay up to four pieces of meat or fish over the flames. If a fish won't go on, cut it into fillets first."
+		""
+		"It never needs fuel, and the skillet and Cooking Pot both run on its heat. Keep it once you have a proper stove, because you'll want more than one fire."
+	]
+	quest.03B5020FD71694AE.quest_desc: [
+		"To brew: right click in four bottles of Common Ink, then a copper ingot. Take the Uncommon Ink out with a glass bottle. Better grades work the same way, and the cauldron's uses in EMI show what each one wants."
+		""
+		"To salvage: fill it with water and drop in a scroll you don't want. About half the time that water turns into ink of the scroll's grade."
+	]
+	quest.03ED1F13168BBA73.quest_desc: [
+		"Look up an item in EMI and it also shows which monsters drop it, which chests hold it and what you can fish up."
+		""
+		"If something seems to have no recipe, check there before you give up on it."
+	]
+	quest.03ED1F13168BBA73.title: "Where Does This Come From?"
+	quest.041CCADE1735B4F7.quest_desc: [
+		"Right-click a fence with it to point the way at a junction, and your friends can stop asking where the mine is."
+		""
+		"This quest wants the oak one, but every wood has its own."
+	]
+	quest.041CCADE1735B4F7.title: "Way Sign"
+	quest.049125A6B05915C9.title: "Blobfish"
+	quest.04A116056712D1A9.quest_desc: [
+		"Poison, roots and thick skin. It wears things down while you stay out of reach, and Oakskin helps when you can't."
+		""
+		"One bad potato can be grown into many with ordinary ones."
+	]
+	quest.04A116056712D1A9.title: "Nature"
+	quest.04A9CEEA3449B4D2.title: "Vulture"
+	quest.050043307F7305FE.quest_desc: [
+		"Gives a weak redstone signal when it rains, and a slightly stronger one in a thunderstorm."
+		""
+		"Put a Redstone Lamp right beside it and you have a light that only comes on in bad weather. An inverted lamp does the opposite and goes out."
+	]
+	quest.050043307F7305FE.title: "Lights for a Storm"
+	quest.0649B02149325EEC.quest_desc: [
+		"Place several side by side and send a redstone pulse to one. It lights up and the others in the group go out."
+		""
+		"That makes a floor indicator for a lift, or a sign showing which machine is running."
+	]
+	quest.0649B02149325EEC.title: "One Light at a Time"
+	quest.065E90646CEF8728.quest_desc: [
+		"Glue some blocks together, pull a lever and fly them. Balloons first, then propellers, then wings."
+		""
+		"Its first part comes from the Locomotive Machine."
+	]
+	quest.065E90646CEF8728.title: "Aeronautics"
+	quest.06940C3E616EB681.quest_desc: [
+		"It turns half as fast as the small wheel but carries twice the load, so gear it up."
+		""
+		"Several wheels on one shaft add their power together, as long as they all turn the same way."
+	]
+	quest.07A0DF02828D2F57.quest_desc: [
+		"One bucket of milk fills four Milk Bottles, and a bottle does the same job in most cooking."
+		""
+		"Raw chicken, mutton, pork and beef each give two pieces on the Cutting Board. Many recipes only ask for a piece, so cut first and cook second."
+	]
+	quest.07A0DF02828D2F57.title: "Make It Go Further"
+	quest.07A9E745E6B24CFC.title: "Ferret"
+	quest.07EA522EE5037759.quest_desc: [
+		"Some villages have a Priest living in them. They know holy magic, they fight for the village, and they buy and sell."
+		""
+		"Never swing at anything near one."
+	]
+	quest.07EA522EE5037759.title: "The Village Priest"
+	quest.07F044C5D219AD78.title: "Quarter Horse"
+	quest.082B154AA43A90F9.quest_desc: [
+		"Far out in the Nether, and rare. Ancient Knights guard it, and there are a great many of them."
+		""
+		"You can craft a Furled Map marked The Citadel, which leads you there. Use it in the Nether."
+	]
+	quest.082B154AA43A90F9.title: "The Citadel"
+	quest.083149B31819587C.quest_desc: [
+		"How to power, move and join things, one idea at a time. Goggles show what each machine costs to run, so make them early."
+		""
+		"Its last section lists everything each Machine can become."
+	]
+	quest.083149B31819587C.title: "Workshop Guides"
+	quest.0890960FB8A29D0E.title: "Pufferfish"
+	quest.09018ED98442BF9A.quest_desc: [
+		"If part of your build stays on the ground, it wasn't glued. If the ground comes along too, it was."
+		""
+		"Anything that breaks loose later becomes its own craft and drops away. A Slime Ball joins two craft into one."
+	]
+	quest.09018ED98442BF9A.title: "Bits Left Behind"
+	quest.091669C9728CEB9A.quest_desc: [
+		"Give the Statue something to hold and it changes its pose: a sword, a tool, a candle. With a redstone signal it waves."
+		""
+		"Put one by the front door, wired to a pressure plate."
+	]
+	quest.09592231C323E485.quest_desc: ["The best there is, and the only ink that writes most spells at their top levels. Worth keeping for one you already love."]
+	quest.09A2A891BC1104C0.quest_desc: [
+		"Some pillager patrols are led by an Illificer, who carries a gun and knows how to use it. Break line of sight while they aim, then return the favour."
+		""
+		"They drop emeralds and blackpowder."
+	]
+	quest.09A2A891BC1104C0.title: "Second Opinion"
+	quest.09AD4713F84B2B20.title: "Icelandic"
+	quest.09B8800B4A6E758C.title: "Snake"
+	quest.09EDA73EAAA93EC7.quest_desc: [
+		"Flower Pots hang from the ceiling here. Place one on the underside of a block."
+		""
+		"Three at different heights fill an empty corner better than one more chest."
+	]
+	quest.09EDA73EAAA93EC7.title: "Hang a Flower Pot"
+	quest.09EFF0ED4EB08081.quest_desc: [
+		"Use a Contraption Diagram on a craft to see what it weighs, where its middle is and which way every force is pushing."
+		""
+		"Most craft that tip over have their weight off to one side. This shows you which side."
+	]
+	quest.09EFF0ED4EB08081.title: "Weigh It"
+	quest.09FB858DEF5A605C.title: "Firefly"
+	quest.0A3225906D2B8F68.quest_desc: [
+		"The first step up from flint and hope. It opens two guns that suit very different people, and about a third of the modifiers further down."
+		""
+		"Make a few spare. You'll be back for them."
+	]
+	quest.0A92001433B61D76.quest_desc: [
+		"One tap is enough, so don't hold the key. Instant spells go off at once. Slow ones build up first, and being hit breaks them. The rest pour out until they finish, or until you tap again."
+		""
+		"Always carry one instant spell for when things get close."
+	]
+	quest.0A92001433B61D76.title: "Three Ways to Cast"
+	quest.0AACF3274E6F1D9D.quest_desc: [
+		"Shines like a Sea Lantern, without a trip to an ocean monument."
+		""
+		"Set a few flush into the floor of a pool or a pond, and the whole thing lights up from below at night."
+	]
+	quest.0B11D855C35558CB.title: "Clydesdale"
+	quest.0C7B208E3B76226C.quest_desc: [
+		"The key to the two blazes below. Every bastion treasure chest has one. In other bastion chests, and a few of the chests in a Nether Fortress, the odds are about one in ten."
+		""
+		"You only need to find it once. After that you can copy it."
+	]
+	quest.0C7B208E3B76226C.title: "Blaze Upgrade"
+	quest.0C8EA078582C6148.quest_desc: [
+		"Save ten iron for your first press and the sheet you'll make with it. Any tools or armour come on top of that."
+		""
+		"Caves near the surface won't give you much, so dig down to about Y 16. The minimap shows your height."
+		""
+		"Take torches and a stone pickaxe or better. Iron ore broken with a wooden one drops nothing."
+	]
+	quest.0CF8CC7CD4D04C72.title: "Red Panda"
+	quest.0CFE85D6AFB32F87.quest_desc: [
+		"Press J to open it. Every animal you've found has a page, with the places it lives and what it drops. The rest are blank shapes."
+		""
+		"You fill it in by looking, not hunting. Use a spyglass, or take a photo by hand. Horse breeds are in Out and About, and anything you catch with a rod is in Fishing."
+	]
+	quest.0CFE85D6AFB32F87.title: "Your Field Guide"
+	quest.0D2BF3EE46F1FA87.quest_desc: [
+		"Old signposts stand out in the wild. Each one points to a village, and the number is how many blocks away it is."
+		""
+		"Walk right up to the post to tick this off."
+	]
+	quest.0D2BF3EE46F1FA87.title: "This Way to Somewhere"
+	quest.0D6E0C09449BDE24.quest_desc: [
+		"A Control Desk holds levers, wheels, pedals and buttons, and each one sends its own Redstone Link signal. No shafts run through the cabin."
+		""
+		"Sneak and right click to choose the keys and frequencies. Click it with an empty hand to take over. Its Ponder shows how to let go again, so watch that before you take off."
+	]
+	quest.0D6E0C09449BDE24.title: "A Proper Cockpit"
+	quest.0D89D94C464B3681.quest_desc: [
+		"Glows by day, brightest around noon, and goes dark at night."
+		""
+		"Throw some through a Nether portal and it comes out the other side as Moonstone, which does the opposite. Mix the two in one ceiling and the light changes with the time of day."
+	]
+	quest.0D89D94C464B3681.title: "A Ceiling That Tells the Time"
+	quest.0DF97896D8B4EC02.title: "Dragonfly (Critters)"
+	quest.0EC997547CC15617.quest_desc: ["Sneak and right-click a Create block with a wrench and it goes straight into your inventory. Much quicker than a pickaxe, and it won't wear out."]
+	quest.0EC997547CC15617.title: "Pick Up Machines"
+	quest.0EDA97278DDF54DD.quest_desc: [
+		"The biome under your bobber decides what bites, not where you stand. Further right means rarer."
+		""
+		"An ordinary river has the whole river row, and a Cold Ocean has both sea rows. Rainbow Trout bite in rivers as well. For the desert row, any pond in a desert will do."
+	]
+	quest.0EDA97278DDF54DD.title: "How to Read This"
+	quest.0EF3127C845923B1.quest_desc: [
+		"Blocks on a moving contraption fall behind unless something holds them together. Click two corners with the glue, and everything between them moves as one."
+		""
+		"Punch the glued area with the glue in hand to undo it."
+		""
+		"You need slime for this. Swamps have slimes at night, and a jellyfish caught while fishing can be smelted into a slimeball."
+	]
+	quest.0F4C9A61A8DAF7C5.quest_desc: ["Put food on it, then use your knife. One porkchop becomes two bacon, and beef becomes mince, fish become fillets."]
+	quest.0F7A836CA12D0B8D.quest_desc: ["Wear the Cowboy Hat yourself. Get a kill, then use the free refill on the next one before five seconds are up."]
+	quest.0F7A836CA12D0B8D.title: "Keep Going"
+	quest.0FAE9C99A125A564.quest_desc: [
+		"Raise the lever one notch and count to ten before the next. Around the fourth or fifth you'll leave the ground, so stop there and hover for a while."
+		""
+		"To land, go down one notch at a time, then pull the assembler's lever once you've settled. Get used to this before you add anything that moves."
+	]
+	quest.0FAE9C99A125A564.title: "Off the Ground"
+	quest.0FD04E9E3CD4EE8B.quest_desc: [
+		"Right-click a Hanging Sign with an item and the item appears on it. A picture is quicker to read than a word when you're looking for the iron."
+		""
+		"It keeps the item until you take it back with an empty hand."
+	]
+	quest.0FD04E9E3CD4EE8B.title: "Label With Pictures"
+	quest.0FD89ABACFF5CCA7.quest_desc: [
+		"Here you write the scroll you want. Add ink, paper and a school's focus, then choose from the list."
+		""
+		"You may already own a focus. An Ender Pearl with Common Ink writes Magic Missile, and the same pearl with Uncommon Ink writes Teleport. Better ink also writes higher levels."
+	]
+	quest.1006C7D7724DFA54.quest_desc: [
+		"Put a compass, a lodestone compass or a filled map on a Navigation Table and it gives a signal on the side facing that place."
+		""
+		"Straight ahead is strongest. Wire the left and right sides to your steering and the ship points itself home."
+	]
+	quest.1006C7D7724DFA54.title: "Which Way Is Home"
+	quest.10101FBBE8B4BBF6.quest_desc: [
+		"You don't have to finish this page. If the sun is going down, start with the torch. If you've already made camp, look at what to bring home, then open Chapter 1."
+		""
+		"Click any item in a quest to see how it's made. Click an ingredient there, and you can follow it all the way back."
+	]
+	quest.10101FBBE8B4BBF6.title: "Welcome to Saluki Blockware"
+	quest.101575F61E55CEE3.quest_desc: [
+		"Bricks made from clay and kelp hold this whole chapter together. Clay sits in the beds of rivers, lakes and swamps, and kelp grows in the ocean."
+		""
+		"Coral but no kelp? Sail beyond the reef."
+		""
+		"Bring back more clay than you think you need, and plant a little kelp near home."
+	]
+	quest.10180D4E62936ECF.quest_desc: [
+		"Drop an ingot on a depot under the press and wait for the thump."
+		""
+		"Spend your first sheets on a Mechanical Saw for your tree farm and on Super Glue, which holds moving farms together. A mixer and a fan come next, and both take several."
+	]
+	quest.10207FF1F0D7CE9E.quest_desc: [
+		"Nearly every Create block starts with this. The iron and zinc recipes you may know from elsewhere don't exist here."
+		""
+		"By hand you get half as much from each brick as a mixer gives you, so make enough to get going and save the big batches for later."
+	]
+	quest.10303BE7B746C2C4.quest_desc: [
+		"Put it in flowing water and it turns by itself. One wheel is enough for a press."
+		""
+		"Make a wheel for the workshop. A hand crank will do for a quick test, but it only turns while you hold it, and it makes you hungry."
+		""
+		"The Iron Sheet quest waits for the wheel."
+	]
+	quest.10402C03838C2640.quest_desc: [
+		"This is a saw you hold, not Create's Mechanical Saw. Stone is plenty."
+		""
+		"It wears down a little each time you craft with it. Later it goes into a Deployer on your assembly line, where it never wears out."
+	]
+	quest.1045DF10B7626C85.quest_desc: [
+		"Ink decides how strong a written spell is. Common Ink is only good for a spell's lowest levels, and some spells can't be written with it at all."
+		""
+		"Nobody makes it. You loot it or buy it, and wandering traders sell it too."
+	]
+	quest.105044F55C5B0992.quest_desc: [
+		"The mechanism for this whole tier. You need eight for every Andesite Machine, so your first couple of machines are a bit of a slog."
+		""
+		"That's the point of the chapter. By the end, a line makes these for you."
+	]
+	quest.10601DBC538A222D.quest_desc: [
+		"You don't craft this one in a grid. Place a stripped log in the world and right-click it with andesite alloy."
+		""
+		"Remember that move. It's also how a machine becomes a press, a mixer or a fan."
+	]
+	quest.10708E3745EA866E.quest_desc: [
+		"It does nothing by itself. It's a blank that you turn into one real machine, either in a stonecutter or by placing it and right-clicking it with the right part."
+		""
+		"EMI shows which part makes what."
+		""
+		"There's no undo, so make your first one a press."
+	]
+	quest.10843526DFD64F42.title: "Tropical Fish"
+	quest.10902F08BCF4D611.quest_desc: [
+		"Make this first. It flattens ingots into sheets, and sheets are what the saw, mixer and fan are waiting for."
+		""
+		"Leave exactly one empty block between the press and the depot, belt or basin below it. Power goes in through the shaft on its side."
+		""
+		"You'll use ten iron ingots to get your first sheet, so stock up before you start."
+	]
+	quest.10995D38576211ED.title: "Donkey"
+	quest.10A014EA619A2471.quest_desc: [
+		"It stirs whatever is in the basin below it. Leave one empty block between the two."
+		""
+		"A mixer needs 30 RPM, and a water wheel gives you 8. Put a large cogwheel on the wheel's shaft and a small one diagonally beside it, and the small one turns twice as fast. Do that twice."
+		""
+		"You get twice as much alloy from each brick here as by hand."
+	]
+	quest.10B0A854643C48DE.quest_desc: [
+		"It uses whatever it holds, two blocks in front of itself, so leave one empty block above the belt. Right-click its front to hand it an item, or let a funnel keep it stocked."
+		""
+		"You need three for the line, and each takes a piston. That makes this the first machine worth a trip for redstone, which is most common near the bottom of the world."
+	]
+	quest.10B6B5AF12DFB773.quest_desc: ["Good enough for spells like Teleport and Heal, which Common Ink can't manage."]
+	quest.10C015094D8639B8.quest_desc: [
+		"What it blows through decides what it does. Lava smelts, water washes, and items on a belt or depot change as the air passes over them. Your algal blend is its first job, and obsidian comes later."
+		""
+		"If it sucks instead of blowing, reverse its rotation. Faster gives it more reach, but it doesn't work items any quicker."
+	]
+	quest.10D0E9C7789DBA3C.quest_desc: [
+		"Put two ingredients against its left and right sides, and it keeps making blocks without using them up. Power goes in at the back."
+		""
+		"Take the blocks out with a funnel or chute on any side that's free, or it fills up and stops."
+		""
+		"Nothing happening? Check that the ingredients aren't in front or behind."
+	]
+	quest.10E00DDF8180EA8F.quest_desc: [
+		"Plant a ring of saplings around a bearing, and glue a Mechanical Saw to the arm. Turn it slowly."
+		""
+		"To replant, add a Deployer behind the saw, facing down at the soil, and keep saplings in a chest on the arm. It's further down this page, so replant by hand until you have one."
+		""
+		"Then run the logs over upward-facing saws until they're slabs, with a filter on each saw. Any wood works."
+	]
+	quest.10E00DDF8180EA8F.title: "Tree Farm and Slabs"
+	quest.10F03EC77B540B30.quest_desc: [
+		"Set a bearing above the kelp, facing down, and build an arm out from it with harvesters along the front. Leave the bottom block of each plant uncut and it grows back."
+		""
+		"Glue a chest to the arm to catch the crop. Only kelp a harvester touches goes in. Anything above breaks off and floats away, so stack harvesters as high as the kelp gets between laps."
+		""
+		"A pair of Portable Storage Interfaces empties the chest as it passes."
+	]
+	quest.10F03EC77B540B30.title: "Kelp Farm"
+	quest.1100B9B9AA501F4F.quest_desc: [
+		"Mine your first batch from caves and hillsides, and bring back a block of diorite too. An Extruder between diorite and lava makes andesite for as long as it turns."
+		""
+		"One block of diorite lasts forever. Put a funnel on the front and a chest or belt under it, and you're done."
+	]
+	quest.1100B9B9AA501F4F.title: "Endless Andesite"
+	quest.1110C76E003DE36C.quest_desc: [
+		"An Extruder between water and mud makes clay blocks. Drop them into the top of a millstone and they come out as clay balls. Pour a water bottle on dirt to get the mud."
+		""
+		"Clay comes out slowly on purpose. Turn the Extruder from the back like the other one, build it early, and let it fill a chest while you do something else."
+	]
+	quest.1110C76E003DE36C.title: "Endless Clay"
+	quest.1118D075CD842F7F.quest_desc: [
+		"Mix the kelp and clay balls into algal blend, then send it on to be smelted. A fan blowing through lava does that on a belt, with no fuel at all."
+		""
+		"Keep the blend in the hot air until it changes. If raw blend comes out at the far end, slow the belt down."
+		""
+		"A little of each goes a long way, so neither farm has to be huge."
+	]
+	quest.1118D075CD842F7F.title: "Algal Brick Line"
+	quest.11200F6C2D2E3751.quest_desc: [
+		"This is where your farms meet: bricks and andesite in one basin, alloy out of the side."
+		""
+		"A basin pushes finished items into a belt or depot placed one block down beside it, with nothing in the space between. It won't fill a chest directly, so let a belt do that."
+		""
+		"Every mechanism on your line takes two alloy, so build this bigger than you think you need."
+	]
+	quest.11200F6C2D2E3751.title: "Mixed Andesite Alloy"
+	quest.1130DFE387116F7F.quest_desc: [
+		"Send slabs down a belt past three Deployers. The first two hold andesite alloy, the last one holds your saw."
+		""
+		"For brass, start with the Fluid Extractor on the left. The right side is for trains and airships, and it can wait."
+		""
+		"Keep a chest of these before the next belt. You'll use them everywhere."
+	]
+	quest.1130DFE387116F7F.title: "The Axial Line"
+	quest.114059D9FB136567.quest_desc: [
+		"Place it facing the trunk of a tree and it draws out latex. It needs no power."
+		""
+		"Acacia and mangrove give the most. The log wears out in the end, so check on it now and then."
+	]
+	quest.1151DB16AC0B6C4C.quest_desc: [
+		"Right-click a full extractor with an empty bucket. You'll carry four buckets by hand before pipes can take over."
+		""
+		"One extractor is painfully slow, so set up a row of them. A worn-out log turns into a stripped one, which gives far less. Clear it away so a fresh log can go in."
+	]
+	quest.1151DB16AC0B6C4C.title: "Latex"
+	quest.11601783D8C20E68.quest_desc: [
+		"Pour latex into a basin and put a press above it. A bucket makes eight sheets."
+		""
+		"Do this by hand for now. Pipes need rubber, and moving latex by itself needs pipes, so somebody has to go first."
+	]
+	quest.11601783D8C20E68.title: "First Rubber"
+	quest.117007D2AD127283.quest_desc: [
+		"The mechanism for anything that moves fluids. It uses up an Axial Mechanism, so keep that line running."
+		""
+		"Make sixteen by hand. That's two Copper Machines, exactly enough to automate the rest."
+	]
+	quest.11803F6A1188A447.quest_desc: [
+		"It works just like the Andesite Machine: cut it or right-click it with a part, and there's no undo."
+		""
+		"Its casing is made like the andesite one, with copper instead of alloy."
+		""
+		"Turn your first two into pipes and pumps."
+	]
+	quest.1187A9E6E6707FE0.quest_desc: ["Lists every breed, where it lives and what it's good at. Read it before you settle on a horse, and again before you go looking for a better one."]
+	quest.1187A9E6E6707FE0.title: "Stable Handbook"
+	quest.1190BAE3A5E7E763.quest_desc: [
+		"One Copper Machine cuts into 32 pipes. Another becomes two pumps with a small cogwheel."
+		""
+		"A pump pushes the way its arrow points and reaches 16 blocks. Hit it with a wrench to turn it round. It needs power, but pipes don't."
+	]
+	quest.1190BAE3A5E7E763.title: "Pipes and Pumps"
+	quest.119809E2C797C225.quest_desc: [
+		"Pump the latex into the basin under your press and let the rubber fall out of the side."
+		""
+		"You should be able to walk away without a bucket in your hand. If it slows to a crawl, look for a stripped log in front of an extractor first."
+	]
+	quest.119809E2C797C225.title: "Rubber Line"
+	quest.119A2DBE3B2E17B8.title: "Panda"
+	quest.11A0312FFF0243E7.quest_desc: [
+		"Take Axial Mechanisms from your chest, past two Deployers holding rubber, then under a press. The press is easy to forget, and nothing comes out finished without it."
+		""
+		"Don't send every Axial Mechanism this way. You'll still need them for machines and the travel line."
+		""
+		"Brass needs fluids, so do this one before you move on."
+	]
+	quest.11A0312FFF0243E7.title: "The Hydraulic Line"
+	quest.11A89FD733760543.quest_desc: [
+		"Each empty block inside lifts one and a half once it's full of hot air. This balloon holds 100, so it can lift 150."
+		""
+		"The envelopes weigh about 26. A deck of wooden slabs with the burner, a lever and some posts adds about ten more. For a bigger ship, make the walls a block taller."
+	]
+	quest.11A89FD733760543.title: "How Much It Lifts"
+	quest.11C1BEE8CA9B2635.quest_desc: [
+		"Find one magma block and put it under an Extruder, with water on one side and lava on the other. It's never used up, so one is all you need."
+		""
+		"Look on the sea floor where bubbles drag you down, around ruined portals, or in the Nether."
+		""
+		"Keep the water and lava from touching, or you'll get cobblestone in the way."
+	]
+	quest.11C1BEE8CA9B2635.title: "Extruded Deepslate"
+	quest.11D134ACCE5EA26A.quest_desc: [
+		"A blast furnace turns deepslate into magma, and so does a fan blowing through lava. An ordinary furnace won't."
+		""
+		"It has to be plain deepslate, not the cobbled kind you get from mining."
+		""
+		"Keep your starter magma block under the Extruder, and send only the new ones on."
+	]
+	quest.11D134ACCE5EA26A.title: "Fresh Magma"
+	quest.11E1D010782EEB77.quest_desc: [
+		"Same fan, different job: blow it through water at the magma blocks and they cool into obsidian. No diamond pickaxe needed."
+		""
+		"Hold them in the wet air until they change. You need seventeen for your first Locomotive Machine."
+	]
+	quest.11E1D010782EEB77.title: "Washed Obsidian"
+	quest.11F016859E27C522.quest_desc: ["The mechanism for trains and for things that fly. Like the hydraulic one, it uses up an Axial Mechanism."]
+	quest.1200AAEBCA187123.quest_desc: ["Place an andesite casing and right-click it with obsidian. Use the plain casing, not an Andesite Machine. They look alike in a full chest."]
+	quest.1208B4563CDC8ECD.quest_desc: [
+		"Take Axial Mechanisms from your chest and send them past two Deployers, both holding obsidian. Then run them under a press, which finishes them."
+		""
+		"Each one takes two obsidian, so this only runs as fast as your washing does. If it keeps stopping, build another Extruder."
+	]
+	quest.1208B4563CDC8ECD.title: "The Hardened Line"
+	quest.121089F10FABA5E9.quest_desc: [
+		"The third and last machine of this chapter. Its parts take you places, by rail or by air."
+		""
+		"Neither is needed for brass. Build it when you're tired of walking."
+	]
+	quest.122070838275054C.quest_desc: [
+		"One machine cuts into two, which is a stop at each end of a line. You also need track, Train Controls and train casing for the wheels, all put together at a station."
+		""
+		"You can drive it yourself. For a train that drives itself, sit any mob in front of the controls and hand it a Train Schedule."
+		""
+		"The station's animated guide shows how to put one together."
+	]
+	quest.123038DF2D790420.quest_desc: [
+		"This points to the nearest meteorite, and that's where certus quartz comes from. You'll want some for brass."
+		""
+		"It drops as an item when you make it, so look on the ground. Meteorites are often buried, so bring a pickaxe."
+	]
+	quest.12422FC1E47BCC77.title: "Otter"
+	quest.124443B41BE40AD4.quest_desc: [
+		"Race horses are quick even on a bad day, but fragile. War horses never spook. Western breeds are faster on roads."
+		""
+		"Ponies step up two blocks and shrug off a drop. Draft horses are slow, but pull a loaded cart at full speed. The Stable Handbook says where each breed lives."
+	]
+	quest.124443B41BE40AD4.title: "Which Horse?"
+	quest.126170A017326319.quest_desc: [
+		"Give it a little rotation and it shows the time in your world. It also performs at noon, and again when it's late enough to sleep."
+		""
+		"Handy in a workshop with no windows, where you can't see night falling."
+	]
+	quest.12C070CD176D9FF5.quest_desc: [
+		"Super Glue loves to grab the hull as well as the rudder, and then nothing turns. Honey Glue is made for these craft, and you can resize its box after placing it. Its Ponder shows you how."
+		""
+		"It comes out of a Spout, so find some bees."
+	]
+	quest.12C070CD176D9FF5.title: "Glue That Listens"
+	quest.12C8F8017D8C8DAF.quest_desc: [
+		"Rice that cooks itself: run Rice Panicles through a Millstone, filter out the Straw, and send only the Rice into the top of a Cooking Pot. Bowls go in from the side."
+		""
+		"A Mechanical Mixer can make your Tomato Sauce and Pie Crust. Keep Pie Crust out of the pot, though, as nothing cooked there uses it and it will jam."
+	]
+	quest.12C8F8017D8C8DAF.title: "Machine Prep"
+	quest.1317D8E2BC19AFF9.quest_desc: [
+		"It cooks four things at once and never needs fuel. Right-click it with raw meat, fish or a potato and wait."
+		""
+		"It lights your camp too. Just don't stand on it."
+		""
+		"When you want something better than burnt mutton, open The Kitchen."
+	]
+	quest.1317D8E2BC19AFF9.title: "Something to Eat"
+	quest.133C4BA351C8664D.quest_desc: [
+		"Build a mechanism, turn eight of them into a machine, then turn that machine into the tool you need. Work down the page, following the arrows."
+		""
+		"Goals you meet early still count. They look in your inventory, so if you've already placed something, pick it up again to tick it."
+		""
+		"Create's machines have animated guides too. Hover over one and hold the key it shows."
+	]
+	quest.133C4BA351C8664D.title: "How This Chapter Works"
+	quest.13532C0D384C7EEE.quest_desc: [
+		"Pick a spot beside flowing water, because your first machines will run on it. Leave room for a workshop."
+		""
+		"Press M for the map, right-click your camp and add a waypoint. You'll see it in the world from a long way off. Leave a spare pickaxe and some food in the chest."
+	]
+	quest.13532C0D384C7EEE.title: "Make Camp"
+	quest.1361677D75EC0B7E.quest_desc: [
+		"Claim the spyglass from Make Camp, then hold it on an animal you haven't scanned. It goes into your Field Guide, which opens with J. If you enjoy that, there's a whole page of it in Wildlife and Photography."
+		""
+		"Look for cows in open grassland and forest. Leather is worth stopping for: four gets you a backpack, or a saddle."
+	]
+	quest.1361677D75EC0B7E.title: "Pack for a Trip"
+	quest.1386F4C66F5A8D7E.quest_desc: [
+		"Pick these up whenever you pass them. Chapter 1 starts with them."
+		""
+		"Clay is in the beds of rivers and lakes, kelp is in the ocean, and andesite is the speckled grey stone in caves and hillsides. Plant some of the kelp in water by your camp, and you won't need to go back for more."
+		""
+		"Then open Chapter 1 and start with the Algal Brick."
+	]
+	quest.1386F4C66F5A8D7E.title: "What to Bring Home"
+	quest.13C61406C4459F82.quest_desc: [
+		"Sleeping skips the night and sets where you come back if you die. Any colour of bed will do."
+		""
+		"Clicking it by day sets your return point too, but come back at night to finish this quest."
+		""
+		"No sheep nearby? Stay in your lit shelter tonight and try open grassland in the morning."
+	]
+	quest.13C61406C4459F82.title: "A Place to Wake Up"
+	quest.13E4018D71F8C143.quest_desc: [
+		"No coal yet? Smelt a log in a furnace, with planks as fuel, and you get charcoal. It does the same job."
+		""
+		"Light the inside of your shelter as well as the door. Monsters only need a dark corner."
+	]
+	quest.13E4018D71F8C143.title: "Light and Shelter"
+	quest.143011D5650CE24F.quest_desc: [
+		"Do ten hearts of damage from a hundred blocks away. The Musket is close, but bullets slow down on the way."
+		""
+		"Overcharged Powder makes them faster and stronger. Antigravity Powder keeps them level."
+	]
+	quest.143011D5650CE24F.title: "A Very Long Shot"
+	quest.14ABEE055B83BCDF.quest_desc: [
+		"The plain robes that every school's armour is made from. Each piece is worth 125 mana, against 25 for the leather ones."
+		""
+		"Good enough to wear while you make up your mind."
+	]
+	quest.14ABEE055B83BCDF.title: "Wizard Robes"
+	quest.14CC215ACEFCE378.quest_desc: [
+		"Put in a developed roll, paper and black dye. Pick a photo with the arrows, then press Print. Colour film needs cyan, magenta and yellow dye as well."
+		""
+		"Despite what you'd expect, it wants light. Put it under open sky or right beside a lamp, because it won't print if the space above it is dim."
+	]
+	quest.1571DD8D46FFFC20.quest_desc: ["An anvil that never says Too Expensive. It joins two enchanted items, applies a template, or lifts one enchantment off cleanly so you can use it elsewhere."]
+	quest.157BE2887362B857.title: "Piranha (Naturalist)"
+	quest.15D74A75A7C723B7.title: "Butterfly"
+	quest.166033787D91DA2C.quest_desc: [
+		"A campfire you can build a kitchen around. It burns for good without fuel, cooks six things on top, and heats a pot or skillet placed on it."
+		""
+		"A bucket of water puts it out and flint and steel lights it again. Don't stand on it."
+	]
+	quest.170FE39DBA853556.quest_desc: [
+		"Sneak and right-click a calm animal with the backpack to carry it home inside. Leave some room first, because the animal takes up slots."
+		""
+		"At home, open the backpack and click the animal to let it out. No leads, no fences, no swimming cows."
+	]
+	quest.172D5073904C56E4.title: "Elephant"
+	quest.1790A9D9A9CAECF5.quest_desc: [
+		"Pour Levitite Blend where you want it, then touch it with a torch. It sets for good, so plan the shape first."
+		""
+		"Enough of it keeps a ship in the air with no balloon. It won't lift you any higher, so you still need a push."
+	]
+	quest.1790A9D9A9CAECF5.title: "Rock That Floats"
+	quest.17DFDD7E4CBE0BF7.quest_desc: [
+		"Healing and protection, for you and whoever stands beside you. The school to learn if you play with friends."
+		""
+		"Guiding Bolt covers the fighting part."
+	]
+	quest.17DFDD7E4CBE0BF7.title: "Holy"
+	quest.17F2073152F3EA0C.quest_desc: [
+		"Open your inventory and type iron ore in the search box. Click the ore to see where it comes from, or right-click it to see what it's good for."
+		""
+		"Type @create to list one mod, #planks for a kind of item, or -slab to hide something. Put them together and @create -slab shows Create without its slabs."
+	]
+	quest.17F2073152F3EA0C.title: "Search Like You Mean It"
+	quest.180C28C1364D321D.title: "Chicken"
+	quest.189A5D487FA1471A.quest_desc: [
+		"On an unenchanted Iron Fishing Rod, this roughly triples your chance of Neptune's Bounty. Luck of the Sea helps as well."
+		""
+		"You'll see a little less junk too. Fish stay about as common as before."
+	]
+	quest.189A5D487FA1471A.title: "Buy Some Luck"
+	quest.18AB9F9CF4CF73BA.quest_desc: ["Everything you own in one place, and ordered from one screen. This page isn't ready to play yet."]
+	quest.18AB9F9CF4CF73BA.title: "Fluix"
+	quest.19084EF4D6A9993E.quest_desc: [
+		"Load it with rope or chains, then wind it to raise or lower what hangs below. Sneak and right-click with an empty hand to try it."
+		""
+		"A lantern on a rope makes a lovely light for a stairwell."
+	]
+	quest.194F58702257E0D1.quest_desc: [
+		"Machines stop when you wander off. Open the map with M and pick Claimed Chunks. Drag over your workshop to claim it, and the squares take your team's colour. Include the water wheel."
+		""
+		"Hold Shift and drag over it again to keep it loaded. Each loaded square gets a marker. The same drags with the right button undo it."
+		""
+		"You get 25 loaded chunks, and only while someone on your team is online."
+	]
+	quest.194F58702257E0D1.title: "Keep the Factory Running"
+	quest.198B088C3A133315.quest_desc: [
+		"Put a slimeball on the front of the piston to make it sticky, and use Super Glue so the wall moves as one piece."
+		""
+		"Behind the piston, line up Piston Extension Poles: one for each block the door has to travel."
+		""
+		"Feed rotation through a Gearshift into the side of the piston. A lever on the Gearshift brings the door back."
+	]
+	quest.198B088C3A133315.title: "A Secret Door"
+	quest.19ACBB6804089956.quest_desc: [
+		"Start here. Food, a bed, some iron, and the first things worth carrying."
+		""
+		"On this map, clicking a name takes you to its page. The pictures show your progress."
+		""
+		"The top row doesn't wait for anything."
+	]
+	quest.19ACBB6804089956.title: "Getting Settled"
+	quest.19C63F05100775FD.quest_desc: ["Ideas to borrow when the base works but looks like a shed."]
+	quest.19C63F05100775FD.title: "Building and Decoration"
+	quest.19E77E32AB24B2DD.title: "Dumbo Octopus"
+	quest.1A03D7FD51F25A9F.quest_desc: ["The last step, and two very different ways to spend it. The Arquebus is patient. The Clockwork Rifle isn't, and asks for netherite first."]
+	quest.1A6ECACC92688E22.quest_desc: [
+		"The best early dinner in the pack. It fills most of your hunger bar and gives five minutes of Nourishment, and nothing in it is hard to find."
+		""
+		"Nourishment stops you getting hungry while it lasts, though healing still uses up food. A bowl of Mushroom Stew gives a shorter spell of it."
+	]
+	quest.1A6ECACC92688E22.title: "A Proper Dinner"
+	quest.1AE9326C9E8D4A43.title: "Arabian"
+	quest.1B1330AA89B7D570.quest_desc: [
+		"For cooking on the move. Stand by a lit campfire with the skillet in one hand and raw food in the other, then hold right-click."
+		""
+		"Sneak and right-click to set it down on the fire instead, and it will work through a whole stack by itself. Fire Aspect makes it cook faster."
+	]
+	quest.1B13B8BE232275B5.quest_desc: [
+		"Look at an animal through it and hold steady for a moment. It works up to 64 blocks away. Make Camp in Getting Settled gives you one."
+		""
+		"Keep your distance from alligators and hippos in water, and from bears after dark."
+	]
+	quest.1B6B8EE606D22C0E.quest_desc: [
+		"Strips enchantments and keeps the experience as liquid. It takes a pair: right click an Item Drain with one, then set the other on top and give it rotation."
+		""
+		"Nuggets of Experience work too, so a crusher full of ore can pay for your enchanting."
+	]
+	quest.1B76F54424A43E21.quest_desc: ["Pick a few items and it tops up the stacks you're carrying from the backpack. Torches, food and building blocks are the ones to start with."]
+	quest.1BDB4789B258D4F7.title: "Snail (Naturalist)"
+	quest.1C516760D4324A78.title: "Rat"
+	quest.1CF5C5AB80B66FDD.quest_desc: [
+		"Look at your horse at the stable, press R and choose Set Home. After a ride, Return Home sends it back. Without a home it wanders off."
+		""
+		"Once you've earned a little bond, press U on foot to whistle for it. It walks over if it's close and turns up beside you if it isn't, as long as you're in the same dimension."
+	]
+	quest.1CF5C5AB80B66FDD.title: "Come When Called"
+	quest.1D344B6CD074DDB4.title: "Great White Shark"
+	quest.1D3687069C2408FA.title: "Belgian"
+	quest.1D96FF8A7C5D0EBC.quest_desc: [
+		"Weight is written on each block's tooltip. Planks count for half, wool and wooden slabs for a quarter, and most stone for two."
+		""
+		"Metal storage blocks weigh four. Build the floor from slabs and leave the gold at home."
+	]
+	quest.1D96FF8A7C5D0EBC.title: "Travel Light"
+	quest.1E18E2A60576251D.quest_desc: [
+		"One kind of bullet fits all seven guns. Copper works for the first few, but iron makes four times as many."
+		""
+		"You don't load them by hand. Reloading takes bullets from anywhere in your inventory."
+	]
+	quest.1E4403713F49AC4E.quest_desc: [
+		"These only work while something moves them. Fix them to the front of a contraption and they cut every ripe plant they pass and replant it, so your crops look after themselves."
+		""
+		"Unripe plants are left alone. One machine cuts into two, and a wider row covers more ground per trip."
+	]
+	quest.1F25FB92376F4104.quest_desc: ["Walks on the lava seas in the Nether."]
+	quest.1F25FB92376F4104.title: "Strider"
+	quest.1FD3068477BAC0DA.quest_desc: [
+		"Artifacts have their own slots, so you can wear them along with your armour. Open your inventory and use the small button by your character to reach them."
+		""
+		"You get two for your hands, but only one each for head, necklace, belt and feet. Goggles, spell amulets and the quiver compete for some of those."
+	]
+	quest.1FD3068477BAC0DA.title: "Put It On"
+	quest.200FAEA7A067C9B4.quest_desc: [
+		"You can get colour from black and white film. Take the same shot three times, through a red, a green and a blue stained glass pane, then print the three on one sheet in the Lightroom."
+		""
+		"It saves you a trip to the Nether. Use a stand, or the colours won't line up."
+	]
+	quest.200FAEA7A067C9B4.title: "Colour the Hard Way"
+	quest.207F588D3A659ECF.title: "Glow Squid"
+	quest.209EDFE09326DBAA.quest_desc: [
+		"At 500 the burner fills this whole balloon by the third notch of the lever, so every notch is a leap. At 100, all fifteen notches do something."
+		""
+		"For any other balloon, match the dial to the number of empty blocks inside."
+	]
+	quest.209EDFE09326DBAA.title: "Why 100?"
+	quest.20BB927705C33E44.title: "Roly-Poly"
+	quest.20D6956AAD8890E5.quest_desc: [
+		"Flags for a street or a market. Hang Rope between two buildings first, then right-click it with the bunting."
+		""
+		"There are two kinds of Rope in the pack. You want the one made from flax."
+	]
+	quest.20D6956AAD8890E5.title: "Dress the Street"
+	quest.211152164F128848.quest_desc: [
+		"Put one on the back of your balloon, facing away from it, and drive its shaft from the engine. Keep it level with the middle of the weight, which the Contraption Diagram shows you. Too high or too low, and the ship tips instead of travelling."
+		""
+		"The andesite and wooden ones push equally hard, so pick the one that suits the ship."
+	]
+	quest.211152164F128848.title: "Add a Propeller"
+	quest.213B9A089256BA97.quest_desc: [
+		"These windows join into one big pane when placed together, so go tall."
+		""
+		"A Stonecutter turns iron into Industrial Iron, which also suits floors and chimneys."
+	]
+	quest.213B9A089256BA97.title: "Big Workshop Windows"
+	quest.21BA351BAB8D6CE1.quest_desc: [
+		"Getting about. Teleport is one of the most useful spells there is, and Magic Missile is a fine first attack."
+		""
+		"Later on, Portal joins two places together."
+	]
+	quest.21BA351BAB8D6CE1.title: "Ender"
+	quest.21CC6514E8306464.quest_desc: [
+		"Worms make fish bite sooner. They wear out, so you'll want a supply."
+		""
+		"Fill the farm with anything you'd compost, like seeds or spare crops, then right-click it with an empty hand to take worms out. Put one in your rod's bait slot."
+	]
+	quest.22320D11EBF85B80.quest_desc: [
+		"A flipping departures board. Give it rotation, then right-click with a named Name Tag to put your station's name on it. Dye changes the colour of a line."
+		""
+		"That sign stays as you wrote it. Once you have brass, a Display Link can feed it live train times instead."
+	]
+	quest.22320D11EBF85B80.title: "A Departures Board"
+	quest.2235C2E297446B0A.quest_desc: ["The first shot from a full magazine does a quarter more damage. With a Flintlock or Musket, every shot is the first shot."]
+	quest.2260BF26FE04320E.quest_desc: [
+		"Set two shafts level and side by side, up to 20 blocks apart. Right-click one with the belt, then the other, and turn either shaft to start it."
+		""
+		"Both ends turn at the same speed, so a belt also carries power to a machine at the far end."
+		""
+		"Machines work on items as they pass underneath. Belts carry you too, which is a cheap way across a big workshop."
+	]
+	quest.22A85B8F91F01B92.quest_desc: [
+		"Build the frame of a wall first, then right-click each Timber Frame with the block you want inside. Wool, planks, stone, anything solid."
+		""
+		"Daub gives the classic old cottage look. There are braced versions for corners too."
+	]
+	quest.2318DBBAB428E9F8.quest_desc: [
+		"Most machines with a small square on them take a filter. An item in that square works for one thing. This lets you list several, or say everything except those."
+		""
+		"Use one on an upward saw, or on whatever empties a basin, so unmixed ingredients stay put."
+	]
+	quest.23A26B73A19A01A7.quest_desc: ["Feed flowers to two butterflies. The young ones start out as caterpillars."]
+	quest.23A26B73A19A01A7.title: "Caterpillar"
+	quest.23B87125D71B465F.quest_desc: [
+		"Propellers push harder the faster they spin, and the engine is slow. A large cogwheel turning a small one doubles the speed."
+		""
+		"One engine has power for about eight small propellers at double speed. A Blaze Cake doubles that."
+	]
+	quest.23B87125D71B465F.title: "Gear It Up"
+	quest.23C328920D3316AC.quest_desc: [
+		"Crouching tightens your aim by a third. Walking loosens it, and jumping loosens it more."
+		""
+		"Bullets lose damage as they slow down, so a long shot hits for less. Your own pets are safe from your shots. Don't count on that for your friends."
+	]
+	quest.23C328920D3316AC.title: "Hold Still"
+	quest.2415D65BE8EF70E3.title: "Dragonfly (Naturalist)"
+	quest.2420D15C6777698A.quest_desc: [
+		"Press M for the map, then right-click it to add a waypoint. Mark home first, then anything you walk past and mean to come back to."
+		""
+		"If you die, a grave keeps your things where you fell and the map marks the spot."
+	]
+	quest.2420D15C6777698A.title: "Mark the Map"
+	quest.24C47189F510388F.title: "Jumping Spider"
+	quest.2550CAA2E8578ABE.quest_desc: [
+		"Place one against the side of a block and it hangs from its own bracket."
+		""
+		"A row of them at head height lights a corridor without a torch in sight."
+	]
+	quest.2550CAA2E8578ABE.title: "Lanterns on the Wall"
+	quest.258CA7C5133EC609.quest_desc: [
+		"Tricks, summons and tools. Shield is a wall you can put anywhere, and Spectral Hammer digs out stone by the cube."
+		""
+		"The best school for someone who'd rather be building."
+	]
+	quest.258CA7C5133EC609.title: "Evocation"
+	quest.25C36E63A5004962.title: "Goat"
+	quest.26350F965FD888F9.quest_desc: ["Old things you wear for a small, permanent advantage. They come from chests and mimics underground, so you'll meet one sooner or later."]
+	quest.26350F965FD888F9.title: "Artifacts"
+	quest.269765FBF1FB34C5.quest_desc: ["Fit a bayonet, hold right click and run at someone. The gun doesn't need to be loaded, which is the beauty of it."]
+	quest.269765FBF1FB34C5.title: "Out of Ideas"
+	quest.270F79D1E6AC6C03.quest_desc: [
+		"Nothing to do here yet. Trade is still being designed."
+		""
+		"Until then, surplus is worth keeping. A good farm should pay for itself later."
+	]
+	quest.270F79D1E6AC6C03.title: "Not Built Yet"
+	quest.2723A196335F1FFF.title: "Brown Bear"
+	quest.27642FC89735817C.quest_desc: [
+		"Phantoms come for you at night, and you're closer to them now. A Mounted Potato Cannon charges from a shaft and fires on a redstone signal."
+		""
+		"Bring down one phantom with it."
+	]
+	quest.27642FC89735817C.title: "Night Watch"
+	quest.277125FE3EAD550F.quest_desc: [
+		"An assembler only takes blocks that hold on to each other, so glue them. Click two opposite corners and the whole box between them sticks."
+		""
+		"Balloon envelopes and sails hold on to their own kind. Planks, engines and levers don't, and they're what gets left behind."
+	]
+	quest.2776A47FA002DF7D.title: "Ostrich"
+	quest.2797D80D4DE202A4.quest_desc: [
+		"Seven modifier slots, more than any other gun. On its own it's slow and steady. Filled up, it's whatever you decide it is."
+		""
+		"Topping up a half full magazine is quicker than filling an empty one."
+	]
+	quest.27D95810C9D9381C.title: "Friesian"
+	quest.283CAF459CFFB1D2.quest_desc: [
+		"A dispenser with a knife inside will cut whatever is on the Cutting Board in front of it. Give it a redstone pulse for each cut."
+		""
+		"The knife wears down as if you were using it, so check on it now and then."
+	]
+	quest.283CAF459CFFB1D2.title: "A Tireless Assistant"
+	quest.28ACDD6995A2C997.quest_desc: [
+		"Put it on a pole made of sticks. Right-click the pole with an empty hand to raise the flag, or sneak to lower it."
+		""
+		"Fly it from the tallest thing you own, so you can find your way back."
+	]
+	quest.2944E1A68049B9D1.quest_desc: [
+		"If the hinge won't move, look for glue across the gap. If it moves but swings about on its own, it has a redstone signal it shouldn't."
+		""
+		"Keep it under 96 RPM. It loses its place when it's rushed."
+	]
+	quest.2944E1A68049B9D1.title: "It Won't Turn"
+	quest.29A096F226D268A1.quest_desc: [
+		"Rock Cutting Wheels chew through a whole area at once. Put some on a Borehead Bearing with a chest attached, and it mines as it goes."
+		""
+		"It turns at a quarter of the speed you give it, and stops when the chest is full. Funnel the rocks out through the bearing."
+	]
+	quest.29A096F226D268A1.title: "A Drill You Can Ride"
+	quest.29FB6F0A8F978B59.title: "Ocelot"
+	quest.2A70B64454F0C599.quest_desc: [
+		"Sixty different dishes. Most people live on three."
+		""
+		"The rest of the menu will still be here when you're hungry."
+	]
+	quest.2A70B64454F0C599.title: "A Good Cook"
+	quest.2B70EC99F7678373.quest_desc: ["All of them. Build a room for it, because nobody will believe you otherwise."]
+	quest.2B70EC99F7678373.title: "The Whole Collection"
+	quest.2BB39B1979F1BBE7.quest_desc: [
+		"Holds eight kinds of item, and keeps them all when you break it. Pick up the whole box and carry it to the next job."
+		""
+		"Dye one red for redstone tools and keep it under the workbench."
+	]
+	quest.2BF356DBD138AE72.quest_desc: [
+		"Where good magic becomes yours. A scroll goes up one level for one bottle of ink of the right grade, and there's no limit but the spell's own."
+		""
+		"It also handles everything below: extra slots, orbs and spells inside swords."
+	]
+	quest.2C0E05C76794B883.quest_desc: ["Four dark spells that can't be taken out, and six slots of your own after them. In the Arcane Anvil, a better scroll of the same spell improves one."]
+	quest.2C769CE13869F8A0.title: "Turkey"
+	quest.2CC44D34E5839681.quest_desc: ["Use it beside the great rune in the Citadel, standing level with it. It's used up when it works, so be ready before you ring."]
+	quest.2D07D11111FA9FC4.title: "Polar Bear"
+	quest.2D6785968E1150EE.title: "Zebra"
+	quest.2E1159A2CC5DCFFC.title: "American Paint"
+	quest.2E3C9D94C0691607.title: "Lion"
+	quest.2E54D6541956E8AA.quest_desc: [
+		"Empties a moving farm without stopping it. Glue one to the arm, then put another beside its path so the two face each other with a gap of one or two blocks."
+		""
+		"Put a funnel on the one that stays put, with a chest or belt under it. Each time the two meet, the farm waits while the crops come out, then carries on."
+	]
+	quest.2E8EBA5795CB8A62.quest_desc: [
+		"A suit for living underwater. The helmet lets you see, the chestplate lets you breathe and the boots help you swim. The leggings stop you sinking, so sneak to go down."
+		""
+		"Spare Neptunium tools aren't wasted. A blast furnace turns each one into an ingot."
+	]
+	quest.2E8EBA5795CB8A62.title: "At Home Down There"
+	quest.2EA54960F2B6E823.quest_desc: [
+		"Hang rope above a tomato plant and the vine climbs it, with fruit at every level."
+		""
+		"A few columns of it make a green wall you can eat."
+	]
+	quest.2EA54960F2B6E823.title: "Climbing Tomatoes"
+	quest.2EF8FDC867A85763.quest_desc: [
+		"Every gun, every bullet and most modifiers run on this. Charcoal alone will do, but adding redstone goes further, and a little gunpowder goes further still."
+		""
+		"If you have a creeper or two to spare, save what they drop for a big batch."
+	]
+	quest.2F1F1907CBE86204.quest_desc: [
+		"Lower and lighter than a fence. Made for balconies, stairwells and the edge of a loading bay."
+		""
+		"Every overworld and Nether wood has its own."
+	]
+	quest.2F20F8EE80B745D5.quest_desc: ["Adds one spell slot to a book, up to twelve. If you're fond of a small book, this lets you keep it."]
+	quest.2F21ECEB5D960523.quest_desc: ["Your steam turbines start making electricity. This page isn't ready to play yet."]
+	quest.2F21ECEB5D960523.title: "Electrical"
+	quest.2F8ACAD9FB21A837.quest_desc: [
+		"Pulls in anything dropped nearby and puts it straight in the backpack. It's a big help when you're digging or chopping."
+		""
+		"Switch it off near your own machines, or it'll help itself to whatever is lying around."
+	]
+	quest.301D47A70EA4A642.title: "Giant Isopod"
+	quest.304611BF579BF873.quest_desc: ["For spells that start out rare, or good spells written well."]
+	quest.304AE84EF84EDF10.title: "Ray"
+	quest.304C99A938B83AE1.quest_desc: [
+		"An enchanting table that runs on piped experience. Set the level, up to 30, and put the item in."
+		""
+		"Give it an example item and a blank template, and it writes an enchantment that suits that item."
+	]
+	quest.30AED1F992F835C4.quest_desc: [
+		"Put this on the side of a Fluid Tank. Right click pours your experience in, and sneaking and right clicking takes it out."
+		""
+		"Now it's a liquid you can pump about, and dying costs you nothing you'd banked."
+	]
+	quest.30C6F0354032C533.quest_desc: [
+		"Look at the lit burner through Engineer's Goggles. They show the balloon's size and its lift, so you can check it before you assemble anything."
+		""
+		"If they say there's no suitable balloon, look straight up from the burner for something in the way, then look for a gap."
+	]
+	quest.30C6F0354032C533.title: "It Won't Fill"
+	quest.30E710427448C33E.quest_desc: [
+		"A torch with a proper holder, for floors and walls."
+		""
+		"Try a Sconce Lever for a hidden door. It passes for an ordinary torch, but works as a lever."
+	]
+	quest.31510A56CF3AE20F.title: "Komodo Dragon"
+	quest.318B4683FAFA2528.quest_desc: [
+		"Shows one real item on a thin shelf. Right-click with something to put it there."
+		""
+		"Potions above a brewing stand, tools over a forge, or your first Andesite Machine above the door."
+	]
+	quest.319707B2E916BD10.quest_desc: [
+		"Mounts a contraption on a minecart when it gets a redstone signal. Glue drills to the front and it mines a tunnel as it rolls."
+		""
+		"It won't break obsidian or anything else that can't be moved."
+	]
+	quest.320DDA0D4CE24819.quest_desc: [
+		"Neptune's Bounty and the usual fishing treasure only bite in open water. A one-block pond gives fish and junk forever, and never tells you why."
+		""
+		"Land the bobber in the middle of a still patch, five blocks across each way and at least two deep. Leave two clear blocks above the water. Lily pads are fine."
+	]
+	quest.320DDA0D4CE24819.title: "Give Yourself Room"
+	quest.322DF71BE415A597.quest_desc: [
+		"Right-click to write on it, and place more beside it for a longer name. Every ship and engine deserves one."
+		""
+		"Dye changes the colour of the letters. Honeycomb stops anyone editing them."
+	]
+	quest.322DF71BE415A597.title: "Name Your Ship"
+	quest.3238873480D2AC96.quest_desc: [
+		"A boat is the quickest way to cover new ground before you have a good horse. Take one with a chest if you expect to bring home more than you set out with."
+		""
+		"Mark your landing spot on the map before you head inland. Coastlines all look the same on the way back."
+	]
+	quest.3238873480D2AC96.title: "Take the Boat"
+	quest.324EB942C612C84B.title: "Turtle"
+	quest.32FD89136FED39B2.quest_desc: ["Lives only in mushroom fields, which are usually islands far out to sea."]
+	quest.32FD89136FED39B2.title: "Mooshroom"
+	quest.333569FFD58DF137.quest_desc: [
+		"The exception to the rule. The Archevoker attacks on sight, and so does everyone else in the fort."
+		""
+		"Look on the lecterns for a Logbook. A villager held there can translate it, and a Priest will swap the translation for a spell book."
+	]
+	quest.333569FFD58DF137.title: "Evoker Fort"
+	quest.333C456991B9C778.quest_desc: [
+		"Your first machines. Presses, mixers, saws and drills all start from an Andesite Machine. Make your first one a press."
+		""
+		"It's the first thing on the main path that you'll want to make by the dozen, so build the lines that feed it before you need them."
+	]
+	quest.333C456991B9C778.title: "Andesite Machine"
+	quest.33608A55E3DDD38A.quest_desc: ["Kill five creatures with one bullet. A Steel Core carries it through two of them and into a third, so two Steel Cores is exactly enough. The queue is up to you."]
+	quest.33608A55E3DDD38A.title: "Form a Line"
+	quest.337260D4762B39D2.quest_desc: [
+		"For when there's no river. It needs at least eight sails, or wool blocks, and turns faster the more you add, up to 16 RPM."
+		""
+		"Right-click the bearing to start it. Leave room, because the whole thing sweeps round."
+	]
+	quest.3392A902CE3AAC4B.quest_desc: ["Drains or fills a whole pool. Lower the hose into the liquid and pump from the back."]
+	quest.33A74BA742C6724C.quest_desc: ["Sends power round a corner in one block. The shafts don't all come out turning the same way, so check the direction if a machine runs backwards."]
+	quest.341AD845D441D881.quest_desc: ["81 slots and three upgrades. A good place to stop if you mostly work near home."]
+	quest.3459838613E1A72C.quest_desc: ["Lowers a platform on a rope and winds it back up. Good for lifts, and for a wall of drills that digs its own shaft."]
+	quest.347FB18177C46D0D.quest_desc: ["Girders join into beams and trusses. They hold up a station roof nicely, and make a rail bridge look as if it could carry a train."]
+	quest.34B0FA4F25B847FD.quest_desc: [
+		"With the journal on, tap the backtick key (`), left of the 1 key on most keyboards. It's called Cast Selected Spell in Controls, if you'd rather move it."
+		""
+		"Once you have more than one spell, hold X to choose between them on the spell wheel."
+	]
+	quest.34B0FA4F25B847FD.title: "Cast Something"
+	quest.35A06B4631CB6D61.quest_desc: [
+		"Hold right click on the wheel and move the mouse. It turns a real shaft by a real angle, and it needs no power from you or an engine."
+		""
+		"The dial on it sets how far it goes. A half turn is plenty for most ships."
+	]
+	quest.35A06B4631CB6D61.title: "Take the Wheel"
+	quest.35A8EB0462BC9192.quest_desc: ["Feed slimeballs to two frogs. The frogspawn they leave on the water hatches into tadpoles."]
+	quest.35A8EB0462BC9192.title: "Tadpole"
+	quest.35CBF55E75529990.quest_desc: [
+		"Point an Altitude Sensor's signal at your burner, and set it to weaken as you climb. Too low and the fire grows. Too high and it dies down."
+		""
+		"The balloon now holds its own height, and you have both hands free. This one needs no brass at all."
+	]
+	quest.35CBF55E75529990.title: "Hold This Height"
+	quest.35DD74BD51CF4F97.quest_desc: ["Look at animals to fill your Field Guide, then photograph the good ones. Bring a Spyglass whenever you leave home."]
+	quest.35DD74BD51CF4F97.title: "Wildlife and Photography"
+	quest.363AA4EF9290AE4B.quest_desc: ["Every fish in the world has met you now, and most of them regret it."]
+	quest.363AA4EF9290AE4B.title: "Nothing Left in the Water"
+	quest.36974264ED888989.title: "Shima Enaga"
+	quest.36EB5E2C145E37F1.quest_desc: [
+		"Light, bulky things float. A wooden hull needs no balloon and no engine, just more wood under the water than cargo on top."
+		""
+		"Build it wide. A narrow boat with a tall mast is an elaborate way to go swimming."
+	]
+	quest.36EB5E2C145E37F1.title: "Something That Floats"
+	quest.36F25498722590BA.quest_desc: ["Extinct, unless you help. Brush suspicious sand in warm ocean ruins until you find an egg, then hatch it."]
+	quest.36F25498722590BA.title: "Sniffer"
+	quest.3788405F0130FE8C.quest_desc: [
+		"The other end of the line. Pump from your tank into the Spout, then set a depot two blocks below it, with one empty block between. Whatever you put on the depot gets filled."
+		""
+		"Swap the depot for a belt and it fills things as they go past. Brass uses this a lot."
+	]
+	quest.38574489A4332A21.title: "Llama"
+	quest.38630E4F67260A1C.title: "Lizard"
+	quest.38BE1C8AB1051A94.quest_desc: [
+		"That's the whole menu, from bread to spider."
+		""
+		"Nobody can ask what's for dinner and catch you out again."
+	]
+	quest.38BE1C8AB1051A94.title: "Nothing Left to Cook"
+	quest.3955A06E8CB9377C.quest_desc: [
+		"The part that slows everyone down. You can't make these, only find them, mostly in the chests of magical places."
+		""
+		"If you turned one into the wrong school, a Shriving Stone wipes it clean."
+	]
+	quest.3A1253316036F4A7.title: "Salmon"
+	quest.3A6E998ABDB28AA5.quest_desc: ["Backpacks, horses and maps. Look here before your first long trip, not after it."]
+	quest.3A6E998ABDB28AA5.title: "Out and About"
+	quest.3A8F80340607E969.quest_desc: [
+		"Put a scroll and a sword in the Arcane Anvil and the sword learns the spell. Right click casts it. School robes hold one spell as well, on top of what your book carries."
+		""
+		"It still costs mana, but swords recover twice as fast."
+	]
+	quest.3A8F80340607E969.title: "A Sword That Knows Fireball"
+	quest.3A9066030ADB395E.quest_desc: ["Six slots. A small step, but it's cheap."]
+	quest.3B05997CAE635817.quest_desc: [
+		"Read down the page for places to search, and across for the slot you've got free. Those are only the best odds. An abandoned campsite in a cave can hold any of these."
+		""
+		"Some campsite chests bite. A mimic always drops an artifact, so it's worth the fight. A few others are rigged with TNT, so check around a chest before you open it."
+	]
+	quest.3B05997CAE635817.title: "Where to Look"
+	quest.3B279DB561268BBB.quest_desc: [
+		"Holds a camera still so you can be in the picture too. A redstone signal takes the shot, so put a pressure plate beside it and let the animals photograph themselves."
+		""
+		"Stay in the area, or the camera jams. These photos don't count for your Field Guide, so take one by hand as well."
+	]
+	quest.3B67D65B1A99F8D1.quest_desc: [
+		"On a moving contraption it fells whole trees. Facing up, it cuts whatever rolls over it."
+		""
+		"A log can become several things, so set a filter on an upward saw. Without one it works through every option in turn."
+		""
+		"If items come out of the wrong side, reverse its spin."
+	]
+	quest.3B87A6BBB6B925F7.quest_desc: [
+		"Six shots as fast as you can click, and the quickest reload of any gun: one second."
+		""
+		"Aim suffers when you hurry, and it needs both hands, so leave the shield at home."
+	]
+	quest.3BAE0805360C3C8F.quest_desc: [
+		"Upgrading a backpack keeps what's inside it, so don't wait until you've emptied it."
+		""
+		"Copper gives you 45 slots instead of 27, but still only one upgrade slot."
+	]
+	quest.3BB8E8F4D70FDB9F.quest_desc: [
+		"Tanks join up when you stack them or place them in a square, up to three blocks wide. You can't pour a bucket into one. Use an Item Drain and a pump."
+		""
+		"Look at one with goggles to see exactly what's inside."
+	]
+	quest.3BF7D627441D2123.quest_desc: [
+		"About half of all Engine Assemblies fail, so start several at once."
+		""
+		"The finished engine is a furnace that turns a shaft. Feed it anything a furnace burns. It needs no water, wind or wires, so it suits anything that moves: ships, cars and boats alike."
+	]
+	quest.3BF7D627441D2123.title: "An Engine to Go"
+	quest.3CB42D5604E2B711.quest_desc: ["One of each. You're going to need a bigger stable."]
+	quest.3CB42D5604E2B711.title: "The Whole Stable"
+	quest.3CCFEEF482AFBA2B.quest_desc: [
+		"Hold this and right click casts for you, which is easier than reaching for a key. Your spells hit a tenth harder and your mana comes back a quarter faster."
+		""
+		"It's also cheap enough to make today."
+	]
+	quest.3CDA57FC997E340A.quest_desc: [
+		"Ordinary sails lift when they move through air, so a wing is just a flat row of them and a plane is a car that got ambitious."
+		""
+		"Find a long runway and get up speed before you expect anything. Keep the weight a little ahead of the wings."
+	]
+	quest.3CDA57FC997E340A.title: "Wings"
+	quest.3D1CDDB2EC26811A.quest_desc: ["Damage, then more damage while they burn. Firebolt costs little and never goes out of date."]
+	quest.3D1CDDB2EC26811A.title: "Fire"
+	quest.3D729A22A3555418.quest_desc: [
+		"Take a photograph with a Camera and hang it here. The frame grows to fill the space you leave for it, up to 3x3."
+		""
+		"Photograph the base today, and again in fifty hours."
+	]
+	quest.3D729A22A3555418.title: "Hang a Photograph"
+	quest.3D77C2AAB359FAA9.quest_desc: ["Some pillager outposts keep them in cages. Wild ones live in mystic groves."]
+	quest.3D77C2AAB359FAA9.title: "Allay"
+	quest.3DE8F18F95384D30.quest_desc: [
+		"Found in Ancient City chests, and not often. The Citadel's bookshelves can hide one too, but hardly ever. Four of the best books you can make start as one of these."
+		""
+		"Read the Warden's body language before you open the lid."
+	]
+	quest.3DF7590064EB1B18.quest_desc: ["Every machine and part in this tier. Your workshop has no more excuses."]
+	quest.3DF7590064EB1B18.title: "Fully Equipped"
+	quest.3E8B070891AFF352.quest_desc: ["Give it a redstone signal and everything after it turns the other way. That's how you send a lift up and bring it down again."]
+	quest.3F2AD2190E31721C.quest_desc: [
+		"Most real dinners come out of this. Set it over a lit campfire, a stove, or a Magma Block, which never goes out."
+		""
+		"If dinner is stuck in the pot, check the bowl slot. Drinks need glass bottles instead. Pick the pot up and the meal stays inside."
+	]
+	quest.3F4B23D5BCCB6BAF.quest_desc: [
+		"A Limited Barrel holds a lot of one item and shows it on the front. Fill a Spruce Limited Barrel I with stone and you can check your supply from across the room."
+		""
+		"Right-click to put a stack in, and twice quickly to add everything that matches. Punch the front to take some out. Versions II to IV split the front into more slots."
+	]
+	quest.3F4B23D5BCCB6BAF.title: "A Wall of Barrels"
+	quest.3FBF6F9E67184E05.quest_desc: [
+		"Most wizards leave you alone and will even trade. Opening or breaking a chest within 16 blocks of one ends that quickly."
+		""
+		"A beaten wizard always drops a scroll of its own school and one to three bottles of ink. Decide which you want before you touch anything."
+	]
+	quest.3FBF6F9E67184E05.title: "Wizard Manners"
+	quest.4022C28A5B7CDCB9.quest_desc: [
+		"Hold the trigger and it keeps firing: ten rounds, five a second. No other gun does that without a modifier."
+		""
+		"Each bullet is the weakest here. There are just a lot of them, so bring a full Bullet Box."
+	]
+	quest.406351F6B4539DE0.quest_desc: [
+		"Out of reach? A Light Hook casts further. A Heavy Hook does the opposite, which suits small ponds and holes in the ice."
+		""
+		"Only one hook fits a rod, so keep a few rods if you like to switch. Line and bobbers are there to look nice."
+	]
+	quest.406351F6B4539DE0.title: "Near and Far"
+	quest.407D947B6932BD9E.quest_desc: ["Rivers, lakes and the sea all have different fish, so try a few spots. You'll pull up some junk too. Right-click any boxes or chests you catch to open them."]
+	quest.40C991552A18B7D7.quest_desc: ["The undo button. It takes spells out of swords and orbs out of armour, and the orbs come back whole."]
+	quest.416EDB3114C0A406.quest_desc: ["Found near the bottom of the world, below Y -38, and it needs a netherite pickaxe. It's never beside a cave, so you have to dig for it."]
+	quest.41C73AAACE8C6898.title: "Cow"
+	quest.42271B0D39B35614.quest_desc: [
+		"Put a hopper between the Cooking Pot and its fire. Heat still gets through, and finished meals drop into the hopper."
+		""
+		"Send ingredients in through the top of the pot and bowls in through a side. The pot does the rest."
+	]
+	quest.42271B0D39B35614.title: "A Pot That Fills Itself"
+	quest.427C0C8E245304FA.quest_desc: [
+		"Put the journal in the Inscription Table, choose an empty slot and write the scroll into it. Then put the journal back on."
+		""
+		"It works backwards too. Take a spell out of the book and you get the scroll back."
+	]
+	quest.42BBD6207F429974.quest_desc: [
+		"Right-click your own pet with it and nothing short of the void can hurt it. Horses count too."
+		""
+		"Before you fit it, sneak and right-click a block to choose where home is. To take it off, sneak and right-click the pet with an empty hand."
+	]
+	quest.4320D650621E842B.quest_desc: [
+		"Hold right click on a handle and you won't fall off, however bad the flying gets. Sneak and hold to drag the craft itself."
+		""
+		"Put one by the door. You'll know why the first time you need it."
+	]
+	quest.4320D650621E842B.title: "Hold On"
+	quest.43457F1C41EFE9C3.quest_desc: ["Selling what you have too much of, and buying what you'd rather not make. You'll never need it to finish the pack. This page isn't ready to play yet."]
+	quest.43457F1C41EFE9C3.title: "Trade"
+	quest.4382B2CAEE98B16D.quest_desc: ["Fly up to the clouds in the Overworld and throw a music disc into them. Don't throw your favourite, because it won't come back the same."]
+	quest.4382B2CAEE98B16D.title: "Song of the Sky"
+	quest.439E6A2639CC5284.title: "Rhino"
+	quest.44463752D815B016.quest_desc: ["This turns something you've built into something that moves, and it's where every airship starts. The flight chapter takes it from here."]
+	quest.4485954971CE746C.quest_desc: [
+		"Stands on a table, hangs from a ceiling or sits on a wall. Stack up to four candles in one holder for more light."
+		""
+		"It goes down unlit, so bring a flint and steel."
+	]
+	quest.44937C20690D0B89.quest_desc: [
+		"Slides open instead of swinging, so it's right for a carriage, a platform or a tight corridor."
+		""
+		"Place two side by side and they open together. Framed Glass Doors slide too, and come much earlier."
+	]
+	quest.44937C20690D0B89.title: "Sliding Doors"
+	quest.451440E1A2F9E414.quest_desc: ["A redstone off switch for everything after it. Machines you aren't using stop costing you stress."]
+	quest.4537187F7B989C84.quest_desc: [
+		"Four iron nuggets make a hook that helps your rod last longer. It's also the base for the others:"
+		""
+		"Gold: better luck"
+		"Redstone: more time to reel in"
+		"Note: plays a sound when a fish is close"
+		"Double: a chance to catch two things"
+	]
+	quest.4567E833129CB517.title: "Cat"
+	quest.456B473CC672EDDB.quest_desc: [
+		"Cooking for friends? Feasts go on the table as a block. Put this one down and right-click with a bowl to take a serving."
+		""
+		"There are four in it, so four people eat from one dish."
+	]
+	quest.456B473CC672EDDB.title: "Feed the Table"
+	quest.4575A47244D1759D.quest_desc: [
+		"Lets you sleep through the night wherever you stop. Look at some clear ground, open your backpack and use the Sleeping tab to unroll the bag. Pick it up from the same tab."
+		""
+		"It won't move your respawn point, so your own bed still counts."
+	]
+	quest.45A4BA74BE5CB5CE.quest_desc: [
+		"Put a Wheel Mount at each corner and right click a Tire onto the front of it. Drive all four from a Portable Engine, and it's a car."
+		""
+		"If it bottoms out, turn the Suspension Strength up on the mount."
+	]
+	quest.45A4BA74BE5CB5CE.title: "Something With Wheels"
+	quest.45AF463B4C3538EB.quest_desc: ["An Apothecarist keeps a hut in swamps, with a cauldron worth looking at. Nature magic, potions, and a dislike of piglins."]
+	quest.45AF463B4C3538EB.title: "Swamp Hut"
+	quest.46081152BEF95B50.title: "Whale"
+	quest.4618DDA2C9713858.title: "Thoroughbred"
+	quest.461FF9BB53D8ABF0.quest_desc: [
+		"Your first spell book, with room for five spells. It has to be worn to work, in the spell book slot beside your armour."
+		""
+		"Spells aren't stuck in it. When you make a better book, you can move them across."
+	]
+	quest.46274ED75F85BF3A.quest_desc: [
+		"The straightest shot of the seven, and its fast bullet keeps its punch at range. One shot, then three long seconds."
+		""
+		"Good for things that haven't noticed you yet. Poor for things that have."
+	]
+	quest.46E21FA30564A043.quest_desc: [
+		"Stand the Physics Assembler on the deck, sticky face down, where you can reach it and the Analog Lever together. It flies with you, and you can't land without it."
+		""
+		"Turn the Analog Lever back down after testing and climb aboard. Then pull the assembler's lever. Nothing should happen yet, which is exactly what you want."
+	]
+	quest.46E21FA30564A043.title: "Before You Let Go"
+	quest.4725FDF3FF7B5D23.title: "Catfish (Naturalist)"
+	quest.473AAC950FCFF64D.quest_desc: [
+		"Right-click with the Chisel, put a spare stone block in the window and pick a pattern. Leave it in there and close the window."
+		""
+		"Now sneak and left-click one stone block in your wall. Without sneaking it changes a 3x3 patch."
+		""
+		"It only works when the two are the same kind, such as stone and stone. Nothing gets used up."
+	]
+	quest.473AAC950FCFF64D.title: "Start With a Chisel"
+	quest.476FD3B4D542F3B1.title: "Appaloosa"
+	quest.48A9F2FE387B6F79.quest_desc: [
+		"A Propeller Bearing spins whatever you build on it, as long as it has two sails or more. Each sail you add does more good than the last."
+		""
+		"So one big propeller beats several little ones."
+	]
+	quest.48A9F2FE387B6F79.title: "Build Your Own Propeller"
+	quest.4909E9EF041206A2.title: "Tiger"
+	quest.497FFD5845F8993E.quest_desc: ["Eats for you when you get hungry, using food from the backpack. Set the filter first, or your best meals will go the same way as the bread."]
+	quest.498904DA83AEF832.title: "Morgan"
+	quest.499982D01804B389.quest_desc: [
+		"Right-click it with film to load it. Then right-click to look through, and right-click again to take the picture. Sneak and right-click to change the film, lens, flash or filter."
+		""
+		"Every animal in the shot goes straight into your Field Guide, blurry or not. You have to be holding the camera, so a stand doesn't count."
+	]
+	quest.4A0DB8F4DFD76776.quest_desc: [
+		"Build an Airship Station at each stop and put a Vehicle Transponder on the ship. Switch the transponder to Recording Mode, press Start Recording and pick the two stations."
+		""
+		"Fly there and press Save Route Segment. Record the trip back the same way, then switch to Run Mode and press Start. Don't break the transponder, because every route on it goes too."
+	]
+	quest.4A0DB8F4DFD76776.title: "Send It Without You"
+	quest.4A24411A1F679D68.title: "Stick Bug"
+	quest.4A4A4DE59247CABB.quest_desc: ["Keep one on you underground and the time is on your screen. No more digging up into the middle of the night."]
+	quest.4A5DE8C54E1C1FE7.title: "Stag Beetle"
+	quest.4A7B4E534EFAC282.quest_desc: [
+		"If a spell or a camera button does nothing, another mod probably has the same key."
+		""
+		"Go to Options, Controls, Key Binds and search for the action by name. Click its key, press a free one, and you're done. Show Conflicts lists every clash at once, but plenty of those are harmless."
+	]
+	quest.4A7B4E534EFAC282.title: "When a Key Does Two Things"
+	quest.4AEE686E7A2C3647.quest_desc: [
+		"It pulls in experience orbs from ten blocks around and stores them. Hang one in a mob farm and pump it out."
+		""
+		"It'll drink from you as well, if you stand right against it."
+	]
+	quest.4B0D511A6B9EB645.quest_desc: [
+		"The first one with room for two upgrades, and 54 storage slots."
+		""
+		"If you haven't made the copper one yet, you can go straight from leather to iron."
+	]
+	quest.4B26D0172B6E919F.quest_desc: [
+		"Sneak and right-click a chest with the backpack in your hand to unload into it. Set the filter to match what's already in the chest and it will only drop off what belongs there."
+		""
+		"The Restock Upgrade does the opposite, and fills the backpack from a chest."
+	]
+	quest.4B501A354D93DB86.quest_desc: [
+		"Gives a barrel the look of other blocks, with one for the frame and one for the panels. Chests can be tinted."
+		""
+		"Pick the blocks your room is already built from and the storage disappears into the wall."
+	]
+	quest.4B6AB4B5FF106173.title: "Percheron"
+	quest.4B72D2487D803741.title: "Leaf Insect"
+	quest.4D3FC7181CFB4772.title: "Axolotl"
+	quest.4D4D2BFC8C3C6F78.quest_desc: [
+		"Pushes blocks out in a straight line. Put one Piston Extension Pole behind it for every block you want it to travel."
+		""
+		"A plain one leaves its load behind when it comes back. Click the front with a slimeball to make it sticky, and it pulls the load home too. Reverse the power to bring it in."
+	]
+	quest.4DDB3CBB62BD9694.quest_desc: [
+		"Pull the lever again to turn the craft back into ordinary blocks. The assembler has to be on the craft, and usually is, because it comes along for the ride."
+		""
+		"It works when you're nearly level, almost still and close to the ground. It snaps to the grid, so leave a block of space all round. The goal just counts pulls of the lever."
+	]
+	quest.4DDB3CBB62BD9694.title: "Park It"
+	quest.4DEAB0D938F171DA.quest_desc: [
+		"Spend time with one horse and it gets faster and jumps higher. Its breed's special ability grows too."
+		""
+		"Most of the bond comes from staying close to it. A brush every few minutes helps, and so do a golden apple and a name tag."
+	]
+	quest.4DEAB0D938F171DA.title: "A Closer Bond"
+	quest.4DEEC6CE8D8237AD.quest_desc: [
+		"A pouch for 256 bullets in one slot. Guns reload straight from it, and any bullets you pick up go in by themselves."
+		""
+		"Loose bullets are used first, so the box is your reserve."
+	]
+	quest.4E355AF9F1DB11A1.title: "Mammoth"
+	quest.4E52F0B98FFA4CD1.quest_desc: ["A stone tower on mountains and in snowy country. The Cryomancer inside sells ink, which makes this the friendliest place to get some."]
+	quest.4E52F0B98FFA4CD1.title: "Mountain Tower"
+	quest.4E545CD82BD3C226.quest_desc: ["Twelve slots, 200 mana, and every spell is ready again a fifth sooner. The best book for someone who won't choose a school."]
+	quest.4F7E450819A9BA56.quest_desc: [
+		"Air thins as you climb, so a balloon rises until lift and weight match, then stays there. Each notch is really a height."
+		""
+		"Chasing it up and down is how people hit trees. Dropping the lever to zero also gets you down, once."
+	]
+	quest.4F7E450819A9BA56.title: "Each Notch Is a Height"
+	quest.4FDCFEAD660E3712.quest_desc: [
+		"These five never bite. Find them swimming and use a sword without Fire Aspect, or they'll cook. There are two kinds of Catfish and Piranha, and this row wants Naturalist's."
+		""
+		"Bass keep to rivers and swamps, Catfish to swamps, and Piranhas to jungles and lush caves. Anglerfish and Blobfish are out in the oceans, away from the ice."
+	]
+	quest.4FDCFEAD660E3712.title: "Fish You Have to Meet"
+	quest.4FEE8B1E78064F41.quest_desc: ["Kill something with a bullet while you're fully under water. Bullets hate it down there, unless they have a Spiral Tip."]
+	quest.4FEE8B1E78064F41.title: "Out of Their Depth"
+	quest.4FF5956220D4A57C.quest_desc: [
+		"Two shots of eight pellets, meant for whatever is already in the room with you. The damage is shared between the pellets, so it's only as good as you are close."
+		""
+		"It kicks. Don't fire it with your back to a drop."
+	]
+	quest.5008631CAF6F4539.quest_desc: [
+		"Six measured shots, two a second, and each one goes where you point it. This is the one to carry if you only carry one."
+		""
+		"It takes two seconds to refill, so count to six."
+	]
+	quest.5015ACC77D3114B5.quest_desc: [
+		"This is where you set up your rod. Place it, open it and put your iron rod in the slot. Spaces for a hook and bait will appear."
+		""
+		"It takes a block of iron, five ingots, a chest and two kelp. Algae or green dye works too. It also stores your spare tackle."
+	]
+	quest.50CA772ADC07A010.quest_desc: [
+		"Swaps the tool in your hand for the right one when you hit something. Keep one tool on your hotbar and the rest in the backpack."
+		""
+		"It only works while you're holding a tool or a sword, so it won't pull the torch out of your hand."
+	]
+	quest.50D01BB7B072089C.title: "Snail (Critters)"
+	quest.521B85E9BBD57F20.quest_desc: [
+		"Start with this one, because it's by far the easiest to develop. Take some photos, then sneak and right-click with the camera to take the roll out."
+		""
+		"A bottle of water is all it needs. That gives you a developed roll, ready for the Lightroom."
+	]
+	quest.5265A0F438D0F0EE.quest_desc: ["A proper dinner does more for you than a stack of bread. Most people start here, because everyone has to eat."]
+	quest.5265A0F438D0F0EE.title: "The Kitchen"
+	quest.5283411708866AF1.quest_desc: [
+		"Set the look you want in the Decoration Table, then paint barrels where they stand. No need to empty or move them."
+		""
+		"Use it on a Storage Controller to paint everything connected to it."
+	]
+	quest.5283411708866AF1.title: "Paint It in Place"
+	quest.5295B9177F90374E.quest_desc: [
+		"Looks like a clay pot and works like Rich Soil: plants on top grow faster, and a mushroom becomes a whole colony."
+		""
+		"Try a brown mushroom in one by the kitchen door."
+	]
+	quest.52A5D6729839525C.quest_desc: [
+		"Slower damage, but what you hit stops coming towards you. Start with Icicle."
+		""
+		"Strays drop the bones."
+	]
+	quest.52A5D6729839525C.title: "Ice"
+	quest.533F6574115DB828.title: "Wolf"
+	quest.53808651A25B397A.quest_desc: ["Seven guns that share one kind of bullet. Good to have before the Nether."]
+	quest.53808651A25B397A.title: "Guns"
+	quest.53FD37C31670CD65.title: "Bat"
+	quest.540B1827F999C105.title: "Cod"
+	quest.543E579C6ADAE4E4.quest_desc: [
+		"Every chest has a sort button, and so does your own inventory. The arrows beside it move everything across in one go."
+		""
+		"There's a search box too, which beats hovering over forty stacks."
+	]
+	quest.543E579C6ADAE4E4.title: "Tidy in One Click"
+	quest.544625EBC8421448.quest_desc: [
+		"A tower in woods, hills, plains or swamps, usually with something burning in it. The Pyromancer trades too."
+		""
+		"The cellar is less friendly than the owner."
+	]
+	quest.544625EBC8421448.title: "Pyromancer Tower"
+	quest.54CB278ACBB57ABD.quest_desc: [
+		"No film, no developing and no Lightroom. Right-click it with slides to load up to twelve, and each photo comes straight out."
+		""
+		"Here are three slides to start you off. It needs glowstone, so most people get one after their first Nether trip."
+	]
+	quest.561026586473591D.quest_desc: [
+		"Any shovel is a paddle. Stand on the deck and hit the water with it to push yourself along."
+		""
+		"A propeller is less tiring."
+	]
+	quest.561026586473591D.title: "Shovels Are Paddles"
+	quest.56284C94EB9B6B4B.title: "Desert Scorpion"
+	quest.56521A6574237B35.title: "Koi Fish"
+	quest.566DED27D14ECC91.quest_desc: [
+		"You won't find a recipe for this staff. Put up an ordinary Lightning Rod, wait for a thunderstorm and right click the rod with an Energized Core."
+		""
+		"It uses up both, explodes and starts fires, so do it well away from anything you built."
+	]
+	quest.56749A70B1A16B86.title: "Deer"
+	quest.56761A016BFFB6BA.quest_desc: [
+		"Hang one from the top of a shaft and keep clicking it with more. The rope grows from the bottom, so you never have to climb down to add to it."
+		""
+		"Slide down it, climb back up, and click it with an empty hand to reel it in."
+	]
+	quest.56ABACF4397FC98F.quest_desc: [
+		"Every spell belongs to a school, and you can mix them freely. Gear only strengthens its own school, so most people end up with a favourite."
+		""
+		"Each column is one school, and a blank means there's nothing to collect there. A ninth school is waiting at the bottom of the page."
+	]
+	quest.56ABACF4397FC98F.title: "Choose a School"
+	quest.56C4B6D0749A07B7.quest_desc: [
+		"The best thing in the water. In open water, expect about one chest in 690 catches without luck, one in 230 with a Gold Hook, or one in 74 with the hook and Luck of the Sea III."
+		""
+		"Place the chest you fished up and open it for Neptunium gear or ingots. Neptunium Nuggets bite now and then too, so save those."
+	]
+	quest.56F7013C9A864FEC.quest_desc: [
+		"Nothing to do here yet. The electrical tier is still being designed."
+		""
+		"The idea is simple: the turbines you already own start making electricity."
+	]
+	quest.56F7013C9A864FEC.title: "Not Built Yet"
+	quest.579C1E4EDB79F062.quest_desc: [
+		"Right-click a sail with dye to colour it. Click again and the colour spreads through the sails around it."
+		""
+		"If a windmill is the biggest thing in your valley, it may as well match the house."
+	]
+	quest.579C1E4EDB79F062.title: "Colour Your Windmill"
+	quest.58233BD8D0312029.quest_desc: [
+		"Fix one under a window and fill it with flowers. Tall flowers, ferns, berries and vines all fit."
+		""
+		"Two shades of one colour usually look better than one of everything."
+	]
+	quest.58FE0584EB93C724.quest_desc: ["Ten slots and 100 mana. Most people could stop here."]
+	quest.593F7AFBC52DFE5D.quest_desc: [
+		"A building block for moving arms. A row of them moves together, and slime on a side makes it grab what's next to it."
+		""
+		"Use a wrench to set how far it reaches. For odd shapes, Super Glue is easier."
+	]
+	quest.5A49C95861332BDB.title: "Pig"
+	quest.5AF320B999338B3D.quest_desc: [
+		"A striped roof for a market stall or platform. It also catches you: land on one and you bounce instead of getting hurt. Let go of sneak before you land, or it won't save you."
+		""
+		"Sneaking while you stand on it drops you through. Right-click with an empty hand to switch between flat and sloped."
+	]
+	quest.5B079EF9FAE4E3B0.quest_desc: ["From here on you get a cylinder instead of a single barrel. Six shots change how you fight: you can miss once and still be fine."]
+	quest.5B38EF1944D6D66B.quest_desc: [
+		"This is how a bucket gets into your pipes. Right-click it with a full one, or let a belt roll full ones over the top. It hands back the empties."
+		""
+		"Then run a pipe from the drain to a tank, with a Mechanical Pump in the middle pointing at the tank."
+	]
+	quest.5D05D224DA245737.quest_desc: [
+		"Trains, and the first parts for ships that fly."
+		""
+		"Brass doesn't need it. Build it when you're tired of walking."
+	]
+	quest.5D05D224DA245737.title: "Locomotive Machine"
+	quest.5D412626478E85FF.quest_desc: [
+		"Build four walls, each five wide and four tall, around an empty five by five space. Lay a five by five lid on top. That's 105 blocks, and you can leave the corners and edges empty, because diagonal gaps don't leak."
+		""
+		"Envelopes of any colour cling together by themselves. Plain wool works too, but it needs glue."
+	]
+	quest.5D412626478E85FF.title: "Build a Balloon"
+	quest.5D7F5D454FE349F8.quest_desc: [
+		"Stress is what a machine costs to run, and your wheel can only pay for so much. Wear these and look at a working machine to see its cost."
+		""
+		"A Speedometer on the line shows its speed. A Stressometer shows how much of your power is spent."
+		""
+		"If everything stops at once, look at a machine. If it says Overstressed, add a wheel, slow the line down or take something off it."
+	]
+	quest.5D9D2F5CA199F354.title: "Ladybug"
+	quest.5E02B7FC71DE05EA.quest_desc: [
+		"The minimap already shows your coordinates, so this is for anyone who'd rather hide it. Carry a compass and they appear at the edge of the screen. It doesn't need to be in your hand."
+		""
+		"A clock does the same for the time, a map for the biome, and an altimeter for your height."
+	]
+	quest.5E928555BCBF2ED2.quest_desc: ["A lone one sometimes stands in the open during a thunderstorm. Use the spyglass from far away, because walking up to it brings lightning and riders."]
+	quest.5E928555BCBF2ED2.title: "Skeleton Horse"
+	quest.5EAD4F8CBE9098CB.quest_desc: [
+		"Nothing to do here yet. The finale is still being designed."
+		""
+		"It ends with a rocket. Everything before it is practice."
+	]
+	quest.5EAD4F8CBE9098CB.title: "Not Built Yet"
+	quest.5EBF03F8F27CD57E.title: "Jellyfish (Naturalist)"
+	quest.5EBFA520A2B37D78.quest_desc: [
+		"Nothing to do here yet. The steel tier is still being designed."
+		""
+		"It will bring blast furnaces, oil and plastic, so leave some flat ground free near water."
+	]
+	quest.5EBFA520A2B37D78.title: "Not Built Yet"
+	quest.5ECFB72F9AA29009.quest_desc: [
+		"Put the burner under the middle of the opening, with a small deck around it. Join deck and balloon with a few fence posts, and glue the lot."
+		""
+		"Turn the burner's dial from 500 down to 100 for this balloon. It runs on redstone and burns no fuel, so give it an Analog Lever. Pull that a little and hot air starts to gather."
+	]
+	quest.5ECFB72F9AA29009.title: "Light the Burner"
+	quest.5ED34D1D2762E779.quest_desc: [
+		"The Gyroscope is a flywheel that hates tilting. Spin it and the ship stays level, whatever you've stacked on one side."
+		""
+		"It does its best work at 256 RPM. If goggles call it underpowered, the ship is too heavy for one, so add another."
+	]
+	quest.5ED34D1D2762E779.title: "Stay Level"
+	quest.5EF6E5A0243E4F49.title: "Arrau Turtle"
+	quest.5F0667DE847E2E1F.quest_desc: [
+		"Put your catch on a cutting board and use your knife. Bigger fish give more fillets."
+		""
+		"Cook them on a campfire, or craft one raw fillet with seagrass for sushi."
+		""
+		"Cod and salmon give slices instead, so use a different fish for this one."
+	]
+	quest.5F40F50694FAC15F.quest_desc: [
+		"The box at the top of the screen isn't only a name. Look at a crop and it tells you how grown it is, and look at a furnace to see what's cooking."
+		""
+		"It also shows which tool a block needs, before you waste an hour with the wrong one."
+	]
+	quest.5F40F50694FAC15F.title: "Just Look at It"
+	quest.5FD4FC6404954B94.quest_desc: [
+		"Nothing to do here yet. The tier after the Andesite Machine is still being designed."
+		""
+		"If you want a head start, look for a meteorite, make a Blaze Burner, and keep your Axial Mechanism line running."
+	]
+	quest.5FD4FC6404954B94.title: "Not Built Yet"
+	quest.6099D361C0159D41.quest_desc: [
+		"Steam lifts too. A Steam Vent on a boiler fills the balloon above it, and wants the same heat, water and space as a Steam Engine."
+		""
+		"It's a lot to carry, so save it for a ship big enough to deserve one."
+	]
+	quest.6099D361C0159D41.title: "Lift by Steam"
+	quest.609CC2BA5B19DB2C.quest_desc: ["Look around ant hills, in jungles and savannas."]
+	quest.609CC2BA5B19DB2C.title: "Ant"
+	quest.60EB6D6B8E409A34.quest_desc: [
+		"Feed one to either blaze and it works past the normal limits for a while: higher levels, and enchantments that shouldn't share an item."
+		""
+		"It also calls down lightning. Put a Lightning Rod next to it first."
+	]
+	quest.611BA2FD557AA136.quest_desc: [
+		"Your first gun: one shot, then two seconds to reload. Up close that shot hits harder than any other single bullet here."
+		""
+		"Hold it in your main hand. Left click fires and R reloads. If R does nothing, find Reload in Controls and give it a free key, because several things here want that one."
+	]
+	quest.6142E2922AEACDDE.quest_desc: [
+		"Eight slots and 100 mana from an ordinary dungeon chest, if you're very lucky. It leaves you a little weaker against magic."
+		""
+		"It can be nursed back to health as the Druidic Tome."
+	]
+	quest.61C1AA4CEB28BF2F.quest_desc: [
+		"Crops on Rich Soil sometimes grow an extra step for free. Hoe it like dirt and plant as normal."
+		""
+		"Leave a patch unhoed and mushrooms on it spread into colonies. Shear a full-grown colony, then cut it on the Cutting Board."
+	]
+	quest.620EA62EE23276DF.title: "Frog"
+	quest.62B559EAB747F0CF.title: "Parrot"
+	quest.62BDE6F922A17D3D.quest_desc: ["Lets you craft from inside your backpack, so the crafting table can stay at home. Handy for turning a night's loot into something smaller."]
+	quest.62FF58B8172B945C.quest_desc: [
+		"Your first rod catches the same fish, but it can't hold any tackle."
+		""
+		"An iron rod can. It has room for a hook, bait, line and a bobber."
+	]
+	quest.632EE95340B0E12F.quest_desc: [
+		"Dropped by Ancient Knights. In the Nether, look for old battlefields with heaps of armour lying about."
+		""
+		"Break a heap and its owner gets up. One at a time is plenty."
+	]
+	quest.633109B111DFEF54.quest_desc: [
+		"120 slots and seven upgrades. It's as big as a backpack gets."
+		""
+		"The jump in storage is small. Those two extra upgrade slots are the real reason to bother."
+	]
+	quest.63A4BE103F588D1C.quest_desc: ["The last tier, which ends with a rocket to the Moon. This page isn't ready to play yet."]
+	quest.63A4BE103F588D1C.title: "Computation: To the Moon"
+	quest.63DB9802BF488CF2.title: "Clam"
+	quest.63DCA4BA361EB74D.quest_desc: [
+		"Put the book you want to copy in the slot on the Printer's side. It isn't used up. Pipe liquid experience in, then send plain books underneath on a belt or Depot."
+		""
+		"One good Mending book is all the Mending books you'll ever need."
+	]
+	quest.63EB81053E8BD81A.quest_desc: [
+		"Each one passes a saw and a press eight times. Put both on one belt and send the Incomplete Engine Assemblies back to the start of it."
+		""
+		"Filter everything else off at the end: good assemblies into one chest, scrap into another. Scrap is mostly iron, and now and then a helmet."
+	]
+	quest.63EB81053E8BD81A.title: "Half of Them Fail"
+	quest.64200B5B2E088432.title: "Box Turtle"
+	quest.642F8B468959F53F.quest_desc: [
+		"One of each, from flint to clockwork. Each gun ticks off on its own, so the early ones can stay in a chest."
+		""
+		"A sensible person would stop at two."
+	]
+	quest.642F8B468959F53F.title: "All Seven"
+	quest.642FF9297D5C7190.quest_desc: ["108 slots and five upgrades. Now you can stop choosing between tools and comforts."]
+	quest.64849DDB5DA44897.quest_desc: ["Breed a horse with a donkey. If they refuse, try a horse of the other sex."]
+	quest.64849DDB5DA44897.title: "Mule"
+	quest.651599E3576056F7.quest_desc: [
+		"Every ship needs a name, preferably before its first crash. Put a Nameplate on it, right click the plate and type."
+		""
+		"Plates on the same ship all share the name. Honeycomb locks it."
+	]
+	quest.651599E3576056F7.title: "Name It"
+	quest.65391A512AD37549.title: "Sheep"
+	quest.655C7AF9FBCF714A.quest_desc: [
+		"An empty orb. Fill it with one school's runes, then use the Arcane Anvil to add 5% to that school. Armour, books and staffs each take up to three."
+		""
+		"Mana, recovery and protection have orbs too."
+	]
+	quest.6597E62DB2CC1234.title: "Anglerfish"
+	quest.65DF65358AC08887.quest_desc: [
+		"The bottom stays open. Hot air collects under the lid and fills downwards, so it has no reason to leave."
+		""
+		"Only wool and envelopes hold it in. One plank in the wall is a hole."
+	]
+	quest.65DF65358AC08887.title: "Open at the Bottom"
+	quest.65F8D321C9A2ECB9.title: "Capybara"
+	quest.66C22F55114CB691.quest_desc: [
+		"This is the middle of both your farms. Point its face at the arm, up for trees and down for kelp, and bring power in at the back."
+		""
+		"Set the first block of the arm against that face, then glue the rest to it. Give it power and it starts. Right-click with an empty hand to stop it, and the arm turns back into ordinary blocks."
+		""
+		"Go slowly, and clear a full circle first."
+	]
+	quest.66E9B20554079769.title: "Fox"
+	quest.683949C7E49EEED0.title: "Black Bear"
+	quest.68C30D14CDB12C01.quest_desc: ["Lets one fluid through and blocks the rest. Use it when two fluids share a pipe or a basin."]
+	quest.68D1356F7C2D3738.quest_desc: ["Every animal there is to find, and you didn't have to hurt any of them."]
+	quest.68D1356F7C2D3738.title: "The Complete Guide"
+	quest.69389A212F42431A.quest_desc: ["Every part there is. You could build anything now, so build something that comes back down in one piece."]
+	quest.69389A212F42431A.title: "Every Part"
+	quest.69D99CE73DF51DF3.quest_desc: ["Machines that make decisions: arms, brass funnels and packages that find their own way. This page isn't ready to play yet."]
+	quest.69D99CE73DF51DF3.title: "Brass"
+	quest.6A35EAAC75DB4A9F.quest_desc: [
+		"Too good to eat? Hang this on a wall and right-click it with the whole fish, before you cut it up."
+		""
+		"Mounts come in six woods, so your trophy wall can match the house."
+	]
+	quest.6A35EAAC75DB4A9F.title: "One for the Wall"
+	quest.6A6FA112B69DF23E.quest_desc: ["Comes in pairs with a wandering trader. Give it time and one will visit you."]
+	quest.6A6FA112B69DF23E.title: "Trader Llama"
+	quest.6ABF5319E74D5FBD.title: "Shire"
+	quest.6AF5CDE5B01405FF.quest_desc: [
+		"A small cogwheel meshed with a large one turns twice as fast. Put the small one diagonally beside the large one, not straight next to it."
+		""
+		"To double it again, fit another large cogwheel on the small one's shaft and repeat. That takes a water wheel from 8 RPM to 32, just enough for a mixer."
+		""
+		"Large cogwheels also mesh at a right angle, which is a handy way round a corner."
+	]
+	quest.6B9E33DC269E461F.quest_desc: [
+		"Use carpet on stairs and slabs and it follows their shape."
+		""
+		"Run one colour down the middle of a wide staircase and leave the edges bare."
+	]
+	quest.6B9E33DC269E461F.title: "Carpet the Stairs"
+	quest.6BD95B14FF082A84.title: "Bee"
+	quest.6BDC9F881794BD53.quest_desc: ["Softens falls and stops your horse sinking into powder snow. Fit it before you ride anywhere steep or cold."]
+	quest.6C2E23707D9C5135.quest_desc: [
+		"Drop items in the top and they come out ground up. It turns clay blocks into clay balls, and wheat into flour."
+		""
+		"It takes power from a cogwheel at its side or a shaft from below. A funnel or chute can empty it for you."
+	]
+	quest.6C53CCB7C5D318E4.quest_desc: [
+		"Framed Glass joins into one clean sheet, so a whole greenhouse roof has a single thin border."
+		""
+		"The horizontal and vertical versions make long strips instead. Cut any of them from plain glass in a Stonecutter."
+	]
+	quest.6C53CCB7C5D318E4.title: "A Greenhouse Roof"
+	quest.6C5D769956821452.quest_desc: [
+		"Hang it on a wall and right-click it. Lay out a recipe you make all the time, such as shafts, in its grid. It only copies the items, so you keep them."
+		""
+		"Close it, and from then on each right-click crafts one from what you're carrying. Use a wrench on it to change the recipe."
+	]
+	quest.6CA4091697A05F42.quest_desc: [
+		"A scope and a bayonet both use right click, and the scope always wins. Fit one or the other."
+		""
+		"Single shot guns gain most from Gun Oil, because they spend most of the fight reloading."
+	]
+	quest.6CA4091697A05F42.title: "What Goes Together"
+	quest.6CC183887EFD4970.quest_desc: [
+		"Fit the Upgraded Saddle, then right-click the horse with the cart to hitch it. Right-click the cart with a chest to haul cargo."
+		""
+		"The small cart also takes a hoe, to plough three rows at once, or a shovel, to lay a path. The large one doesn't. Unhitch before you whistle, because a horse with a cart won't come."
+	]
+	quest.6CCE76EB805CFC90.quest_desc: [
+		"Inverted lamps are lit until they get a redstone signal, so this one needs no wiring at all."
+		""
+		"Add a lever later and you have a light switch. They come in all sixteen colours."
+	]
+	quest.6CCE76EB805CFC90.title: "Lit Without Wiring"
+	quest.6D76F6EC707D380E.title: "Jungle Scorpion"
+	quest.6D86BF10A72D1E1F.quest_desc: [
+		"Each row is a kind of dish. The further right it sits, the more you need to find first, such as a wild crop, a jungle plant or honey. Eggs, milk, wheat, mushrooms and common meat don't count."
+		""
+		"The last column needs a Create machine, the Nether or a dungeon, however short its recipe."
+	]
+	quest.6D86BF10A72D1E1F.title: "How the Menu Works"
+	quest.6DAD504039D36690.title: "Duck (Untitled Duck)"
+	quest.6DC14B3948804554.quest_desc: [
+		"Sneak and right-click a Tripwire Hook with a sword, pickaxe or axe to hang it up."
+		""
+		"A row by the door gives your old iron tools somewhere to retire."
+	]
+	quest.6DC14B3948804554.title: "Hang Up Your Tools"
+	quest.6DF6C192B78BF515.quest_desc: ["Win a duel with the first shot from a full magazine, wearing a Tricorne. There won't be a second."]
+	quest.6DF6C192B78BF515.title: "Ten Paces"
+	quest.6EFF68C530B76D8F.quest_desc: [
+		"A Minnow lasts for about fifty catches as bait, a Leech for thirty-five and a Worm for twenty."
+		""
+		"They all bring bites at the same speed, so use whatever you have. Nothing is used up until you land something."
+	]
+	quest.6EFF68C530B76D8F.title: "Better Bait"
+	quest.703E7921C502E0AC.title: "Squid"
+	quest.70710672C0100F3F.quest_desc: [
+		"Leather armour, improved. Each piece adds 25 mana, so the full set doubles what you started with."
+		""
+		"It stops arrows about as well as you'd expect from a bathrobe."
+	]
+	quest.70710672C0100F3F.title: "A Proper Robe"
+	quest.708503293ADB7267.quest_desc: ["It points to the nearest Catacombs. They're buried and easy to walk over, so this saves a week of digging."]
+	quest.70B453232B00BBB0.quest_desc: [
+		"Your things wait for you in a grave, however long you take. Break it and everything goes back to the slot it came from."
+		""
+		"The map marks where you died, and the obituary in your inventory lists the place and what you lost. Nobody else can open your grave."
+	]
+	quest.70B453232B00BBB0.title: "If You Die"
+	quest.70DDA9F80E4ECA47.title: "Duck (Naturalist)"
+	quest.70E952F47F29D5EE.quest_desc: [
+		"A thin panel that takes the look of whatever block you use on it. Good for hiding pipes and shafts behind a wall that matches the rest."
+		""
+		"Click again with the same block to turn the pattern. Copycat Steps do the same for ledges."
+	]
+	quest.70E952F47F29D5EE.title: "Hide the Pipes"
+	quest.714B8E48022AD50C.quest_desc: ["All thirty, bought and paid for. Now you can stop reading tooltips and start having favourites."]
+	quest.714B8E48022AD50C.title: "The Gunsmith's Drawer"
+	quest.714F485A3B552AB5.quest_desc: ["Blast furnaces, oil and plastic. This page isn't ready to play yet."]
+	quest.714F485A3B552AB5.title: "Steel"
+	quest.719B57DB6339FB1B.quest_desc: [
+		"Hang rope above a tomato plant and the vine climbs it, so one square of farmland gives you several to pick from."
+		""
+		"Right-click ripe tomatoes to pick them. Breaking the vine means growing it again."
+	]
+	quest.719B57DB6339FB1B.title: "Tomatoes Climb"
+	quest.71B012AA1180799B.quest_desc: [
+		"Seal a full wooden chest or barrel with this and you can pick it up with everything still inside."
+		""
+		"It only works on the upgradeable storage, not on ordinary chests."
+	]
+	quest.72149118519D1C26.quest_desc: [
+		"Put the assembler's sticky face against your glued blocks. Hold right click on it and pull the lever."
+		""
+		"Try it with something small and silly first. A bench is ideal, because nobody misses a bench."
+	]
+	quest.72149118519D1C26.title: "Pull the Lever"
+	quest.72558499C2BBD678.quest_desc: [
+		"Moves items straight down between containers, no power needed. It's the easiest way to empty a millstone or an Extruder."
+		""
+		"Put a fan underneath, blowing up, and it lifts items instead."
+	]
+	quest.72AA2D9083DFB3A9.quest_desc: ["Dark, large and full of the dead. Mark your way in before you go looking for the throne room. The Necromancers here can drop scrolls."]
+	quest.72AA2D9083DFB3A9.title: "The Catacombs"
+	quest.72D0108BAB781A59.quest_desc: ["Fit two Scattershots to a Blunderbuss. That's fourteen pellets from one shot, and twelve of them have to hit the same target. Stand very close."]
+	quest.72D0108BAB781A59.title: "Closer Than That"
+	quest.7324AB02D7F94568.title: "Rabbit"
+	quest.7336A7574C318576.quest_desc: [
+		"Tomatoes grow wild in hot, dry places. The bushes mostly give seeds rather than fruit, so plant those at home."
+		""
+		"Tomato Sauce, pasta and burgers all lean on them, so this is a good first crop to go looking for."
+	]
+	quest.73AA74BCFD67644D.quest_desc: [
+		"Fish take to this rod more readily than any other, and reeling in never wears it down."
+		""
+		"Move your best hook over to it in the Tackle Box. Then go and catch what's left below."
+	]
+	quest.73C326128A7F6029.quest_desc: [
+		"Your culinary journey starts here."
+		"A sharp knife is a good place to start."
+		""
+		"Use it to finish off animals. Some passive mobs will drop extra materials when killed with a knife. Good for extra leather from Cows, or ham from Pigs about half the time."
+		""
+		"Stick to a sword for monsters."
+	]
+	quest.740A248363F75131.quest_desc: ["The most a careful looter usually finds. Better than this, and you're either lucky or brewing."]
+	quest.7417D881553F2CEA.quest_desc: [
+		"The saddle that makes a horse useful for more than riding. It opens slots for a chest, horseshoes, a medkit and a glider, and you can't hitch a cart without it."
+		""
+		"Hold it and look at a horse to compare speed, jump and health before you tame one."
+	]
+	quest.741F8645A718CF02.quest_desc: [
+		"The dust that everything magical is made from. It turns up in the same chests as scrolls, and most spellcasters drop some."
+		""
+		"You'll want a lot of it, so never leave it behind."
+	]
+	quest.743085F9E4187513.quest_desc: [
+		"Turns whatever sits on it a quarter at a time when it gets a redstone signal."
+		""
+		"Try a statue on one as a slow shop display, or use it to wind a Pulley Block."
+	]
+	quest.74559A1804BEE4BE.title: "Mustang"
+	quest.74C4DC2D046F09C3.quest_desc: [
+		"This turns a pile of blocks into one solid thing that can fall, float, roll or fly. Chests, furnaces and machines aboard all keep working."
+		""
+		"It opens with the Locomotive Machine, and everything on this page starts with it."
+	]
+	quest.74D3096102B348B0.quest_desc: [
+		"Wear it in your back slot and press B to open it. It has one upgrade slot, and the row below shows what's worth putting in it."
+		""
+		"To set it down like a chest, hold it and sneak-right-click the ground. It keeps everything inside when you pick it up again."
+	]
+	quest.74FF55A7B8D26139.quest_desc: ["Put this down as a block and leave it. It slowly turns into Rich Soil, faster with open sky, water, or mushrooms nearby."]
+	quest.75222934DBA563DA.quest_desc: ["Eight slots, 50 mana, and your slow spells finish sooner. The hide comes from hoglins."]
+	quest.752526E3453D71BD.quest_desc: [
+		"The simplest steering is two propellers, one on each side. Stop or reverse one and the ship turns towards it."
+		""
+		"This works even when you're barely moving, so it suits slow balloons best. A Directional Gearshift on each side does it with levers."
+	]
+	quest.752526E3453D71BD.title: "Two Are Better Than One"
+	quest.75606C862A3C45B6.title: "Goose"
+	quest.75C2BB081BAF1009.quest_desc: [
+		"The ninth school, and the only one you have to learn spell by spell. Each manuscript teaches one, and only then can you write or cast it."
+		""
+		"The torn pages turn up in Ancient Cities, strongholds and the Citadel. The focus is an Echo Shard."
+	]
+	quest.75F6D6B6482A97C4.quest_desc: [
+		"A belt that stays put. Set one under a press or Deployer when you only need a few of something."
+		""
+		"Right-click to put an item down or take it back."
+	]
+	quest.7612220F8064C76E.quest_desc: [
+		"A spyglass fits on the camera as a lens and gets you much closer. It's the easiest way to photograph anything that bites."
+		""
+		"You lose the wide view, so swap it off for landscapes."
+	]
+	quest.7612220F8064C76E.title: "A Longer Lens"
+	quest.762A3C8A35D21B71.quest_desc: [
+		"Draw on it. Use a dye for chalk, or an empty hand to open it up close."
+		""
+		"Put several together for a bigger drawing, such as a map of the base or the plan for your next machine. Honeycomb keeps it from being wiped."
+	]
+	quest.762A3C8A35D21B71.title: "Draw a Plan"
+	quest.765A205409ECF41F.quest_desc: ["Hangs a photo on a wall, floor or ceiling, up to three blocks across. Rub a Glow Ink Sac on it and it lights up at night."]
+	quest.7665820E9EE78A6B.quest_desc: [
+		"Fish are dinner too, and more kinds live here than you'd think. Cod and Salmon cut into slices, and Aquaculture's fish into fillets."
+		""
+		"The Fishing page has the rods, the bait and where each fish lives."
+	]
+	quest.7665820E9EE78A6B.title: "Gone Fishing"
+	quest.769491B0D687BC10.quest_desc: [
+		"This is the hinge. Glue your rudder together, stand it against the bearing, and run the wheel's shaft to the bearing's cog."
+		""
+		"Click it with an empty hand to set the rudder loose. It stays at whatever angle you leave it."
+	]
+	quest.769491B0D687BC10.title: "A Hinge That Holds"
+	quest.77307E01B2D05329.quest_desc: [
+		"Your health comes out of theirs. Ray of Siphoning heals you for all the damage it does."
+		""
+		"To fill a vial, light a campfire under a cauldron and drop something living in. Nobody said it was a nice school."
+	]
+	quest.77307E01B2D05329.title: "Blood"
+	quest.77416B32B834F72B.title: "Bass"
+	quest.7751B8972C529D0F.quest_desc: [
+		"An old fire with an old grudge. He's harder than the Dead King, so bring the best of your school with you."
+		""
+		"Each win gives a Divine Soulshard, which goes into the few pieces of armour better than a school's own."
+	]
+	quest.7751B8972C529D0F.title: "Echo of Tyros"
+	quest.7758DC43D89506E0.title: "Acorn Weevil"
+	quest.776A46069A4DDC6B.quest_desc: [
+		"Scroll over a stack to send it to the other side one item at a time. No more splitting stacks to get exactly three."
+		""
+		"Hold the left button and drag an item over others of the same kind to gather them up."
+	]
+	quest.776A46069A4DDC6B.title: "Scroll to Move Items"
+	quest.7781F02D32835269.quest_desc: [
+		"A roof that turns green with age. Wax the parts you want to keep as they are, or scrape them back with an axe."
+		""
+		"Try leaving the edges to weather and waxing the middle."
+	]
+	quest.77C49928DDFE1326.quest_desc: [
+		"Every gun has slots, even this one. Hold it and use Open Gun Modifiers, which you'll find in Controls with its key. Whatever you drop in comes back out whenever you like."
+		""
+		"Try Gun Oil on your Flintlock first, and compare the reload time in the tooltip before and after. All thirty modifiers are further down, and any of them fits any gun."
+	]
+	quest.77C49928DDFE1326.title: "Fit a Modifier"
+	quest.784C4B9378E0EDD4.quest_desc: [
+		"Nothing to do here yet. The fluix tier is still being designed."
+		""
+		"It will be about storing and finding everything you own in one place."
+	]
+	quest.784C4B9378E0EDD4.title: "Not Built Yet"
+	quest.7877F24476E8C5AD.quest_desc: [
+		"Put a Torsion Spring between the wheel and whatever it turns, and the rudder straightens itself when you let go."
+		""
+		"Power it with redstone to hold the turn instead."
+	]
+	quest.7877F24476E8C5AD.title: "Back to the Middle"
+	quest.798828DE00BABD2D.quest_desc: [
+		"Put a Block of Experience under a Lightning Rod and wait for a storm. One strike often changes its neighbours as well, so build a pile."
+		""
+		"A blaze on cake only takes templates made from this."
+	]
+	quest.79BBC367375EFC0B.quest_desc: [
+		"Look for cabbages on beaches, onions in plains and forests, and rice in swamps and jungles. One find of each is enough to start a farm."
+		""
+		"Cabbages mostly give seeds, like tomatoes. Plant rice in shallow water, not on farmland."
+	]
+	quest.79BBC367375EFC0B.title: "Where the Rest Grow"
+	quest.79CC5E065255BA40.quest_desc: [
+		"Bulk storage for a factory. Place several together and they join into one big container."
+		""
+		"You can't open it by hand. Funnels and chutes do the talking."
+	]
+	quest.7A1918030B72FF8A.quest_desc: [
+		"Holds cookies, a drink, or something small and alive. Try catching a bee, a frog or a firefly in one and putting it on a windowsill."
+		""
+		"It keeps what's inside when you break it."
+	]
+	quest.7A21153010CC4599.quest_desc: [
+		"Every scroll holds one spell. They turn up in dungeon, mineshaft, ruined portal and desert temple chests, so you may have a few already."
+		""
+		"If there's a wizard nearby, leave the chest shut and trade instead."
+		""
+		"Right click casts a scroll once, then it's gone. Keep the good ones: a book lets you cast them for ever."
+	]
+	quest.7A21153010CC4599.title: "Find a Scroll"
+	quest.7A22F81AB148DE2E.quest_desc: ["Look up an ore block, not the metal, and choose Ore Generation. It shows the heights where that ore is found, and where there's most of it."]
+	quest.7A22F81AB148DE2E.title: "Find the Right Depth"
+	quest.7A5FD1FC6DBAA123.title: "Alligator"
+	quest.7AC7689BAD0F7F7D.title: "Sea Bunny"
+	quest.7AE69F4E479D18D4.quest_desc: [
+		"Shoots in full colour, but developing it takes three different potions in the right order, and those start in the Nether. Click the developed roll to see which."
+		""
+		"A spout can pour them for you, which is worth setting up if you take a lot of photos."
+	]
+	quest.7AEEA7DA450F06BA.title: "Dolphin"
+	quest.7B62A9F3FA29C01E.quest_desc: [
+		"Set up one machine's filter, copy it with a right-click, then left-click the others to paste it. It saves a lot of clicking on a long line."
+		""
+		"It's a notepad too, and you can stick it on a wall."
+	]
+	quest.7BF8886826557877.title: "Armadillo"
+	quest.7C0DB8E4A7AE60AC.title: "Tortoise"
+	quest.7C0FC38CA624BBFE.quest_desc: [
+		"Throw it at a cliff, then use it again to pull yourself up. It reaches 32 blocks and also gets you across ravines."
+		""
+		"It's made with silk. Look for cocoons in forests, jungles and lush caves, and don't use shears on them if you want the silk."
+	]
+	quest.7C142571F3FF363F.title: "Hedgehog"
+	quest.7C7748873A621181.title: "Giraffe"
+	quest.7C9E12ACF3386CB7.quest_desc: [
+		"He looks like an ordinary skeleton on a throne until someone touches him or hits him. Rest, eat and set your book up first."
+		""
+		"He may leave you his staff or his book. Neither can be made."
+	]
+	quest.7C9E12ACF3386CB7.title: "The Dead King"
+	quest.7CE223CD86CEEC43.quest_desc: ["All eight columns finished, blanks and all. There's no name for a wizard like this, mostly because nobody has had the shelf space."]
+	quest.7CE223CD86CEEC43.title: "Doctor of Everything"
+	quest.7D07B206B7ADE03B.quest_desc: ["Wear it, and a kill refills the gun in your hand at once. The refill is free and leaves the bullets in your bag alone. It then needs five seconds before it works again."]
+	quest.7D1CEE6CC3EC555C.quest_desc: ["Holds an enchantment until you want it. The Blaze Enchanter fills it and the Blaze Forger puts it on something."]
+	quest.7DED7D9DB08767D0.quest_desc: [
+		"The map on M is yours alone. Use an empty map where you want to start, and it fills in as you walk around."
+		""
+		"Right-click a bed or lodestone with the filled map to mark it. Then put it in an item frame where everyone can see it."
+	]
+	quest.7DED7D9DB08767D0.title: "A Map for the Wall"
+	quest.7E95B1C792044642.quest_desc: [
+		"Try the plains first. Climb on with an empty hand and keep trying until it stops throwing you off. You need an ordinary saddle to steer it."
+		""
+		"Then right-click it with your new brush before you wander off. A horse that doesn't know you yet won't come when you whistle."
+	]
+	quest.7E95B1C792044642.title: "A Horse of Your Own"
+	quest.7F59D07DFC26D2A6.title: "Hippo"
+	quest.7F70E75070730F44.quest_desc: ["Switches off one kind of tool while the machine keeps moving, such as stopping the drills but not the saws. Set its filter while the contraption is standing still."]
+	quest.7F72364855C18ED5.quest_desc: [
+		"Keeps your photos in order, with space for a note beside each. Signing it locks the pages, so save that for when you're finished."
+		""
+		"You can also add a photo to an animal's page in your Field Guide. Carry the photo and use the button on the page."
+	]
+	quest.7F7AE6B86FA2B264.quest_desc: [
+		"Symmetric Sails make the best rudder. Edge on they do nothing, and turned they drag that end of the ship around."
+		""
+		"A rudder needs air rushing past it, so it does nothing while you hover. Put it as far back as you can, and get moving first."
+	]
+	quest.7F7AE6B86FA2B264.title: "Fit a Rudder"
+	quest.7F898EE469846B36.title: "Boar"
+	quest.7F8C24A6D90E4E47.quest_desc: [
+		"Place it normally and it pulls items out of a chest. Sneak as you place it and it puts them in."
+		""
+		"Two closed containers can't trade through a funnel on its own. Put a belt or a chute between them."
+		""
+		"It moves one item at a time."
+	]
+	quest.7F8C26D4806EACCA.title: "Andalusian"
+	quest.7F8D10519DE57C31.title: "Haflinger"
+	quest.7FA76BCE95D2FC45.quest_desc: [
+		"Yes, your horse can glide. The harness opens by itself on a long fall, so check the gauge before you jump off anything."
+		""
+		"You get about two minutes in the air, and a Canister at an anvil tops it up. It goes in the same slot as the cart, so choose one before you set off."
+	]
+	task.00058A178CE15F46.title: "Find it for your Field Guide"
+	task.0086021293A1EA9A.title: "Find it for your Field Guide"
+	task.00F6B4846A37E462.title: "Find it for your Field Guide"
+	task.037A30148B24D6AD.title: "Own one"
+	task.039511F658F5C0F8.title: "Not built yet"
+	task.0490F03BE542208B.title: "Paddled with a shovel"
+	task.04ED69DF9087B982.title: "Find it for your Field Guide"
+	task.04F1166F66106815.title: "Find an Evoker Fort"
+	task.06290EB5C21FF2E8.title: "Not built yet"
+	task.06368C15307B1A71.title: "Try it on a spare sword"
+	task.077F73A5B6021D33.title: "One right click, one job"
+	task.085A5E346C86484C.title: "Good to know"
+	task.08FECB5CC6D75D2E.title: "Tap, don't hold"
+	task.09F97B29F4230EA0.title: "Shoot an Illificer dead"
+	task.0A2E5EC63C700811.title: "Find it for your Field Guide"
+	task.0ABD34348EBA692A.title: "Good to know"
+	task.0B66CFDA85A8A2A1.title: "Not built yet"
+	task.0B8B760ABC3CDE85.title: "Find it for your Field Guide"
+	task.0C009891A777E7A5.title: "Find it for your Field Guide"
+	task.0D523C429A4DE323.title: "Find it for your Field Guide"
+	task.0D6324F7361BD1F5.title: "Enter the Catacombs"
+	task.0DC5A5A61753F116.title: "Crouch, then shoot"
+	task.0E038AB6E9FAC34B.title: "Find it for your Field Guide"
+	task.0EC9C7C0A269CEDC.title: "I have somewhere to fish"
+	task.0EDF67C66DC4770D.title: "Find it for your Field Guide"
+	task.0F88C05E359A023F.title: "Unfinished ones go round again"
+	task.0FAE8CA914EC9B30.title: "Wearing it"
+	task.10103DBEA8DDB80F.title: "Got it"
+	task.1084DD0B25582696.title: "Every column finished"
+	task.10E0610DEB13BFF8.title: "My tree farm makes slabs"
+	task.10F05AA6E5ABE6A1.title: "My kelp farm runs by itself"
+	task.1100A7DB928AD2D5.title: "An Extruder is making andesite"
+	task.111042B7F43F0DB2.title: "My Extruder and millstone are making clay balls"
+	task.111816373DBD9B5B.title: "My line makes algal bricks"
+	task.1120221B747CC62A.title: "My mixer makes andesite alloy"
+	task.1130FCC26803B869.title: "My line makes Axial Mechanisms"
+	task.1151C0F77D783A7E.title: "My Fluid Extractors are collecting latex"
+	task.119875A9F9CF3AF5.title: "Latex reaches my press by itself and becomes rubber"
+	task.119A155F983C3AEF.title: "Find it for your Field Guide"
+	task.11A07F0144B14F7B.title: "My line makes Hydraulic Mechanisms"
+	task.11C15B68D417AE8A.title: "My Extruder is making deepslate"
+	task.11C7D52193BBC7A6.title: "Find it for your Field Guide"
+	task.11D1A1A0B2976DEE.title: "My setup turns deepslate into magma blocks"
+	task.11E10881FC867F83.title: "My setup washes magma blocks into obsidian"
+	task.1204FBD7F9D4EE85.title: "Find it for your Field Guide"
+	task.12080405E37F23BC.title: "My line makes Hardened Mechanisms"
+	task.125F22522D60ECBC.title: "Find it for your Field Guide"
+	task.12766F811F084DC1.title: "20 damage from 100 blocks"
+	task.12BF9C64B1C43867.title: "Find it for your Field Guide"
+	task.133CE672493C03A2.title: "Got it"
+	task.136199AFA3CE93D8.title: "Scan an animal with a spyglass"
+	task.136713B49E011D46.title: "I have a proper fishing spot"
+	task.1393B26AF267FB4C.title: "Two kills on one hat"
+	task.13CEAAA61BB85CA5.title: "Find it for your Field Guide"
+	task.142B69F0A8788E2D.title: "Pull the lever a second time"
+	task.142D2688ADE2D3AF.title: "My workshop has everything"
+	task.14CC91FE85200044.title: "I know how to stretch my ingredients"
+	task.1556C757BB231111.title: "Find it for your Field Guide"
+	task.15BD7CBF3DD42BBE.title: "I know where to look"
+	task.15DC9B0AA8E7B637.title: "Give your ship a name"
+	task.17A76F150E2D0BCE.title: "Kill with a bayonet charge"
+	task.17DE4AB695AD278C.title: "Find it for your Field Guide"
+	task.18D968522AE3F1C0.title: "Off to look"
+	task.199491791CD142DC.title: "Find it for your Field Guide"
+	task.19CF8ABD0FE06189.title: "Power a propeller"
+	task.1A536BDB6EA3BCD0.title: "Own one"
+	task.1A70E030A784EE64.title: "Own one"
+	task.1A98FE9C3401AA11.title: "Wrench it"
+	task.1B7982F768D9E4C7.title: "Find it for your Field Guide"
+	task.1C66BA05CC45CA84.title: "Find the Cryomancer's tower"
+	task.1CE7B4897CC20A16.title: "Place a Navigation Table"
+	task.1D17CFE1B324FD50.title: "I have caught them all"
+	task.1E444CC903738A74.title: "Good to know"
+	task.1E6232EA584A765E.title: "Find it for your Field Guide"
+	task.1E7A4D8DD4FB71D6.title: "A ship with a boiler"
+	task.1E9185FA78CB040B.title: "Find it for your Field Guide"
+	task.20EC2697211EDEA8.title: "Hovered without a balloon"
+	task.210AF52D02D6C6CF.title: "Find it for your Field Guide"
+	task.213887BAB480B6E1.title: "Find it for your Field Guide"
+	task.21B5786243106A35.title: "See a Priest"
+	task.22376C99E50ECB32.title: "Find it for your Field Guide"
+	task.228990D777740AB0.title: "Find the Pyromancer's tower"
+	task.236BA34C262B9B50.title: "Fit a modifier to a gun"
+	task.23DF767EB03BA06D.title: "Find it for your Field Guide"
+	task.24A3F59BFA131A50.title: "Good to know"
+	task.24F16269C6093451.title: "Check the glue first"
+	task.26AC1B842267C826.title: "Find it for your Field Guide"
+	task.2744E41B4A3129F0.title: "Not built yet"
+	task.277E53A2E7C33E40.title: "Not built yet"
+	task.27824AB8F8EDBB56.title: "Find it for your Field Guide"
+	task.2797794F41014C03.title: "Marked something"
+	task.27BAC4F4100D6F38.title: "Not built yet"
+	task.2871531379AA8F6E.title: "Stable Handbook"
+	task.291CE8F96FC02C35.title: "Side steers, top stops"
+	task.2A5292FFE4BF2224.title: "Travel 500 blocks by boat"
+	task.2BA81A10231C5EDF.title: "Find any animal"
+	task.2BC6127FC99D99E4.title: "Goggles on, check the lift"
+	task.2BE2930417BB499C.title: "Find it for your Field Guide"
+	task.2C3A82C398B3E3B7.title: "Trade a disc with the clouds"
+	task.2CA48DB4104F02F0.title: "Find it for your Field Guide"
+	task.2D57F1AAB8A8D5E6.title: "Not built yet"
+	task.2DA4AAD333B9A332.title: "Find it for your Field Guide"
+	task.2DD46767EBFC6EF4.title: "Find it for your Field Guide"
+	task.2E9061A04BE22BC0.title: "Not built yet"
+	task.2EFDB51A35CE1056.title: "Find it for your Field Guide"
+	task.2F114A62D7FA4F19.title: "Flown sitting at a desk"
+	task.301DBA71DC0F5A1C.title: "Find it for your Field Guide"
+	task.305DC9ABF27B9725.title: "Find it for your Field Guide"
+	task.3118F5B6B589ACA5.title: "Glue blocks with Honey Glue"
+	task.318909CE61AC80CD.title: "Find it for your Field Guide"
+	task.31B756AD326E2B5A.title: "Own one"
+	task.32821A7644A6F921.title: "I went in after them"
+	task.32C10D08604931DF.title: "Good to know"
+	task.32E7F0959D1E312E.title: "Find it for your Field Guide"
+	task.330A956C130F6AF4.title: "Hands off the chest"
+	task.338B6FCA9D15B6FB.title: "I know where the wild crops grow"
+	task.33DA1954318ACAAD.title: "Every last one"
+	task.34125293DDD7DA28.title: "Find it for your Field Guide"
+	task.3433BD91D64D345F.title: "Find it for your Field Guide"
+	task.346AFC1F07A0AAF7.title: "Find it for your Field Guide"
+	task.3536827C3455869C.title: "Find it for your Field Guide"
+	task.353AC876D105A31E.title: "Turn Levitite Blend into Levitite"
+	task.35B8F5EA38FCA9C1.title: "Find it for your Field Guide"
+	task.35E7CE3456EB35F7.title: "Off to look"
+	task.3607B03464F2D0A2.title: "Grab and turn a Steering Wheel"
+	task.39191CCD160B6C54.title: "Put fuel in a Portable Engine"
+	task.399C9218026DBB78.title: "Find it for your Field Guide"
+	task.39C047FA7D17A096.title: "Tame a horse"
+	task.39CAC826440DE5CA.title: "I know about the frost"
+	task.39D4199F750B8BAA.title: "Find it for your Field Guide"
+	task.3A0E15692ABC850B.title: "Big cog drives little cog"
+	task.3A2D075577EDCAFC.title: "Find it for your Field Guide"
+	task.3A4FFEB16A96415A.title: "Find it for your Field Guide"
+	task.3A9E5BC839076E5C.title: "Not built yet"
+	task.3AAB29B89D09565C.title: "Find it for your Field Guide"
+	task.3AC1D5A68722BA0C.title: "Find it for your Field Guide"
+	task.3AC8A1AFAA95CC15.title: "Watch the blue bar"
+	task.3B1C1A377DE2D04F.title: "Set a home for your horse"
+	task.3B6A1F665AE29F33.title: "Land 12 pellets at once"
+	task.3B9A9EB0EA436E56.title: "Had a look"
+	task.3BDDDD8039121FAA.title: "Open a loot chest"
+	task.3D164C39E2E4AAA1.title: "Find it for your Field Guide"
+	task.3E556F8FA656B020.title: "Slabs, not stone"
+	task.3EDBC070149A6A81.title: "I know what I want"
+	task.3F65C792084C5FED.title: "Any scroll"
+	task.42737AB735E18120.title: "Look for stray glue"
+	task.43E181134B98BADB.title: "Own one"
+	task.4408333A033EDF53.title: "Fill every slot on a gun"
+	task.44702FC3E32D8E96.title: "Find it for your Field Guide"
+	task.449DD76E0CFCDBCE.title: "I can read the menu"
+	task.4636A9B18FE1109E.title: "Find it for your Field Guide"
+	task.46CE741616FE849E.title: "Grab a handle"
+	task.471466041E6274B3.title: "Every modifier made"
+	task.47354C066DAC3B58.title: "Find it for your Field Guide"
+	task.47BDB942346A67F0.title: "Find it for your Field Guide"
+	task.47E7C4813ADEBDB9.title: "Find it for your Field Guide"
+	task.480D9A14C3D1138C.title: "Find it for your Field Guide"
+	task.4942DD1BB0FD0595.title: "Find it for your Field Guide"
+	task.4A7C8CC120BC6159.title: "Find it for your Field Guide"
+	task.4ACE922B2383FEE5.title: "Find it for your Field Guide"
+	task.4AF87938255F31EB.title: "Sleep in a bed"
+	task.4AF9E561D111498B.title: "Find it for your Field Guide"
+	task.4B55E52B40DDA427.title: "Find it for your Field Guide"
+	task.4B643895C960181B.title: "Find it for your Field Guide"
+	task.4CA34A61BBE70D3F.title: "Own one"
+	task.4E0311EB0C64F517.title: "Own one"
+	task.4EA83B64E14C70C9.title: "Not built yet"
+	task.4F34D79E8E8E533E.title: "Find it for your Field Guide"
+	task.4FD675A698634EF5.title: "Lift beats weight"
+	task.500031E95D60649C.title: "Good to know"
+	task.5015CBCFAB2D2992.title: "A ship came back by itself"
+	task.5070BDF31FBBF9F8.title: "Find it for your Field Guide"
+	task.50ED54BF59BB5852.title: "Own one"
+	task.511010D76F5284F6.title: "Find it for your Field Guide"
+	task.523D0E3945C0BBA4.title: "Hovered, then landed"
+	task.5262DDB053147147.title: "Flying flat"
+	task.534076211432B549.title: "Stand at a road sign"
+	task.542B9975C9238C27.title: "Good to know"
+	task.544464F543211403.title: "Every last one"
+	task.544DA9865AC0039E.title: "Find it for your Field Guide"
+	task.54F8D46081A991ED.title: "I turned without hitting anything"
+	task.55009D44CBABD7CF.title: "Good to know"
+	task.55C235282D1B698D.title: "Find it for your Field Guide"
+	task.55EF2A13C63F23F3.title: "Find it for your Field Guide"
+	task.56905E83AEA038CB.title: "Find it for your Field Guide"
+	task.56D8338ACA2CB570.title: "Find it for your Field Guide"
+	task.57E43B8C6AF3A388.title: "Find the Citadel"
+	task.57F4E726D596AF40.title: "Read a Contraption Diagram"
+	task.587A10A002AF8D4B.title: "Shoot a Phantom with a mounted cannon"
+	task.58C856CB9E6E984E.title: "One notch, then wait"
+	task.59A32F8A168D155A.title: "Own one"
+	task.59DE64C812F2DC38.title: "I have cooked everything"
+	task.59F64536D43D1192.title: "Took off from a runway"
+	task.59FFEA93EE959244.title: "Find it for your Field Guide"
+	task.5A9FA2EB8CC82AC9.title: "It floats, and so do I"
+	task.5B2BAC9FE754B957.title: "Find it for your Field Guide"
+	task.5C117673EBB1C361.title: "Find it for your Field Guide"
+	task.5C37B6905AF8F48D.title: "Beat the Dead King"
+	task.5D6D437665F02FF6.title: "Assemble something on a Swivel Bearing"
+	task.5DB866554F01CF93.title: "Own one"
+	task.5E96DC2F5E4CF788.title: "Assemble something"
+	task.5F0EA239301B416D.title: "Find it for your Field Guide"
+	task.5F3BAA54B3991A41.title: "Find it for your Field Guide"
+	task.5F71A5B3E9108C75.title: "Find it for your Field Guide"
+	task.6022FF93812D892F.title: "One of everything"
+	task.61367FD47B4F1DC8.title: "Find it for your Field Guide"
+	task.62A2BDD273BDB1DD.title: "Reach full bond with a horse"
+	task.6323D351D1C6881D.title: "Find it for your Field Guide"
+	task.634332304FA2FC8D.title: "Assemble a Propeller Bearing"
+	task.63A1C5A036908B25.title: "Find it for your Field Guide"
+	task.6406A21CF141D998.title: "Find it for your Field Guide"
+	task.645DA326732C922B.title: "Watch a Torsion Spring unwind"
+	task.6495CCDE3943D12F.title: "Own one"
+	task.6534400B4F8ABDEF.title: "Got it"
+	task.65AE29C58E739B03.title: "Beat the Echo of Tyros"
+	task.66919A7405C6BC52.title: "Find it for your Field Guide"
+	task.6772FCDAF23949A7.title: "Own one"
+	task.6935120218F4E882.title: "Find it for your Field Guide"
+	task.6A1E334B173779CC.title: "Find the Apothecarist's hut"
+	task.6A34FE4C0AE048E0.title: "One of each"
+	task.6A6B86C201430971.title: "Find it for your Field Guide"
+	task.6A9303C19331BD1B.title: "One each side"
+	task.6B55C5E3DCD7B28C.title: "Find it for your Field Guide"
+	task.6BE648CA8F2371C5.title: "Find it for your Field Guide"
+	task.6C7A067C21065FE7.title: "Find it for your Field Guide"
+	task.6CF7F7DB7FE8DF9F.title: "Find it for your Field Guide"
+	task.6DAF5B45CEFFB3E0.title: "Good to know"
+	task.6DBB67416A78C119.title: "I have a favourite"
+	task.6E08E6316C356837.title: "Find it for your Field Guide"
+	task.6E382E250E14FA24.title: "Assembler on deck, lever down, me aboard"
+	task.6E3FF9572269414E.title: "Get hot air into a balloon"
+	task.6EAB9CE12F53835B.title: "Find it for your Field Guide"
+	task.6F6AC1453D931FA5.title: "Find it for your Field Guide"
+	task.70071D4306F4E119.title: "Own one"
+	task.700E5BD2C9C5F48C.title: "Find it for your Field Guide"
+	task.70174FA8D594AF4C.title: "Find it for your Field Guide"
+	task.7017AD96A47F926F.title: "Find it for your Field Guide"
+	task.70A1F1DC0558E7F2.title: "Find it for your Field Guide"
+	task.70D45BE9043903D8.title: "Find it for your Field Guide"
+	task.71E91BFB3369DADA.title: "Not built yet"
+	task.7200AC3CE850117B.title: "Find it for your Field Guide"
+	task.72A2B7D8CDE11C0A.title: "Good to know"
+	task.73A090FC92591E1A.title: "Lock two Docking Connectors"
+	task.742E0C11F9B30E89.title: "Find it for your Field Guide"
+	task.74303A1438792387.title: "Dial matches the balloon"
+	task.753AD088453CB56F.title: "Find it for your Field Guide"
+	task.7654D4AFD1F418BD.title: "Place an Altitude Sensor"
+	task.76C509968CED2A19.title: "Got it"
+	task.7778DC0EBF06B7C3.title: "Kill five with one shot"
+	task.77AB61AD54512330.title: "Own one"
+	task.77CE0FE33BF30DD6.title: "Not built yet"
+	task.77EBA305F351132D.title: "Sixty dishes and counting"
+	task.785B8578B3ECE804.title: "Four walls and a lid, 105 blocks"
+	task.78C679112DF27E50.title: "I cast a spell from my book"
+	task.797D02628B493407.title: "Find it for your Field Guide"
+	task.7A48FA88D5B4E88E.title: "Find it for your Field Guide"
+	task.7A4FCCFDB635B071.title: "Own one"
+	task.7A8C8D6D12F0CFAC.title: "It rolls"
+	task.7AB4E2BCD8A0F2EA.title: "Find it for your Field Guide"
+	task.7B126E758BEE94A5.title: "No floor, no planks"
+	task.7C9AD10BBAF0A410.title: "Shoot something dead under water"
+	task.7CB110557AB1BF34.title: "Mined a tunnel sitting down"
+	task.7CE9503270911405.title: "Find it for your Field Guide"
+	task.7DFFEE96FC6D24A6.title: "Kill with a Tricorne's first shot"
+	task.7F35B28760AC7791.title: "Find it for your Field Guide"
+	task.7FC53BD81E9D4BD4.title: "Find it for your Field Guide"
+	task.7FF7AB693C7F73A9.title: "Tie a rope between two connectors"
+}

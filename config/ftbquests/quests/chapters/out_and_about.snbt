@@ -1,0 +1,1127 @@
+{
+	autofocus_id: "341AD845D441D881"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "out_and_about"
+	group: "51187CE7A93D9FA1"
+	icon: {
+		count: 1
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "41517429E17C7296"
+	images: [
+		{
+			height: 0.5d
+			id: "090A845558908E29"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.27d
+			x: 1.135d
+			y: -1.5d
+		}
+		{
+			height: 0.4d
+			id: "02041AC7857CE234"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.76d
+			x: 0.88d
+			y: 2.5d
+		}
+		{
+			height: 0.5d
+			id: "22BDF8EA4FE52E4E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.83d
+			x: 1.415d
+			y: 5.5d
+		}
+		{
+			height: 0.5d
+			id: "061629BABC6570F2"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 5.11d
+			x: 9.555d
+			y: 5.5d
+		}
+		{
+			height: 0.35d
+			id: "6E0F4E7B4C4882ED"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: 8.0d
+			y: 8.5d
+		}
+		{
+			height: 0.35d
+			id: "7C1E420F789F41A0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: 8.0d
+			y: 9.5d
+		}
+		{
+			height: 0.35d
+			id: "1CBF4223B0C83C36"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: 8.0d
+			y: 10.5d
+		}
+		{
+			height: 0.35d
+			id: "58828758EA5BF9B8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: 8.0d
+			y: 11.5d
+		}
+		{
+			height: 0.35d
+			id: "0A31387C2E941657"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 2.0d
+			x: 8.0d
+			y: 12.5d
+		}
+		{
+			height: 0.5d
+			id: "518F31435CBEAE90"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 5.72d
+			x: 2.36d
+			y: 16.5d
+		}
+		{
+			height: 0.5d
+			id: "4F0968B4F1EED3EB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.44d
+			x: 8.72d
+			y: 16.5d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "66CE7085A36C579E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 17.0d
+			y: -0.9d
+		}
+		{
+			dev: true
+			height: 1.8d
+			id: "1AE087B98B93C00A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 17.0d
+			y: 3.4d
+		}
+		{
+			dev: true
+			height: 2.1d
+			id: "663FCBDB73E63C34"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 17.0d
+			y: 6.55d
+		}
+		{
+			dev: true
+			height: 1.8d
+			id: "141E7B692AD55D01"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 17.0d
+			y: 10.4d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "296E83560283CF62"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 17.0d
+			y: 13.1d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "5E877A357367E35C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 17.0d
+			y: 16.1d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "52BE1030E721EBC6"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.0d
+			x: 17.0d
+			y: 18.35d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "74D3096102B348B0"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "146516A5A1A4A706"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74D3096102B348B0"]
+			id: "3BAE0805360C3C8F"
+			tasks: [
+				{
+					id: "6900879F8C65DD04"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:copper_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"74D3096102B348B0"
+				"3BAE0805360C3C8F"
+			]
+			dependency_requirement: "one_completed"
+			id: "4B0D511A6B9EB645"
+			tasks: [
+				{
+					id: "3C5F923384AFEA9B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B0D511A6B9EB645"]
+			id: "341AD845D441D881"
+			tasks: [
+				{
+					id: "16BAC7DE62D2F368"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["341AD845D441D881"]
+			id: "642FF9297D5C7190"
+			tasks: [
+				{
+					id: "663C62F89A121E20"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["642FF9297D5C7190"]
+			id: "633109B111DFEF54"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7979F97751376FD9"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			id: "4575A47244D1759D"
+			tasks: [
+				{
+					id: "50A72D3A81015B4B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:sleeping_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			id: "62BDE6F922A17D3D"
+			tasks: [
+				{
+					id: "054552C53ECAE41B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:crafting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			id: "50CA772ADC07A010"
+			tasks: [
+				{
+					id: "659AD439982A628B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:tool_swapper_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			id: "4B26D0172B6E919F"
+			tasks: [
+				{
+					id: "1444A70AD812B52B"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:deposit_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			id: "1B76F54424A43E21"
+			tasks: [
+				{
+					id: "535716D5D65C7150"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:refill_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			id: "2F8ACAD9FB21A837"
+			tasks: [
+				{
+					id: "47550239C771E018"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			id: "170FE39DBA853556"
+			tasks: [
+				{
+					id: "46B36A6C0CC5E850"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:mob_catcher_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			id: "497FFD5845F8993E"
+			tasks: [
+				{
+					id: "364F7033CF1ECD98"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:hay_block"
+			}
+			id: "7E95B1C792044642"
+			rewards: [
+				{
+					id: "3CE28A93997473D1"
+					item: {
+						count: 1
+						id: "minecraft:brush"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					advancement: "icys-better-horses:hold_your_horses"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:hay_block"
+					}
+					id: "39C047FA7D17A096"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			icon: {
+				components: {
+					"modonomicon:book_id": "icys-better-horses:stable_handbook"
+				}
+				count: 1
+				id: "modonomicon:modonomicon"
+			}
+			id: "1187A9E6E6707FE0"
+			tasks: [
+				{
+					id: "2871531379AA8F6E"
+					item: {
+						components: {
+							"modonomicon:book_id": "icys-better-horses:stable_handbook"
+						}
+						count: 1
+						id: "modonomicon:modonomicon"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7E95B1C792044642"]
+			icon: {
+				count: 1
+				id: "minecraft:goat_horn"
+			}
+			id: "1CF5C5AB80B66FDD"
+			tasks: [
+				{
+					advancement: "icys-better-horses:home_is_where_the_hay_is"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:oak_fence_gate"
+					}
+					id: "3B1C1A377DE2D04F"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7E95B1C792044642"]
+			icon: {
+				count: 1
+				id: "minecraft:brush"
+			}
+			id: "4DEAB0D938F171DA"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "icys-better-horses:ride_or_die"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					id: "62A2BDD273BDB1DD"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7E95B1C792044642"]
+			id: "7417D881553F2CEA"
+			tasks: [
+				{
+					id: "46CF32D09F21D067"
+					item: {
+						count: 1
+						id: "icys-better-horses:upgraded_saddle"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7417D881553F2CEA"]
+			id: "6BDC9F881794BD53"
+			tasks: [
+				{
+					id: "7A9A86CA29833847"
+					item: {
+						count: 1
+						id: "icys-better-horses:horse_hooves_gear"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["7417D881553F2CEA"]
+			id: "6CC183887EFD4970"
+			tasks: [
+				{
+					id: "7A65D5B104EC53FB"
+					item: {
+						count: 1
+						id: "icys-better-horses:horse_cart_gear"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7417D881553F2CEA"]
+			id: "7FA76BCE95D2FC45"
+			tasks: [
+				{
+					id: "5169C8844F29AD2C"
+					item: {
+						count: 1
+						id: "icys-better-horses:horse_stabilizer_gear"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:lead"
+			}
+			id: "124443B41BE40AD4"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "3EDBC070149A6A81"
+					type: "checkmark"
+				}
+			]
+			x: 10.5d
+			y: 7.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:quarter_horse_spawn_egg"
+			}
+			id: "07F044C5D219AD78"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "quarter"
+					icon: {
+						count: 1
+						id: "icys-better-horses:quarter_horse_spawn_egg"
+					}
+					id: "5DB866554F01CF93"
+					type: "advancement"
+				}
+			]
+			x: 9.5d
+			y: 8.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:thoroughbred_horse_spawn_egg"
+			}
+			id: "4618DDA2C9713858"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "thoroughbred"
+					icon: {
+						count: 1
+						id: "icys-better-horses:thoroughbred_horse_spawn_egg"
+					}
+					id: "4E0311EB0C64F517"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 8.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:arabian_horse_spawn_egg"
+			}
+			id: "1AE9326C9E8D4A43"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "arabian"
+					icon: {
+						count: 1
+						id: "icys-better-horses:arabian_horse_spawn_egg"
+					}
+					id: "43E181134B98BADB"
+					type: "advancement"
+				}
+			]
+			x: 11.5d
+			y: 8.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:andalusian_horse_spawn_egg"
+			}
+			id: "7F8C26D4806EACCA"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "andalusian"
+					icon: {
+						count: 1
+						id: "icys-better-horses:andalusian_horse_spawn_egg"
+					}
+					id: "1A70E030A784EE64"
+					type: "advancement"
+				}
+			]
+			x: 9.5d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:mustang_horse_spawn_egg"
+			}
+			id: "74559A1804BEE4BE"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "mustang"
+					icon: {
+						count: 1
+						id: "icys-better-horses:mustang_horse_spawn_egg"
+					}
+					id: "77AB61AD54512330"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:friesian_horse_spawn_egg"
+			}
+			id: "27D95810C9D9381C"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "friesian"
+					icon: {
+						count: 1
+						id: "icys-better-horses:friesian_horse_spawn_egg"
+					}
+					id: "70071D4306F4E119"
+					type: "advancement"
+				}
+			]
+			x: 11.5d
+			y: 9.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:american_paint_horse_spawn_egg"
+			}
+			id: "2E1159A2CC5DCFFC"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "american_paint"
+					icon: {
+						count: 1
+						id: "icys-better-horses:american_paint_horse_spawn_egg"
+					}
+					id: "1A536BDB6EA3BCD0"
+					type: "advancement"
+				}
+			]
+			x: 9.5d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:appaloosa_horse_spawn_egg"
+			}
+			id: "476FD3B4D542F3B1"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "appaloosa"
+					icon: {
+						count: 1
+						id: "icys-better-horses:appaloosa_horse_spawn_egg"
+					}
+					id: "59A32F8A168D155A"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:morgan_horse_spawn_egg"
+			}
+			id: "498904DA83AEF832"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "morgan"
+					icon: {
+						count: 1
+						id: "icys-better-horses:morgan_horse_spawn_egg"
+					}
+					id: "6772FCDAF23949A7"
+					type: "advancement"
+				}
+			]
+			x: 11.5d
+			y: 10.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:haflinger_horse_spawn_egg"
+			}
+			id: "7F8D10519DE57C31"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "haflinger"
+					icon: {
+						count: 1
+						id: "icys-better-horses:haflinger_horse_spawn_egg"
+					}
+					id: "6495CCDE3943D12F"
+					type: "advancement"
+				}
+			]
+			x: 9.5d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:icelandic_horse_spawn_egg"
+			}
+			id: "09AD4713F84B2B20"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "icelandic"
+					icon: {
+						count: 1
+						id: "icys-better-horses:icelandic_horse_spawn_egg"
+					}
+					id: "4CA34A61BBE70D3F"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 11.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:percheron_horse_spawn_egg"
+			}
+			id: "4B6AB4B5FF106173"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "percheron"
+					icon: {
+						count: 1
+						id: "icys-better-horses:percheron_horse_spawn_egg"
+					}
+					id: "50ED54BF59BB5852"
+					type: "advancement"
+				}
+			]
+			x: 9.5d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:belgian_horse_spawn_egg"
+			}
+			id: "1D3687069C2408FA"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "belgian"
+					icon: {
+						count: 1
+						id: "icys-better-horses:belgian_horse_spawn_egg"
+					}
+					id: "037A30148B24D6AD"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:shire_horse_spawn_egg"
+			}
+			id: "6ABF5319E74D5FBD"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "shire"
+					icon: {
+						count: 1
+						id: "icys-better-horses:shire_horse_spawn_egg"
+					}
+					id: "31B756AD326E2B5A"
+					type: "advancement"
+				}
+			]
+			x: 11.5d
+			y: 12.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "icys-better-horses:clydesdale_horse_spawn_egg"
+			}
+			id: "0B11D855C35558CB"
+			tasks: [
+				{
+					advancement: "icys-better-horses:gotta_tame_em_all"
+					criterion: "clydesdale"
+					icon: {
+						count: 1
+						id: "icys-better-horses:clydesdale_horse_spawn_egg"
+					}
+					id: "7A4FCCFDB635B071"
+					type: "advancement"
+				}
+			]
+			x: 12.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"07F044C5D219AD78"
+				"4618DDA2C9713858"
+				"1AE9326C9E8D4A43"
+				"7F8C26D4806EACCA"
+				"74559A1804BEE4BE"
+				"27D95810C9D9381C"
+				"2E1159A2CC5DCFFC"
+				"476FD3B4D542F3B1"
+				"498904DA83AEF832"
+				"7F8D10519DE57C31"
+				"09AD4713F84B2B20"
+				"4B6AB4B5FF106173"
+				"1D3687069C2408FA"
+				"6ABF5319E74D5FBD"
+				"0B11D855C35558CB"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "minecraft:diamond_horse_armor"
+			}
+			id: "3CB42D5604E2B711"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6A34FE4C0AE048E0"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 14.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:filled_map"
+			}
+			id: "2420D15C6777698A"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "2797794F41014C03"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			id: "5E02B7FC71DE05EA"
+			tasks: [
+				{
+					id: "7417273B5BFB6A81"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 18.0d
+		}
+		{
+			id: "7DED7D9DB08767D0"
+			tasks: [
+				{
+					id: "0FEFFBF0EE3DF99A"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 18.0d
+		}
+		{
+			id: "041CCADE1735B4F7"
+			tasks: [
+				{
+					id: "3360FE0E28218645"
+					item: {
+						count: 1
+						id: "supplementaries:way_sign_oak"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 18.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:oak_chest_boat"
+			}
+			id: "3238873480D2AC96"
+			tasks: [
+				{
+					id: "2A5292FFE4BF2224"
+					stat: "minecraft:boat_one_cm"
+					type: "stat"
+					value: 50000
+				}
+			]
+			x: 7.5d
+			y: 18.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:oak_sign"
+			}
+			id: "0D2BF3EE46F1FA87"
+			tasks: [
+				{
+					id: "534076211432B549"
+					structure: "supplementaries:road_sign"
+					type: "structure"
+				}
+			]
+			x: 9.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:chest"
+			}
+			id: "00E22107DE3ABA52"
+			tasks: [
+				{
+					advancement: "lootr:1chest"
+					criterion: ""
+					icon: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					id: "3BDDDD8039121FAA"
+					type: "advancement"
+				}
+			]
+			x: 10.5d
+			y: 18.0d
+		}
+		{
+			id: "7C0FC38CA624BBFE"
+			tasks: [
+				{
+					id: "3B6B52A2DBB3483E"
+					item: {
+						count: 1
+						id: "crittersandcompanions:grappling_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 18.0d
+		}
+	]
+}

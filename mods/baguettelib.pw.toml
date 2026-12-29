@@ -1,0 +1,13 @@
+name = "BaguetteLib"
+filename = "baguettelib-1.21.1-NeoForge-2.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OfKzpbRU/versions/uo6luGMV/baguettelib-1.21.1-NeoForge-2.0.9.jar"
+hash-format = "sha512"
+hash = "9723caab41bd0ae61a1a687853530ff7533099ba9d906f13f4989e70dd9695bc19d5a0dc3d6b185582038868c8252335af583398f9b49aace31c215ad2bbd948"
+
+[update]
+[update.modrinth]
+mod-id = "OfKzpbRU"
+version = "uo6luGMV"
