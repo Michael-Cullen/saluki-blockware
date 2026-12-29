@@ -14,8 +14,8 @@
 			id: "1400091944FAA388"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
-			text_on_image: true
-			text_shadow: true
+			text_on_image: 1b
+			text_shadow: 1b
 			width: 8.0d
 			x: 0.0d
 			y: -0.9d
@@ -25,8 +25,8 @@
 			id: "140019566D2473F2"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
-			text_on_image: true
-			text_shadow: true
+			text_on_image: 1b
+			text_shadow: 1b
 			width: 8.0d
 			x: 0.0d
 			y: 0.9d
@@ -36,8 +36,8 @@
 			id: "1400906BD4B09B56"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
-			text_on_image: true
-			text_shadow: true
+			text_on_image: 1b
+			text_shadow: 1b
 			width: 8.0d
 			x: 0.0d
 			y: 2.7d
@@ -47,8 +47,8 @@
 			id: "140090150636F58F"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
-			text_on_image: true
-			text_shadow: true
+			text_on_image: 1b
+			text_shadow: 1b
 			width: 8.0d
 			x: 0.0d
 			y: 4.5d

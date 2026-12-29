@@ -13,8 +13,8 @@
 			id: "136798E0E1EA1857"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
-			text_on_image: true
-			text_shadow: true
+			text_on_image: 1b
+			text_shadow: 1b
 			width: 4.0d
 			x: 0.0d
 			y: -1.0d
@@ -24,8 +24,8 @@
 			id: "1367FD2A54421FBC"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
-			text_on_image: true
-			text_shadow: true
+			text_on_image: 1b
+			text_shadow: 1b
 			width: 4.0d
 			x: 0.0d
 			y: 2.0d

@@ -18,11 +18,15 @@ hash = "44d6794c7c5e09b45f152150ee24b67c4a5c80074661a9c9adc537a347e80837"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_settled.snbt"
-hash = "e131afa30511d630df7014e0916841f6b3717dcad3cfc747da9d794cec97dbec"
+hash = "9a850d9465d1aa30a567c399b4af0d58eadfe13dcf4b9f104935c3137ebf55d6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_kitchen.snbt"
-hash = "70699cab8077733eac89a85b031c0c5042b13437b7a4f3b00db9448b6853d7c3"
+hash = "6c55968b2db6ef5e3b42f435753188e5dbf24e80027c823eec79275faa1d6c51"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/the_kitchen_mc_edit.snbt"
+hash = "33a27fb51c8652bd304b3a70aa75676f8378bb6b937597c21949ee1c7bdfce0a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop_guides.snbt"
@@ -34,7 +38,7 @@ hash = "26728324885b5df93e38b66206a4ad966e1a3be33a0f8f99cc6619d60ac5d35d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "feb7a7064eb04bffef2fc8c73b4bf54905154ded1da0a25a97a82cf3b500de92"
+hash = "0c2d8a31b1de329c314b2389121bcc5b07e64d3e4b27ebdd23ae66e24f3fec3d"
 
 [[files]]
 file = "config/immersiveoverlays.json"

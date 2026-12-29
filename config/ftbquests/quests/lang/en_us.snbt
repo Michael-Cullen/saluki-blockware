@@ -7,12 +7,14 @@
 	chapter.1367DC18371A5819.title: "Getting Settled"
 	chapter.1400CC4CF57D2152.chapter_subtitle: ["Find some food, set up a kitchen and cook what you've got."]
 	chapter.1400CC4CF57D2152.title: "The Kitchen"
+	chapter.198809D9C5C8E423.title: "The Kitchen (MC EDIT)"
 	image.136798E0E1EA1857.title: "Tonight"
 	image.1367FD2A54421FBC.title: "Tomorrow"
 	image.1400091944FAA388.title: "Find Food"
 	image.140019566D2473F2.title: "Set Up a Kitchen"
 	image.140090150636F58F.title: "Worth Working Towards"
 	image.1400906BD4B09B56.title: "Cook What You Find"
+	quest.0F4C9A61A8DAF7C5.quest_desc: ["Put food on it, then use your knife. One porkchop becomes two bacon, and beef becomes mince, fish become fillets."]
 	quest.10101FBBE8B4BBF6.quest_desc: [
 		"If the sun's going down, start with Light and Shelter. If you've already made camp, open Your First Workshop. You can come back to any of these tips later."
 		""
@@ -335,6 +337,45 @@
 	quest.14116527E0E8EC2D.title: "Noodle Soup"
 	quest.1412E18197F54BDD.quest_desc: ["Put a whole feast on the table. Shepherd's Pie takes two baked potatoes, three cooked mutton, two onions, milk and a bowl, and it serves four. Everyone brings a bowl and helps themselves."]
 	quest.1412E18197F54BDD.title: "Feed a Crowd"
+	quest.21CC6514E8306464.quest_desc: [
+		"Worms make fish bite sooner. They wear out, so you'll want a supply."
+		""
+		"Fill the farm with anything you'd compost, like seeds or spare crops, then right-click it with an empty hand to take worms out. Put one in your rod's bait slot."
+	]
+	quest.407D947B6932BD9E.quest_desc: ["Rivers, lakes and the sea all have different fish, so try a few spots. You'll pull up some junk too. Right-click any boxes or chests you catch to open them."]
+	quest.4537187F7B989C84.quest_desc: [
+		"Four iron nuggets make a hook that helps your rod last longer. It's also the base for the others:"
+		""
+		"Gold: better luck"
+		"Redstone: more time to reel in"
+		"Note: plays a sound when a fish is close"
+		"Double: a chance to catch two things"
+	]
+	quest.5015ACC77D3114B5.quest_desc: [
+		"This is where you set up your rod. Place it, open it and put your iron rod in the slot. Spaces for a hook and bait will appear."
+		""
+		"It takes a block of iron, five ingots, a chest and two kelp. Algae or green dye works too. It also stores your spare tackle."
+	]
+	quest.5F0667DE847E2E1F.quest_desc: [
+		"Put your catch on a cutting board and use your knife. Bigger fish give more fillets."
+		""
+		"Cook them on a campfire, or craft one raw fillet with seagrass for sushi."
+		""
+		"Cod and salmon give slices instead, so use a different fish for this one."
+	]
+	quest.62FF58B8172B945C.quest_desc: [
+		"Your first rod catches the same fish, but it can't hold any tackle."
+		""
+		"An iron rod can. It has room for a hook, bait, line and a bobber."
+	]
+	quest.73C326128A7F6029.quest_desc: [
+		"Your culinary journey starts here. "
+		"A sharp knife is a good place to start. "
+		""
+		"Use it to finish off animals. Passive mobs will drop extra materials when killed with a knife. Good for extra leather from Cows, or more pork from Pigs. "
+		""
+		"Stick to a sword for monsters. "
+	]
 	task.10103DBEA8DDB80F.title: "Got it"
 	task.10E0610DEB13BFF8.title: "My tree farm makes slabs"
 	task.10E07CD24BFA13EC.title: "Any wooden slab"
