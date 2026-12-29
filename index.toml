@@ -143,7 +143,7 @@ hash = "243b9f26a1972cd379ab0b4d991e91049fbe2231feed0737bbb2a4080d2dd138"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "cf8c2561a9e104e2deca75a3031b314376914120f3417c45ec3e49c1534ff807"
+hash = "49aefb567bc565ff848d3a2014e7639c7ecbd773bb1707120b0b9c2a53485479"
 
 [[files]]
 file = "config/rusticdelight-common.toml"
@@ -215,7 +215,7 @@ hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
-hash = "b365c00a86be0dec7821d4f85e47d8a761496243157553e3eb4ebc61bd53de50"
+hash = "10fa5672c5eb47f82754aefcf0a2cc3b4063046376e11387062bac1339b437d3"
 
 [[files]]
 file = "kubejs/data/create_rns/tags/worldgen/structure/deposits.json"
@@ -224,6 +224,58 @@ hash = "a6ccba699326facbd8aec19a1a50599600b200e43f53123137596a4cf471300a"
 [[files]]
 file = "kubejs/data/create_rns/worldgen/structure_set/nether_deposits.json"
 hash = "d6468b08137b52e6c44585ebea7a89004ac6838f1a13b97c0e8aed5b3870aa73"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_brined_flesh.json"
+hash = "70710bbac6a07008bdc84f044451ddd6507f2ec82cf9efbfedcaf044bb95c155"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_cooked_sniffer_shank.json"
+hash = "a5a93f9d2fbef8db80df6e00ea563645e0d8572e5766343f2c66f3114547a34d"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_gritty_flesh.json"
+hash = "3b945011a8cf5993ebb9c360d13b1ad2d596de39c380608d7629474b3ad8de28"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_sniffer_shank.json"
+hash = "983f7dc8c6a65c941110ca64ef199680859d196cc1351fea86a87e2036e352a5"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/scavenging/scavenging_gunk.json"
+hash = "1b7d2a83249144125b076919114952ac8dd005a74b156e2a8a7c5001b6f81386"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/scavenging/scavenging_rotten_tripe.json"
+hash = "b1c73113e440da04b82d30de41c64d19ed7c6482d26df8ed9d4cc4ab346830ae"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/scavenging/scavenging_slime_noodles.json"
+hash = "2c036f5ef59d01623299db8469a5354eb3b99f947705b8196c5f0e98c8dfb9f9"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/tags/worldgen/biome/wild_rotbulb_generates_in.json"
+hash = "1feb1d1940a976de99a104b16ecd4a830888ef76134a5f5a33de3950f6bea9e8"
+
+[[files]]
+file = "kubejs/data/minersdelight/loot_modifiers/add_loot_abandoned_mineshaft.json"
+hash = "00d740f4d732b143bea1face1049edfc23b6fa281bd6c7b4d08885d62c9734ae"
+
+[[files]]
+file = "kubejs/data/minersdelight/loot_modifiers/breaking_infested_blocks.json"
+hash = "43a87d9d3fdeca3f96e633d04621b2c5fa65b9b68d79aadc7d58db313aae9158"
+
+[[files]]
+file = "kubejs/data/minersdelight/loot_modifiers/scavenging_cooked_bat_wing_knifeless.json"
+hash = "915f7959ffb610053e9f305a02290de85b78e8ee45914ffd80eef2742ca29df8"
+
+[[files]]
+file = "kubejs/data/mynethersdelight/loot_modifiers/add_loot_bastion_hoglin_stable.json"
+hash = "2ca6a8c428d5bc964f68a1fd0a9ec125168fb7a04710c230fbe05b25a502690a"
+
+[[files]]
+file = "kubejs/data/mynethersdelight/loot_modifiers/add_loot_bastion_treasure.json"
+hash = "d42d8060adf1daf267990ce9f752a7f26275cd6433283372a06c49763c2d5705"
 
 [[files]]
 file = "kubejs/data/sbw/advancement/quests/any_animal.json"
