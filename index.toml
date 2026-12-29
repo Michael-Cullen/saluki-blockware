@@ -62,6 +62,26 @@ file = "config/nerb/server.yaml"
 hash = "243b9f26a1972cd379ab0b4d991e91049fbe2231feed0737bbb2a4080d2dd138"
 
 [[files]]
+file = "kubejs/assets/c/models/tag/item/chests.json"
+hash = "f93bfffe62878ec66728bf7e9d35c1ff392e88d83e49b6809b6a379815717e1f"
+
+[[files]]
+file = "kubejs/assets/c/models/tag/item/plates.json"
+hash = "ccb04c38c8da98352f65686401182ade8a521a05b7a674f4a0aee07267b10b2f"
+
+[[files]]
+file = "kubejs/assets/c/models/tag/item/plates/iron.json"
+hash = "ccb04c38c8da98352f65686401182ade8a521a05b7a674f4a0aee07267b10b2f"
+
+[[files]]
+file = "kubejs/assets/icys-better-horses/models/tag/item/stable_handbook_ingredients.json"
+hash = "b7b5ef0a6778a39c1e33b4a38ae22babbc6ad3e84611ab4601b3944dd7ef654e"
+
+[[files]]
+file = "kubejs/assets/minecraft/atlases/blocks.json"
+hash = "9cd817af55497c5a4113957a961e5e772282f59b115dbd27d7bb3c4ddc7b27c9"
+
+[[files]]
 file = "kubejs/assets/sbw/textures/block/andesite_machine.png"
 hash = "37dc9e4a0244347ea1da3907997d9e65c621b649135f53c5061b66980f65cc74"
 
