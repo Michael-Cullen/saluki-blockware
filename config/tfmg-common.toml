@@ -1,4 +1,7 @@
+# Oil comes only from the sites in data/sbw/worldgen, which the detector finds.
 [worldgen.v1.toggles]
+	oil_deposits = false
+	oil_wells = false
 	galena = false
 	lignite = false
 	lithium_ore = false

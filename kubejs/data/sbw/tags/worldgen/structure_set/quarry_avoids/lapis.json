@@ -1,0 +1,12 @@
+{
+  "values": [
+    "sbw:quarry/iron",
+    "sbw:quarry/copper",
+    "sbw:quarry/zinc",
+    "sbw:quarry/gold",
+    "sbw:quarry/coal",
+    "sbw:quarry/redstone",
+    "sbw:quarry/lead",
+    "sbw:quarry/nickel"
+  ]
+}

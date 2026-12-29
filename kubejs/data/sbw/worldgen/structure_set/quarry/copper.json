@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "create_rns:deposit_copper",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "yungsapi:enhanced_random_spread",
+    "spacing": 56,
+    "separation": 28,
+    "salt": 720959,
+    "enhanced_exclusion_zone": {
+      "other_set": "#sbw:quarry_avoids/copper",
+      "chunk_count": 1
+    }
+  }
+}
