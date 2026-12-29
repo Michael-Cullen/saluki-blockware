@@ -1,0 +1,63 @@
+# Quark generates only fallen logs and blossom trees. Every other module that
+# places or changes blocks in new chunks is off. Quark fills in the settings
+# that aren't listed here.
+
+[building.gold_bars]
+	"Generate In Nether Fortress" = false
+
+[building.variant_chests]
+	"Replace Worldgen Chests" = false
+
+# Sophisticated Inventory Interactions already sorts, transfers and searches.
+[management]
+	"Easy Transferring" = false
+	"Inventory Sorting" = false
+
+[client]
+	"Chest Searching" = false
+
+# Sophisticated Backpacks is the pack's backpack.
+[oddities]
+	Backpack = false
+
+[mobs.stonelings]
+	"Weald Pathfinder Maps" = false
+
+[world]
+	"Azalea Wood" = false
+	"Big Stone Clusters" = false
+	"Blossom Trees" = true
+	"Cherry Grove Water Petals" = false
+	"Chorus Vegetation" = false
+	Corundum = false
+	"Fairy Rings" = false
+	"Fallen Logs" = true
+	"Glimmering Weald" = false
+	"Monster Box" = false
+	"Nether Obsidian Spikes" = false
+	"New Stone Types" = false
+	"No More Lava Pockets" = false
+	Permafrost = false
+	"Spiral Spires" = false
+
+	[world.blossom_trees.blue]
+		Rarity = 200
+	[world.blossom_trees.lavender]
+		Rarity = 100
+	[world.blossom_trees.orange]
+		Rarity = 100
+	[world.blossom_trees.yellow]
+		Rarity = 200
+	[world.blossom_trees.red]
+		Rarity = 30
+
+	[world.fallen_logs]
+		Rarity = 5
+		"Sparse Biome Rarity" = 12
+		"Hollow Chance" = 0.7
+		"On Water Chance" = 0.1
+
+[experimental]
+	"Climate Control Remover" = false
+	"Spawner Replacer" = false
+	"Vanilla Stone Clusters" = false

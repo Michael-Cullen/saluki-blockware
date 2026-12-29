@@ -1,0 +1,13 @@
+name = "Dungeon's Delight"
+filename = "neoforge-dungeonsdelight-1.21.1-1.5.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qPfNr476/versions/RnfO42Bx/neoforge-dungeonsdelight-1.21.1-1.5.4.jar"
+hash-format = "sha512"
+hash = "d634c872a8acc3fb4a259999ba18f71ff71eb90030dfda588f7dd52d226fdefb76bef1bd785d8a4857cfa0638ccf672f9fe52d2dcc0292bb640b3cc707f0f4c0"
+
+[update]
+[update.modrinth]
+mod-id = "qPfNr476"
+version = "RnfO42Bx"

@@ -1,0 +1,18 @@
+{
+  "type": "create_rns:deposit",
+  "biomes": "#create_rns:has_deposit_nether",
+  "placement_strategy": "nether",
+  "height": -4,
+  "structures": [
+    {
+      "id": "create_rns:ore_deposit_medium",
+      "weight": 70,
+      "processor": "sbw:replace_with_sulfur_deposit_block"
+    },
+    {
+      "id": "create_rns:ore_deposit_large",
+      "weight": 30,
+      "processor": "sbw:replace_with_sulfur_deposit_block"
+    }
+  ]
+}

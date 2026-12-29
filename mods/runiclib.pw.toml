@@ -1,0 +1,13 @@
+name = "RunicLib"
+filename = "neoforge-runiclib-1.21.1-6.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mk0Htq87/versions/u3Xkjhl2/neoforge-runiclib-1.21.1-6.0.0.jar"
+hash-format = "sha512"
+hash = "e3c34a80172455c50bd659e8cfcc097878bad8aa4f3d1bb67d18f37a8e40be920b71f98737241b284e0089827e802c2136fc75276a609ab41be4d95d82ba73b7"
+
+[update]
+[update.modrinth]
+mod-id = "mk0Htq87"
+version = "u3Xkjhl2"

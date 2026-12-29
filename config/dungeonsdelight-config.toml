@@ -1,0 +1,4 @@
+# Percentage of rotten monster rooms that fail to generate.
+["Dungeon's Delight Config"."Gameplay Configurations"]
+	rottenMonsterRoomChance = 70
+	rottenMonsterRoomChanceSwamp = 40
