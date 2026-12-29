@@ -547,7 +547,7 @@
 					id: "0DEC1F046B846AF7"
 					item: {
 						count: 1
-						id: "sbw:andesite_machine"
+						id: "sbw:andesite_frame"
 					}
 					type: "item"
 				}
@@ -565,7 +565,7 @@
 					id: "3B303A0E2B7A996E"
 					item: {
 						count: 1
-						id: "sbw:copper_machine"
+						id: "sbw:copper_frame"
 					}
 					type: "item"
 				}
@@ -678,7 +678,7 @@
 					id: "38769264E1724D61"
 					item: {
 						count: 1
-						id: "sbw:locomotive_machine"
+						id: "sbw:locomotive_frame"
 					}
 					type: "item"
 				}

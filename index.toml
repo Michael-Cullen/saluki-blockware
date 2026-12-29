@@ -51,7 +51,7 @@ hash = "b877b765088e9598bf7c2468fc33853c8f5a9e0b863d0d44424cffc366e0529a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
-hash = "f486a83a3fb8604e87f1f650ed5199149739f49843aa9e2499751afb2ccce4a8"
+hash = "acc5a9de5f5f4ff0dc963cc341715d45c28671d7183acadd427d4045ac3a5d5f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/computation.snbt"
@@ -87,7 +87,7 @@ hash = "a5ff611b265bd012f4e422c977c62f4fe2e70ec7fa880c3a766042eb0a01adfa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/overview.snbt"
-hash = "ecc7592a84dc7aa91f7f6c509d954e717fd6f6f948a9f17ffdf2e439154fcb16"
+hash = "8dcf61e60ce911b3f96d24f63be2f12574526d129c9ac1017f25fa12196c3896"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/steel.snbt"
@@ -111,7 +111,7 @@ hash = "d7c52ebffebcd1767560452737253e2ce3a49e3dc407e6aff0f6e5c5e53a5b26"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop_guides.snbt"
-hash = "03654413e229a914c4a70aebe6a8219cdb43993c631c7eecd373d06019fa0458"
+hash = "02dd1287d07e3ebbd57d7b7573da033a7554d39ce316e96344787dbddfe78c07"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -119,7 +119,7 @@ hash = "d0c63ef265ae5b2ebbfff136bc50d3eeee93698eee1d2f4b89c795f7664b49b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "914fa2b3f53846d9cf69eec939c1f251fc4c7ddc69cb51a0fc2c00f9db7895b1"
+hash = "91dbf7f63f1df778af765539879e0ffa54b61618f9b0b095113712e78bc5fb3c"
 
 [[files]]
 file = "config/gravestone-server.toml"
@@ -206,15 +206,15 @@ file = "kubejs/assets/sbw/lang/en_us.json"
 hash = "aab01e60f9ee67392e03e2cff35030f52ecd9902ce7186d2eb0085ab58fae2e9"
 
 [[files]]
-file = "kubejs/assets/sbw/textures/block/andesite_machine.png"
+file = "kubejs/assets/sbw/textures/block/andesite_frame.png"
 hash = "37dc9e4a0244347ea1da3907997d9e65c621b649135f53c5061b66980f65cc74"
 
 [[files]]
-file = "kubejs/assets/sbw/textures/block/copper_machine.png"
+file = "kubejs/assets/sbw/textures/block/copper_frame.png"
 hash = "181199e3321f8f1ee4990c292129720c116ff7f742c70ea1fde26d6b034d1203"
 
 [[files]]
-file = "kubejs/assets/sbw/textures/block/locomotive_machine.png"
+file = "kubejs/assets/sbw/textures/block/locomotive_frame.png"
 hash = "b57916f143bcf0e1a0b79c4b098ab9bebee95b59e43e15d4bc067d4e379d4b9a"
 
 [[files]]
@@ -559,7 +559,7 @@ hash = "104f4126e14bb692bda7278e952352d5e14b7f3a7bb052d1a13864407f6a213d"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
-hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
+hash = "edfcb8ebb262f1ead10c3dc0855f2be6d28229e0fbe07e7cb118e561359176c7"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_deposits.js"
@@ -579,7 +579,7 @@ hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
-hash = "cfc27178e35adc100ae2d800a84a20060f8cdf37ed885da3746965889d615c34"
+hash = "4cbe7392968f2eb4e0f2f448bdf67b33a2196087871bc2304f1e7a867abad573"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_deposits.js"

@@ -6,7 +6,7 @@
 	group: "30F9C72AF818266D"
 	icon: {
 		count: 1
-		id: "sbw:andesite_machine"
+		id: "sbw:andesite_frame"
 	}
 	id: "1000DE47C7BFA185"
 	images: [
@@ -295,7 +295,7 @@
 					id: "107098652A848A18"
 					item: {
 						count: 1
-						id: "sbw:andesite_machine"
+						id: "sbw:andesite_frame"
 					}
 					type: "item"
 				}
@@ -751,7 +751,7 @@
 					id: "1180CFF6980F2085"
 					item: {
 						count: 1
-						id: "sbw:copper_machine"
+						id: "sbw:copper_frame"
 					}
 					type: "item"
 				}
@@ -958,7 +958,7 @@
 					id: "1210D4D1B5EA2C93"
 					item: {
 						count: 1
-						id: "sbw:locomotive_machine"
+						id: "sbw:locomotive_frame"
 					}
 					type: "item"
 				}

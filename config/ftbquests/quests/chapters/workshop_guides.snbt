@@ -1177,7 +1177,7 @@
 			hide_dependency_lines: true
 			icon: {
 				count: 1
-				id: "sbw:andesite_machine"
+				id: "sbw:andesite_frame"
 			}
 			id: "3DF7590064EB1B18"
 			shape: "octagon"
