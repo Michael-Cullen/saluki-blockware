@@ -6,6 +6,10 @@ hash = "157a41168cac25d9b35fe60a4857cad462ec67e5d73c181d1d2c30881ed535d4"
 preserve = true
 
 [[files]]
+file = "config/dungeonsdelight-config.toml"
+hash = "03437fe8e29e15d59159d6a327e5b0c916e21b63f57fc92a60685f66d94251ba"
+
+[[files]]
 file = "config/emi_ores-client.json"
 hash = "2591819596737fc3225362de41f1ae4dacc28c8889c5931384eb5d713ac69f39"
 
@@ -126,12 +130,24 @@ file = "config/jei/client/default/jei-client.ini"
 hash = "1263faacbe5b16338ce8e1dc431cab3360793c7abe3857b9457272e29c94ea6f"
 
 [[files]]
+file = "config/mynethersdelight-common.toml"
+hash = "a8e6714173087e292e88ada84ea6253dfc7f37bd32d5dc54d1cffc8e87692bed"
+
+[[files]]
 file = "config/nerb/client.yaml"
 hash = "48915f0519a4da52f3cc103db4227d42a83eb7df62666559b8d9e3497522bca0"
 
 [[files]]
 file = "config/nerb/server.yaml"
 hash = "243b9f26a1972cd379ab0b4d991e91049fbe2231feed0737bbb2a4080d2dd138"
+
+[[files]]
+file = "config/quark-common.toml"
+hash = "49aefb567bc565ff848d3a2014e7639c7ecbd773bb1707120b0b9c2a53485479"
+
+[[files]]
+file = "config/rusticdelight-common.toml"
+hash = "78e7c025a76fa24fd822f63204c07633234560ea8f5163d65cbc386e6c187134"
 
 [[files]]
 file = "config/tfmg-common.toml"
@@ -148,6 +164,10 @@ hash = "ccb04c38c8da98352f65686401182ade8a521a05b7a674f4a0aee07267b10b2f"
 [[files]]
 file = "kubejs/assets/c/models/tag/item/plates/iron.json"
 hash = "ccb04c38c8da98352f65686401182ade8a521a05b7a674f4a0aee07267b10b2f"
+
+[[files]]
+file = "kubejs/assets/dungeonsdelight/models/block/rotten_tomatoes.json"
+hash = "748f3f1aea10fce2ced92b897d2fcf03677e3d573ad3f69762bafe8311ee35e2"
 
 [[files]]
 file = "kubejs/assets/icys-better-horses/models/tag/item/stable_handbook_ingredients.json"
@@ -199,7 +219,67 @@ hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
-hash = "b365c00a86be0dec7821d4f85e47d8a761496243157553e3eb4ebc61bd53de50"
+hash = "10fa5672c5eb47f82754aefcf0a2cc3b4063046376e11387062bac1339b437d3"
+
+[[files]]
+file = "kubejs/data/create_rns/tags/worldgen/structure/deposits.json"
+hash = "a6ccba699326facbd8aec19a1a50599600b200e43f53123137596a4cf471300a"
+
+[[files]]
+file = "kubejs/data/create_rns/worldgen/structure_set/nether_deposits.json"
+hash = "d6468b08137b52e6c44585ebea7a89004ac6838f1a13b97c0e8aed5b3870aa73"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_brined_flesh.json"
+hash = "70710bbac6a07008bdc84f044451ddd6507f2ec82cf9efbfedcaf044bb95c155"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_cooked_sniffer_shank.json"
+hash = "a5a93f9d2fbef8db80df6e00ea563645e0d8572e5766343f2c66f3114547a34d"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_gritty_flesh.json"
+hash = "3b945011a8cf5993ebb9c360d13b1ad2d596de39c380608d7629474b3ad8de28"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_sniffer_shank.json"
+hash = "983f7dc8c6a65c941110ca64ef199680859d196cc1351fea86a87e2036e352a5"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/scavenging/scavenging_gunk.json"
+hash = "1b7d2a83249144125b076919114952ac8dd005a74b156e2a8a7c5001b6f81386"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/scavenging/scavenging_rotten_tripe.json"
+hash = "b1c73113e440da04b82d30de41c64d19ed7c6482d26df8ed9d4cc4ab346830ae"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/loot_modifiers/scavenging/scavenging_slime_noodles.json"
+hash = "2c036f5ef59d01623299db8469a5354eb3b99f947705b8196c5f0e98c8dfb9f9"
+
+[[files]]
+file = "kubejs/data/dungeonsdelight/tags/worldgen/biome/wild_rotbulb_generates_in.json"
+hash = "1feb1d1940a976de99a104b16ecd4a830888ef76134a5f5a33de3950f6bea9e8"
+
+[[files]]
+file = "kubejs/data/minersdelight/loot_modifiers/add_loot_abandoned_mineshaft.json"
+hash = "00d740f4d732b143bea1face1049edfc23b6fa281bd6c7b4d08885d62c9734ae"
+
+[[files]]
+file = "kubejs/data/minersdelight/loot_modifiers/breaking_infested_blocks.json"
+hash = "43a87d9d3fdeca3f96e633d04621b2c5fa65b9b68d79aadc7d58db313aae9158"
+
+[[files]]
+file = "kubejs/data/minersdelight/loot_modifiers/scavenging_cooked_bat_wing_knifeless.json"
+hash = "915f7959ffb610053e9f305a02290de85b78e8ee45914ffd80eef2742ca29df8"
+
+[[files]]
+file = "kubejs/data/mynethersdelight/loot_modifiers/add_loot_bastion_hoglin_stable.json"
+hash = "2ca6a8c428d5bc964f68a1fd0a9ec125168fb7a04710c230fbe05b25a502690a"
+
+[[files]]
+file = "kubejs/data/mynethersdelight/loot_modifiers/add_loot_bastion_treasure.json"
+hash = "d42d8060adf1daf267990ce9f752a7f26275cd6433283372a06c49763c2d5705"
 
 [[files]]
 file = "kubejs/data/sbw/advancement/quests/any_animal.json"
@@ -234,6 +314,10 @@ file = "kubejs/data/sbw/advancement/quests/wildlife.json"
 hash = "850a25888cf39ec51094ced58481b080509203ebfeb30a94cde830f3cbb041a8"
 
 [[files]]
+file = "kubejs/data/sbw/create_rns/deposit_spec/nether_sulfur.json"
+hash = "583a5d5c1422327e3044bfa831414db1fedaa6b205f778a47f07ec4456d75f63"
+
+[[files]]
 file = "kubejs/data/sbw/tags/item/foraged_foods.json"
 hash = "35628a383a49692fba70feb39b6efe376746a91223197d0474be2a704e679b9a"
 
@@ -242,8 +326,20 @@ file = "kubejs/data/sbw/tags/item/simple_meals.json"
 hash = "c30c9d7017cfbb1ee69762ee3b7ac31a198e508c23d32958b42d5de2f6fc810a"
 
 [[files]]
+file = "kubejs/data/sbw/worldgen/processor_list/replace_with_sulfur_deposit_block.json"
+hash = "6039c5cb02c08e2c9c1d5464ac970c160bfb0b756441c5affe96468ab8cad163"
+
+[[files]]
+file = "kubejs/data/sbw/worldgen/structure/deposit_nether_sulfur.json"
+hash = "e6bd99a85e66263bf4b99aa0c8341099cefa0e66da1dec5b86a42cfd162afb6f"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
 hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
+
+[[files]]
+file = "kubejs/server_scripts/sbw_deposits.js"
+hash = "4f5874b1caf4084b4384e31fc92a0020f02504fa9fe2974ad15fa1e950120f42"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_fireproof_bricks.js"
@@ -260,6 +356,10 @@ hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
 hash = "cfc27178e35adc100ae2d800a84a20060f8cdf37ed885da3746965889d615c34"
+
+[[files]]
+file = "kubejs/startup_scripts/sbw_deposits.js"
+hash = "a1867e2fde89da3b9f57e2a90dcf8d487f7af16f6855badd2cb7630596477ebd"
 
 [[files]]
 file = "mods/ad-astra.pw.toml"
@@ -437,6 +537,11 @@ hash = "6510577a3f287e952ca1c3fde030cfbb8aac0dbfe0feaa24c6ef9b163fca8472"
 metafile = true
 
 [[files]]
+file = "mods/cultural-delights.pw.toml"
+hash = "955992554ebec576235798f82bf53ff8155fea7cce2d18a763d4f5ef78ab9db1"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
@@ -452,6 +557,11 @@ hash = "ea9aa01bef9a96106305fb131a39311e0acd7682ed863e8814cf1cfd5403ac88"
 metafile = true
 
 [[files]]
+file = "mods/dungeons_delight.pw.toml"
+hash = "6791b023f78ae9b6ad1e0640535c54680ce82e45c63e351f5dc17aa948b15720"
+metafile = true
+
+[[files]]
 file = "mods/emi-loot.pw.toml"
 hash = "1f7ee5ea0a84276fa059773e57e6b14c76ce1cf2954fe0b3cce938f268047c6e"
 metafile = true
@@ -464,6 +574,11 @@ metafile = true
 [[files]]
 file = "mods/emi.pw.toml"
 hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
+metafile = true
+
+[[files]]
+file = "mods/ends-delight.pw.toml"
+hash = "03a2f273597c1d2bef87eaa60af9287d7d54ec68cc0a0d4b5b79e1497b16ad3e"
 metafile = true
 
 [[files]]
@@ -677,6 +792,11 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
+file = "mods/lodestonelib.pw.toml"
+hash = "f5d0701055478e980b50849f199f266e6ab1940277a17ad2e5060df0d978be83"
+metafile = true
+
+[[files]]
 file = "mods/lootjs.pw.toml"
 hash = "e42581d8eb65aa947dcbe6edb71b2082e84f31936b01f131758395d88dabc919"
 metafile = true
@@ -697,6 +817,11 @@ hash = "31d0eea187dfa6496aaacdba12c638c01faa66f5c3fa7deabb59f024e38e6787"
 metafile = true
 
 [[files]]
+file = "mods/miners-delight.pw.toml"
+hash = "13481133d139f134bd3407983e29f86df835ff66bacb013d9d43e14f155241f4"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
@@ -714,6 +839,11 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
+metafile = true
+
+[[files]]
+file = "mods/my-nethers-delight.pw.toml"
+hash = "cf98a93ea429786de97d9d7b70c72468909e0b9d1799def65b7c29c419c8d362"
 metafile = true
 
 [[files]]
@@ -772,6 +902,11 @@ hash = "9da154905408379e803be7895169e8f5813c4e7bec3a00fe3849d9c833b6899a"
 metafile = true
 
 [[files]]
+file = "mods/quark.pw.toml"
+hash = "2c1577c64d948f556eb46f00cd1a541559cfe4bb20906fde8c3edf10d28844d8"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled.pw.toml"
 hash = "6bee7be8af8f9247fbf84dcd1ec9af2adaa42e55d52ab8a5bfe9b6ff7c94da46"
 metafile = true
@@ -794,6 +929,16 @@ metafile = true
 [[files]]
 file = "mods/ribbits.pw.toml"
 hash = "6a598c073aabc968d8ee736141d238c517e13662f3de0feb81796cb9c0d6f4f0"
+metafile = true
+
+[[files]]
+file = "mods/runiclib.pw.toml"
+hash = "baa7c85b37d7df571503ed2a1229de877defee025441cb3c5500567e64726a9b"
+metafile = true
+
+[[files]]
+file = "mods/rustic-delight.pw.toml"
+hash = "ac9db8b319aa7a53d06c5209998dcf8a2d9a6bd17fbd14c3f6dd859727d434a7"
 metafile = true
 
 [[files]]
@@ -968,6 +1113,11 @@ metafile = true
 [[files]]
 file = "mods/yungs-extras.pw.toml"
 hash = "cfb7ce4c2b00cedd2e61f7d345b824d6bcc1471021668d2319ee2e4079108639"
+metafile = true
+
+[[files]]
+file = "mods/zeta.pw.toml"
+hash = "4a7817ccda08202a8eeb61e696b4be8e6e9c5ea144c535940f78bade1032bb55"
 metafile = true
 
 [[files]]

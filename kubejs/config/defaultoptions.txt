@@ -12,3 +12,4 @@ key_key.curios.open.desc:key.keyboard.unknown
 key_key.voice_chat_group:key.keyboard.unknown
 key_key.hide_icons:key.keyboard.unknown
 key_key.mute_microphone:key.keyboard.unknown
+key_quark.keybind.camera_mode:key.keyboard.unknown

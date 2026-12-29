@@ -1,0 +1,182 @@
+# Quark is here for its building blocks, wood variants, nature and mobs.
+# Its other tools, tweaks and automation are off. Building and mobs keep their
+# defaults, except where listed. Quark fills in settings that aren't listed here.
+#
+# These have no match in another mod, so they stay on: Double Door Opening,
+# Enhanced Ladders, Improved Tooltips and Camera.
+
+[general]
+	"Enable 'q' Button" = false
+	"Enable Onboarding" = false
+
+[automation]
+	"Chains Connect Blocks" = false
+	Chute = false
+	"Dispensers Place Blocks" = false
+	"Ender Watcher" = false
+	"Feeding Trough" = false
+	Gravisand = false
+	"Iron Rod" = false
+	"Metal Buttons" = false
+	"Obsidian Plate" = false
+	"Pistons Move Tile Entities" = false
+	"Redstone Randomizer" = false
+
+[building]
+	Rope = false
+
+[building.gold_bars]
+	"Generate In Nether Fortress" = false
+
+[building.variant_chests]
+	"Replace Worldgen Chests" = false
+
+[management]
+	"Automatic Tool Restock" = false
+	"Easy Transferring" = false
+	"Expanded Item Interactions" = false
+	"Hotbar Changer" = false
+	"Inventory Sorting" = false
+	"Item Sharing" = false
+	"Quick Armor Swapping" = false
+
+[tools]
+	Abacus = false
+	"Ambient Discs" = false
+	"Ancient Tomes" = false
+	"Beacon Redirection" = false
+	"Bottled Cloud" = false
+	"Color Runes" = false
+	"Endermosh Music Disc" = false
+	"Parrot Eggs" = false
+	"Pathfinder Maps" = false
+	Pickarang = false
+	"Seed Pouch" = false
+	"Skull Pikes" = false
+	"Slime In A Bucket" = false
+	"Torch Arrow" = false
+	Trowel = false
+
+[tweaks]
+	"Armed Armor Stands" = false
+	"Automatic Recipe Unlock" = false
+	"Better Elytra Rocket" = false
+	"Campfires Boost Elytra" = false
+	"Compasses Work Everywhere" = false
+	"Coral On Cactus" = true
+	"Diamond Repair" = false
+	"Double Door Opening" = true
+	"Dragon Scales" = false
+	"Dyeable Item Frames" = true
+	Emotes = false
+	"Enhanced Ladders" = true
+	"Glass Shard" = false
+	"Gold Tools Have Fortune" = false
+	"Grab Chickens" = false
+	"Hoe Harvesting" = false
+	"Horses Swim" = false
+	"Improved Sponges" = false
+	"Lock Rotation" = false
+	"Magma Keeps Concrete Powder" = false
+	"Map Washing" = false
+	"More Banner Layers" = true
+	"More Note Block Sounds" = false
+	"More Villagers" = false
+	"No Durability On Cosmetics" = false
+	"Pat The Dogs" = false
+	"Petals On Water" = true
+	"Pig Litters" = false
+	"Poison Potato Usage" = false
+	"Reacharound Placing" = false
+	"Renewable Spore Blossoms" = false
+	"Replace Scaffolding" = false
+	"Safer Creatures" = false
+	"Shulker Packing" = false
+	"Simple Harvest" = false
+	"Slabs To Blocks" = false
+	"Slimes To Magma Cubes" = false
+	"Snow Golem Player Heads" = false
+	"Utility Recipes" = false
+	"Vexes Die With Their Masters" = false
+	"Villagers Follow Emeralds" = false
+	"Zombie Villagers On Normal" = false
+
+[client]
+	"Auto Walk Keybind" = false
+	"Back Button Keybind" = false
+	"Buckets Show Inhabitants" = false
+	Camera = true
+	"Chest Searching" = false
+	"Elytra Indicator" = false
+	"Greener Grass" = true
+	"Improved Tooltips" = true
+	"Long Range Pick Block" = false
+	"Microcrafting Helper" = false
+	"Soul Candles" = true
+	"Usage Ticker" = false
+	"Uses For Curses" = false
+	"Variant Animal Textures" = true
+	"Wool Shuts Up Minecarts" = false
+
+# Better Advanced Tooltips shows fuel time.
+[client.improved_tooltips]
+	"Fuel Time Tooltips" = false
+
+# Off: Matrix Enchanting would replace the vanilla enchanting table.
+[oddities]
+	Backpack = false
+	Crate = false
+	Magnets = false
+	"Matrix Enchanting" = false
+	Pipes = false
+	"Tiny Potato" = false
+	"Totem Of Holding" = false
+
+[mobs.stonelings]
+	"Weald Pathfinder Maps" = false
+	"Enable Diamond Heart" = false
+
+[world]
+	"Azalea Wood" = false
+	"Big Stone Clusters" = false
+	"Blossom Trees" = true
+	"Cherry Grove Water Petals" = false
+	"Chorus Vegetation" = false
+	Corundum = false
+	"Fairy Rings" = false
+	"Fallen Logs" = true
+	"Glimmering Weald" = false
+	"Monster Box" = false
+	"Nether Obsidian Spikes" = false
+	"New Stone Types" = false
+	"No More Lava Pockets" = false
+	Permafrost = false
+	"Spiral Spires" = false
+
+	[world.blossom_trees.blue]
+		Rarity = 200
+	[world.blossom_trees.lavender]
+		Rarity = 100
+	[world.blossom_trees.orange]
+		Rarity = 100
+	[world.blossom_trees.yellow]
+		Rarity = 200
+	[world.blossom_trees.red]
+		Rarity = 30
+
+	[world.fallen_logs]
+		Rarity = 5
+		"Sparse Biome Rarity" = 12
+		"Hollow Chance" = 0.7
+		"On Water Chance" = 0.1
+
+[experimental]
+	"Adjustable Chat" = false
+	"Climate Control Remover" = false
+	"Game Nerfs" = false
+	"Narrator Readout" = false
+	"Overlay Shader" = false
+	"Spawner Replacer" = false
+	"Vanilla Stone Clusters" = false
+	"Variant Selector" = false
+	"Villager Rerolling Rework" = false
