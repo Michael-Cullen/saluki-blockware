@@ -1,1 +1,5 @@
 .claude/
+
+# Euphoria Patches writes its patched shader here. Its licence forbids sharing it.
+/shaderpacks/*
+!/shaderpacks/*.pw.toml
