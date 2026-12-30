@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:night_vision_goggles",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/mage",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure:interplanar_projector",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/archer",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

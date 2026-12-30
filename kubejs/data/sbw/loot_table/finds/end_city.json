@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:chorus_totem",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:warp_drive",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "irons_spellbooks:teleportation_amulet",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure:interplanar_projector",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/explorer",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

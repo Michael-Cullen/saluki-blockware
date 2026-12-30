@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:flame_pendant",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:item",
+          "name": "irons_spellbooks:fireward_ring",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/mage",
+          "weight": 5
+        }
+      ]
+    }
+  ]
+}

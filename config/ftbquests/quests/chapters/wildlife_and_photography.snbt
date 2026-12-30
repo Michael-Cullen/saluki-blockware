@@ -310,7 +310,7 @@
 			y: 20.45d
 		}
 	]
-	order_index: 3
+	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
@@ -319,6 +319,17 @@
 				id: "minecraft:writable_book"
 			}
 			id: "0CFE85D6AFB32F87"
+			rewards: [
+				{
+					count: 1
+					id: "5C1E7A93D04B6F28"
+					item: {
+						count: 1
+						id: "exposure_polaroid:instant_camera"
+					}
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			tasks: [
@@ -1467,27 +1478,6 @@
 		{
 			icon: {
 				count: 1
-				id: "naturalist:duck_bucket"
-			}
-			id: "70DDA9F80E4ECA47"
-			tasks: [
-				{
-					advancement: "sbw:quests/wildlife"
-					criterion: "naturalist/duck"
-					icon: {
-						count: 1
-						id: "naturalist:duck_bucket"
-					}
-					id: "47354C066DAC3B58"
-					type: "advancement"
-				}
-			]
-			x: 2.0d
-			y: 12.5d
-		}
-		{
-			icon: {
-				count: 1
 				id: "untitledduckmod:duck_egg"
 			}
 			id: "6DAD504039D36690"
@@ -1503,7 +1493,7 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
+			x: 2.0d
 			y: 12.5d
 		}
 		{
@@ -1524,7 +1514,7 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
+			x: 3.0d
 			y: 12.5d
 		}
 		{
@@ -1545,7 +1535,7 @@
 					type: "advancement"
 				}
 			]
-			x: 5.0d
+			x: 4.0d
 			y: 12.5d
 		}
 		{
@@ -1566,7 +1556,7 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
+			x: 5.0d
 			y: 12.5d
 		}
 		{
@@ -1587,7 +1577,7 @@
 					type: "advancement"
 				}
 			]
-			x: 7.0d
+			x: 6.0d
 			y: 12.5d
 		}
 		{
@@ -2155,6 +2145,27 @@
 				}
 			]
 			x: 10.0d
+			y: 15.5d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:camel_spawn_egg"
+			}
+			id: "70738869851052E0"
+			tasks: [
+				{
+					advancement: "sbw:quests/wildlife"
+					criterion: "minecraft/camel"
+					icon: {
+						count: 1
+						id: "minecraft:camel_spawn_egg"
+					}
+					id: "6FAA88690E9E9524"
+					type: "advancement"
+				}
+			]
+			x: 11.0d
 			y: 15.5d
 		}
 		{
@@ -2749,7 +2760,6 @@
 				"24C47189F510388F"
 				"3A1253316036F4A7"
 				"77416B32B834F72B"
-				"70DDA9F80E4ECA47"
 				"6DAD504039D36690"
 				"75606C862A3C45B6"
 				"0DF97896D8B4EC02"
@@ -2782,6 +2792,7 @@
 				"04A9CEEA3449B4D2"
 				"2D6785968E1150EE"
 				"439E6A2639CC5284"
+				"70738869851052E0"
 				"25C36E63A5004962"
 				"38574489A4332A21"
 				"4E355AF9F1DB11A1"

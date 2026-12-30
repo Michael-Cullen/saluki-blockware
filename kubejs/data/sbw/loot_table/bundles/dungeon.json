@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/guns",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/magic",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/travel"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/photography"
+        }
+      ]
+    }
+  ]
+}

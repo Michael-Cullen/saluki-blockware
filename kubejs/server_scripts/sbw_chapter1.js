@@ -1,5 +1,5 @@
-// Chapter 1: Axial -> Andesite Machine, Hydraulic -> Copper Machine,
-// Hardened -> Locomotive Machine.
+// Chapter 1: Axial -> Andesite Frame, Hydraulic -> Copper Frame,
+// Hardened -> Locomotive Frame.
 
 // ---- Numbers to tune ------------------------------------------------------
 const CH1 = {
@@ -12,7 +12,7 @@ const CH1 = {
   hydraulicMade: 1,
   hardenedMade: 1,
 
-  // Latex (mB) per rubber sheet. At 125, a Copper Machine (16 sheets) takes two buckets.
+  // Latex (mB) per rubber sheet. At 125, a Copper Frame (16 sheets) takes two buckets.
   latexPerRubber: 125,
 
   // Extruder strokes per block. More strokes = slower.
@@ -25,13 +25,13 @@ const CH1 = {
   magmaBlastTicks: 200
 }
 
-// What each machine turns into, in one step.
+// What each frame turns into, in one step.
 //   cut:   on a stonecutter or Mechanical Saw, { item: how many }
-//   apply: right-click the placed machine with a part, or use a deployer, { item: part }
-//          or { item: [part, how many] }. Within a machine every part must be different.
+//   apply: right-click the placed frame with a part, or use a deployer, { item: part }
+//          or { item: [part, how many] }. Within a frame every part must be different.
 // Every other recipe for these items is removed. A later tier only needs its own entry here.
 const CONVERSIONS = {
-  'sbw:andesite_machine': {
+  'sbw:andesite_frame': {
     cut: {
       'create:millstone': 1,
       'create:crushing_wheel': 2,
@@ -55,7 +55,7 @@ const CONVERSIONS = {
       'ae2:meteorite_compass': 'minecraft:compass'
     }
   },
-  'sbw:copper_machine': {
+  'sbw:copper_frame': {
     cut: {
       'create:fluid_pipe': 32,
       'create:fluid_tank': 8,
@@ -69,7 +69,7 @@ const CONVERSIONS = {
       'create:item_drain': 'minecraft:iron_bars'
     }
   },
-  'sbw:locomotive_machine': {
+  'sbw:locomotive_frame': {
     cut: {
       'create:track_station': 2,
       'simulated:iron_handle': 4,
@@ -93,13 +93,13 @@ ServerEvents.recipes(event => {
   const asIngredient = part => part.startsWith('#') ? { tag: part.slice(1) } : { item: part }
 
   // Turns one CONVERSIONS entry into recipes.
-  const convert = (machine, table) => {
+  const convert = (frame, table) => {
     Object.keys(table.cut).concat(Object.keys(table.apply)).forEach(item =>
       // Dyed handles can still be washed back to plain ones.
       event.remove({ output: item, not: { id: 'simulated:handle_undye' } }))
 
     Object.keys(table.cut).forEach(item =>
-      event.stonecutting(Item.of(item, table.cut[item]), machine).id('sbw:cutting/' + item.split(':')[1]))
+      event.stonecutting(Item.of(item, table.cut[item]), frame).id('sbw:cutting/' + item.split(':')[1]))
 
     Object.keys(table.apply).forEach(item => {
       const entry = table.apply[item]
@@ -111,7 +111,7 @@ ServerEvents.recipes(event => {
       for (let i = 0; i < count; i++) results.push({ id: item })
       event.custom({
         type: 'create:item_application',
-        ingredients: [{ item: machine }, asIngredient(part)],
+        ingredients: [{ item: frame }, asIngredient(part)],
         results: results
       }).id('sbw:applying/' + item.split(':')[1])
     })
@@ -148,8 +148,8 @@ ServerEvents.recipes(event => {
     event.custom(json).id('sbw:extruding/' + id)
   }
 
-  // A machine is a ring of 8 mechanisms around the tier's casing.
-  const machine = (id, casing, mechanism) =>
+  // A frame is a ring of 8 mechanisms around the tier's casing.
+  const frame = (id, casing, mechanism) =>
     event.shaped(id, ['MMM', 'MCM', 'MMM'], { M: mechanism, C: casing }).id(id)
 
   // Early travel. Four leather covers the maximum return from milling a saddle.
@@ -200,12 +200,12 @@ ServerEvents.recipes(event => {
     { type: 'create:pressing' }
   ])
 
-  // ==== Machines ====
-  machine('sbw:andesite_machine', 'create:andesite_casing', 'sbw:axial_mechanism')
-  machine('sbw:copper_machine', 'create:copper_casing', 'sbw:hydraulic_mechanism')
-  machine('sbw:locomotive_machine', 'create:railway_casing', 'sbw:hardened_mechanism')
+  // ==== Frames ====
+  frame('sbw:andesite_frame', 'create:andesite_casing', 'sbw:axial_mechanism')
+  frame('sbw:copper_frame', 'create:copper_casing', 'sbw:hydraulic_mechanism')
+  frame('sbw:locomotive_frame', 'create:railway_casing', 'sbw:hardened_mechanism')
 
-  Object.keys(CONVERSIONS).forEach(machine => convert(machine, CONVERSIONS[machine]))
+  Object.keys(CONVERSIONS).forEach(id => convert(id, CONVERSIONS[id]))
 
   // ==== Rubber ====
   // One recipe: latex. TFMG's makes it from sulfur and heavy oil.

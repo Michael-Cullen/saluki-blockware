@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/angler",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/portrait",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "irons_spellbooks:frostward_ring",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

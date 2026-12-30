@@ -6,6 +6,10 @@ hash = "157a41168cac25d9b35fe60a4857cad462ec67e5d73c181d1d2c30881ed535d4"
 preserve = true
 
 [[files]]
+file = "config/artifacts/items.toml"
+hash = "14c079ed1556758aecaf893f4224a86c31a0b2bd2dadf71138061bce0509ef16"
+
+[[files]]
 file = "config/biome_replacer.properties"
 hash = "160d9016d4f5259f168e4e3eef6825e0eff86e5afb7130209127439edeeb413c"
 
@@ -35,11 +39,11 @@ hash = "c029932cad7ea93ae444b196af6075b5c3bc1e5332de424d211f12aae2d7ffa0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "b7ef088eaeae268ccbd699aa29d5f2eabfe9705eb9bd66962dedc6c4e63b9277"
+hash = "a0740ace79da940e93ba29e26a0f131a9d5b81a6cc0d799ad84b1e4db0dcbaa0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/artifacts.snbt"
-hash = "af199d9f4141825128d9f3492a62878c9a25270ad4075d3d02ec2fa7a26f9317"
+hash = "24a509be32d1d817629afef279c15779e7680b0a4719667b15daf45cc0de37bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/brass.snbt"
@@ -51,11 +55,15 @@ hash = "b877b765088e9598bf7c2468fc33853c8f5a9e0b863d0d44424cffc366e0529a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
-hash = "f486a83a3fb8604e87f1f650ed5199149739f49843aa9e2499751afb2ccce4a8"
+hash = "acc5a9de5f5f4ff0dc963cc341715d45c28671d7183acadd427d4045ac3a5d5f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/computation.snbt"
 hash = "be6b237aff7249e5e15761c150863f24fe7a591d07b0068f9c2d90b7c0ff461a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dangerous_dining.snbt"
+hash = "db151184c0a7e92aa670d7bf4b605da6d804f1f56e962abbf38c6f142c1268b8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electrical.snbt"
@@ -63,7 +71,7 @@ hash = "40966bbc78804622efa65df73def485283608573384e32e61121f7f020ade428"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
-hash = "fb20b57c4fbf8f106b344bf8805bf3d2bdbad8533260a686551b1ee47a48816d"
+hash = "a8b3af0ac3df48566c097f918671482ad88cd9afc17f5a8efb285d4b44303c02"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fluix.snbt"
@@ -75,19 +83,19 @@ hash = "68bbf1610a12432f37c907a7f5f9c592d7acabb752a99f7dc8f29d6951006ef7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guns.snbt"
-hash = "a78becf5408b91db8b6d636e2a3da9f4486d5704518642414aa9d87cc5743ced"
+hash = "97fcfbafbd3b62195540a2fb4bef50dd2fedc5582e7a23fa486e8517b15369fc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magic.snbt"
-hash = "2ea3b8fa4f5660b936d246b33230cbea47681f360cc9bf0ea65881c3417984a4"
+hash = "d4ac435716d35091c1a172173bf0b93198add21905e24f33b63dc10f691ba544"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/out_and_about.snbt"
-hash = "a5ff611b265bd012f4e422c977c62f4fe2e70ec7fa880c3a766042eb0a01adfa"
+hash = "6f621f23076f44719557937e858be366f72e5753db62efa43f7c5c6393514e2e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/overview.snbt"
-hash = "ecc7592a84dc7aa91f7f6c509d954e717fd6f6f948a9f17ffdf2e439154fcb16"
+hash = "8dcf61e60ce911b3f96d24f63be2f12574526d129c9ac1017f25fa12196c3896"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/steel.snbt"
@@ -95,7 +103,11 @@ hash = "eeccb34c05c17b0595a39d6b0f0405f15ae22a50c45185c4e63d83a3949e5961"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_kitchen.snbt"
-hash = "857353bc026298cf016d8b46205caaa70485a71e3a91bea467e7f61468b3372c"
+hash = "8977bfc63aed76c27de183321df62b5fa115841f78d62e71029e70880143a1f4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/the_long_menu.snbt"
+hash = "5052958bd5479fbce31d370e8920bdd906e98ff9a8894f99496d17ecf0880b3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tips_and_tricks.snbt"
@@ -107,11 +119,11 @@ hash = "cef86cfa09841ff393d500c240cda8afbc0b8f98c76a0a1123b25b960bc007d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wildlife_and_photography.snbt"
-hash = "d7c52ebffebcd1767560452737253e2ce3a49e3dc407e6aff0f6e5c5e53a5b26"
+hash = "66add1e90e6fcb0cd3ef93d6eb9aa5a385ea80255785824632ea79db11058ac7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop_guides.snbt"
-hash = "03654413e229a914c4a70aebe6a8219cdb43993c631c7eecd373d06019fa0458"
+hash = "02dd1287d07e3ebbd57d7b7573da033a7554d39ce316e96344787dbddfe78c07"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -119,7 +131,7 @@ hash = "d0c63ef265ae5b2ebbfff136bc50d3eeee93698eee1d2f4b89c795f7664b49b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "914fa2b3f53846d9cf69eec939c1f251fc4c7ddc69cb51a0fc2c00f9db7895b1"
+hash = "1061ca41a021b7d8049a2fd9def5746f5b5e14c432fa342092d38b06b9f02e4d"
 
 [[files]]
 file = "config/gravestone-server.toml"
@@ -206,16 +218,40 @@ file = "kubejs/assets/sbw/lang/en_us.json"
 hash = "aab01e60f9ee67392e03e2cff35030f52ecd9902ce7186d2eb0085ab58fae2e9"
 
 [[files]]
-file = "kubejs/assets/sbw/textures/block/andesite_machine.png"
-hash = "37dc9e4a0244347ea1da3907997d9e65c621b649135f53c5061b66980f65cc74"
+file = "kubejs/assets/sbw/models/block/andesite_frame_open.json"
+hash = "0b4ea49cb1780705c3c63266f8ca500a9f17c6faf701c66116a0aac8a41863b4"
 
 [[files]]
-file = "kubejs/assets/sbw/textures/block/copper_machine.png"
-hash = "181199e3321f8f1ee4990c292129720c116ff7f742c70ea1fde26d6b034d1203"
+file = "kubejs/assets/sbw/models/block/copper_frame_open.json"
+hash = "428c9c8d7ed6ef29ae55fc54f8e97633752bdf9a0f22920465b270d2ba1761a3"
 
 [[files]]
-file = "kubejs/assets/sbw/textures/block/locomotive_machine.png"
-hash = "b57916f143bcf0e1a0b79c4b098ab9bebee95b59e43e15d4bc067d4e379d4b9a"
+file = "kubejs/assets/sbw/models/block/locomotive_frame_open.json"
+hash = "4ab2f4300876312aed42c5a6392dc98f9a9dfd0baac3034aa8ab309c747dad60"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/block/andesite_frame.png"
+hash = "960727feb42ee6efa5ec4e6f1ecd509f4361a1748da421351c2f4bf7526f1d96"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/block/andesite_frame_particle.png"
+hash = "7b33f17b9fb03d8d974d85d928508dce14b6346ad4bf6ce0cb1f676a30467aed"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/block/copper_frame.png"
+hash = "7cd35f5fc76eb784832d3e988e22060f5e86d550b5a50db5d1b5b38a0a6f4892"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/block/copper_frame_particle.png"
+hash = "ff30c56e9c2f2bc0b2901d10261e0e668bfafccaf93347fc68c81dabbca3cf26"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/block/locomotive_frame.png"
+hash = "cf689ccf21f9deff5dd68ba03577d3d30ad835225ce7c0f2a0f0827daf55f193"
+
+[[files]]
+file = "kubejs/assets/sbw/textures/block/locomotive_frame_particle.png"
+hash = "0480cdd2ba103adfe788269d8db9da73538c1fd6954e8a448c34c8eb80dbcd2a"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/gui/blank.png"
@@ -223,27 +259,27 @@ hash = "50b068e07b4bf235705c19b77da49fdbbc7e98ddc0a46f1c6659cca98c963904"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/axial_mechanism.png"
-hash = "2e26891c31d28e374b70b4046ada7f3bfc340e4903d75041629de6af4d0b13d5"
+hash = "da0be99a47e4e33e268e82c20bff833d4ec9f4f98520577f36e2a0bddae6d730"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/hardened_mechanism.png"
-hash = "cb89ddf564debce01a3a2e8265d068f4d8ce76a2db3bf9ffe95c8afb13558a6a"
+hash = "1ee1c5555eccd1a56275e78f7f08feedfd81b2a431128516b14e6b5923be0ebd"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/hydraulic_mechanism.png"
-hash = "5ce1e4e8648e015b0987ffe031ecdeaab66f68c282b10742d3b0171a5c18caae"
+hash = "9135968b8f824db07d48c5107ed2b4bc2d89a3d6fb2cda8e725072aa4d2557ce"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/incomplete_axial_mechanism.png"
-hash = "b4b652a7c4192e2efa1d554c0441c6cbd0b2eb26ccc5993d6048a950e9c8d306"
+hash = "a0acf58d0282eeaa2ad1771145d32e4dc0df5179d2991ffef37f60a268ec1bdd"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/incomplete_hardened_mechanism.png"
-hash = "2b8255852d4d94999cd11b5aadfee8c99fd71e6626977e0245cd6d4d7ac826f5"
+hash = "4f614be44b8a008497f8e6f27a08228b19756a5107dafac256c68be386bef6b3"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/incomplete_hydraulic_mechanism.png"
-hash = "269096928667020e334760e6f3e586a56408eacba1c58d372f359401d18c4db8"
+hash = "46244412bc44abe3aca4c00d1fb23607e09cb0340e5132ab022243dc86c72ebd"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
@@ -252,6 +288,10 @@ hash = "10fa5672c5eb47f82754aefcf0a2cc3b4063046376e11387062bac1339b437d3"
 [[files]]
 file = "kubejs/data/ad_astra/worldgen/structure_set/oil_well.json"
 hash = "0d56bac883f957decb8c6fead623d2d0b352470d7b35613108a027fe317fd3c6"
+
+[[files]]
+file = "kubejs/data/artifacts/loot_table/artifact.json"
+hash = "bdb0130f7a0a99edd4cad7c1632533ba0a0f3f62b39f3edb3904efa3b3723440"
 
 [[files]]
 file = "kubejs/data/betterjungletemples/worldgen/structure_set/jungle_temples.json"
@@ -411,7 +451,7 @@ hash = "d42d8060adf1daf267990ce9f752a7f26275cd6433283372a06c49763c2d5705"
 
 [[files]]
 file = "kubejs/data/sbw/advancement/quests/any_animal.json"
-hash = "17ed48fe1e4e914e2403671953fd78126cd2fbfb4cd8b740838a0dabc6a90681"
+hash = "20b6f809d4a276d614a15c07763a0ef83f9a61e0dfe4073ffc800c62da1500e8"
 
 [[files]]
 file = "kubejs/data/sbw/advancement/quests/any_bed.json"
@@ -439,7 +479,7 @@ hash = "ece47dc50ec774a7325abbca34c45a52c7c3441d41748d7ee107a5300487b666"
 
 [[files]]
 file = "kubejs/data/sbw/advancement/quests/wildlife.json"
-hash = "850a25888cf39ec51094ced58481b080509203ebfeb30a94cde830f3cbb041a8"
+hash = "66188324954ec840372f04561b90ebdcfd9f2f6cb18e3ada0debc860408c58e0"
 
 [[files]]
 file = "kubejs/data/sbw/create_rns/deposit_spec/nether_sulfur.json"
@@ -448,6 +488,330 @@ hash = "583a5d5c1422327e3044bfa831414db1fedaa6b205f778a47f07ec4456d75f63"
 [[files]]
 file = "kubejs/data/sbw/create_rns/deposit_spec/oil_site.json"
 hash = "791630fe3da2b6fe685464f441501c322bb8322092be26773f692c76e89a8648"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/any.json"
+hash = "2901a9351f7e158220449b0faee78a06ed97535503eaeef08c0841428cae748e"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/dungeon.json"
+hash = "f8b95fd3680accf1ee828c2563418d5d5780de8996e43ba1d6b86df6f538d205"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/farming.json"
+hash = "e6fc3f969ad0abee8594af05496839951342802500795e61704bcdca255559d3"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/fishing.json"
+hash = "4e6081082b540cda38318c72c890965296f6b4f6dc8236be5c072efc155e8ffb"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/flight.json"
+hash = "8953a1ec4a56c58cc3cbc3479208f00ded97f82f32f990c2c853a1e39c5ce6b6"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/guns.json"
+hash = "219b8d0cb362a3c094fe9dd252fc334544344020c7d370c98458941006e48727"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/magic.json"
+hash = "ce816843eee40477bb7aa4194087d488c34cc6a920171a8b7cd24550a137a967"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/photography.json"
+hash = "0ee8c8e37a7b0b83d9ba1aff863e36c0a4cecabc962f27fcc27d2a25175ad34b"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/travel.json"
+hash = "ff10f05faa0c0e05b83d8470c0cd0c80af4628cac19d27c2b4ee888818a01e9b"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/bundles/wildlife.json"
+hash = "be6314ee3e08238148bf1f6246d58ed74d1a574dd4306a21cdae2d6de018ca49"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/ancient_city.json"
+hash = "d37044d29731982aaadbebcc792d1a84924c6d3d5cabe29688c9dddc030724cf"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/bastion.json"
+hash = "9dd2403b0ea97957c00f57f8b57bcbe1e7d32a1934214a6e8cc5ab30f9e371bc"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/battleground.json"
+hash = "1072d62a8b1fd570f3b55ec7347c721d65bf8f7d1f1b7aecf0130d479f4c08c8"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/catacombs.json"
+hash = "0ec87345f29182dfe27de1a598b3da26acfd8ae8f0333f4d6c9f89624a031a6d"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/citadel.json"
+hash = "07b5ae56445fdcbaf16fa9d4202f6ae898568d2d94d9d7269394c697f3d739bf"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/desert_temple.json"
+hash = "3266e0e9e3265455ebccd284268d36717d6ef29e1baa68626b24d7875ddec9ca"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/dungeon_crawl.json"
+hash = "a1d3bc8fd28506a10caa2241cd6cc3b443e4ce42ce743c67702454d0103ddbac"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/end_city.json"
+hash = "4a6d0a3726c7f25ae6d47a3c5a03b29ce1f60a9850706f977f6b18a830b89fd6"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/evoker_fort.json"
+hash = "50cebcc7a15025eafe82f3930438dd793cb141185d4c7ae60eed4499d1ff2c45"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/galleon.json"
+hash = "a328ee686f35f5bb29ba6dc70b7c9085559c56bbf4effd00d4382ad30bdeddd3"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/ice_spider_den.json"
+hash = "e2675e3cfbbcff4b6d90d48009022ff79d93992dceccab35ec23070306eadede"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/icebreaker.json"
+hash = "299b2dd9d705724691811f8c89b77d8850e82a1dab902ab38c8349888fab66e3"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/jungle_temple.json"
+hash = "bf7c42988e3d29ab58dcc4fe21cf510eda4059a30184c34c94146652d3d8649e"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/mansion.json"
+hash = "2a8df07bd983f470c2d63954176e96d61a72258bf2bbf8bfc083748f2aa8aaac"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/mountain_tower.json"
+hash = "6e4833566a6adaa3417cda06b08fa5390a8906f2dfa0cb4ad675593f82630e89"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/nether_fortress.json"
+hash = "9b7d6ed3988bb03a645d7c1080d17e459bd10dacf39ceecd2af684c67d10b7c9"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/ocean_monument.json"
+hash = "a09ee833518c6c8abff88f5765b541edd5dde1cc8ab8068b0b288eb649105c97"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/pillager_outpost.json"
+hash = "7f5e6e037f8a866796b325a66c819e68a68a9e37881ba32a9fe96888d4bbc8b6"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/pyromancer_tower.json"
+hash = "835207fc7c1101d3b377bd2c5b183a219db985b8b76a439b29e4db2af2a7c915"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/sacred_relic_temple.json"
+hash = "1046ed7bc3d9edc0448ba93bec178b753d48d95a1c73ea5780129c15c5b34656"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/skeleton_dungeon.json"
+hash = "1ec8a68199867f2dfb47588f9f9314f0a44c61a1e90f313b971b5d295a0b1e2a"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/spider_dungeon.json"
+hash = "9f24ed7aeaa4a712fa99894a7ba0aef6ba6f6730b0882d5064e63cb9a48e5201"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/strange_outpost.json"
+hash = "86887fe396fdbb3babe0fba632a20695d3914805cfca10721e69c3e44ec6d969"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/stronghold.json"
+hash = "8ec512ea60f7c1a4b78285e21548ca7346d26d3ccbfdbc93d5b2ef89c06633f7"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/trial_chambers.json"
+hash = "1ecf251540a5461c9704ac332b89e5bd86bf2a598d17a0f7905e73930f4338d4"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/warped_outpost.json"
+hash = "affb4e4b310131f0a8d1e30e1a6449d9ed550ab5f1dc7e9853261483eb24f109"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/finds/zombie_dungeon.json"
+hash = "0f827aa2115363a527f59261298441fac61bb4a46f6ba73ac971f6e496409c77"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/ancient_temple.json"
+hash = "652e8b42ae644edc7fc7509cd4b29778840a901f4016d62d41e45623bea45059"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/buried_treasure.json"
+hash = "628e6d43103130dbcf36d1447cec3ba33ef50be12eaa4efaa9c02faf15c241c5"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/desert_well.json"
+hash = "97a2e567c75adcb78235b47557cd98b2099911e5dd775120d29f571a9f8aa574"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/engineer_tower.json"
+hash = "6fc8b558593c624f5566bfe1d59b6f88cc507a0f2aa1009f10719bdecbc4159b"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/farmer_outpost.json"
+hash = "8a9227b1e1cdaf011717211c7292f8a15768ae131a1884df7069e2da8b222f58"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/igloo.json"
+hash = "435def3530e694e93f0e4cf6c56ccc18d6114cdde757a0dbcb62a4ae7535db99"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/mineshaft.json"
+hash = "c663406d6cce3c82b99f67c90d4aaeb342a5cac3c6e5e38daea58492af571b05"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/ocean_ruin.json"
+hash = "a4b29957bde6effbb34dcbed5a98fd76d0aaab93267a393bbccf81290546e464"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/ribbit_village.json"
+hash = "2e4baa64f338a7a7cda8177613ef76fa10c17e282a778cdcfa327b9393dfed6e"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/ruined_portal.json"
+hash = "12b8f2ed59b40de7efb199f453c378097f2425ca7c5d2ef7b32e53f195c7340e"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/shipwreck.json"
+hash = "7cdefa437b01417255bbed7324f3a23e0714155332e6ca91c4454305e100f675"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/tavern.json"
+hash = "096a3003b8ddf05150c4ec452e4202a616bb86dbf119e1675c70896090483bad"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/village.json"
+hash = "c5fb3af15bbdb7007665303180b0c9e9337548dbf4c586ee84348b317abf12ab"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/homes/witch_hut.json"
+hash = "d7dce0028db77ba0b3fc2ff2689df036cb56f1a0abc9115e5d0eac89658edc25"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/angler.json"
+hash = "7c2d11ce7fbd72e88db215ff147e84d39bf53277172446e1db15d0d095260fa1"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/archer.json"
+hash = "dd186502b8b3997ab9fa88efedf73b2e4b31299af640904a10daeed7aa90952c"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/balloonist.json"
+hash = "004d0a86c3558103cb58a75fcdf87e48a5d63e1a4451237864b7daa6b418d196"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/explorer.json"
+hash = "7261220301160acdc30114ac5112b7f241e962088344dbd699fd2c8d787f555b"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/incendiary.json"
+hash = "fbfe3274b679a560a7c4d09ba7d840769a9422f49c38db3100fb5d4ea3fde93d"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/mage.json"
+hash = "14304a1b4a7aacd334833c60d4b16fd69fa2bc338d17b6eb6fe4574d876fe210"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/marksman.json"
+hash = "2c97162551290df56411965fb57501b6a6a1f3d41a20cbb531916dd43664a4bd"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/monster_cook.json"
+hash = "64b95050d2b0cd48797f073013a929a3767d086711b88b62a6c25ceb73b8b998"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/kits/portrait.json"
+hash = "d4546a46ee1cc01e6375baef351a11c506f48a824f6601b9aef1c1ec8cce85d9"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/supplies/deep.json"
+hash = "d27316a6e35866dec298a6d7e11e043663a3302ac4c177925b891dcbc81a116f"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/supplies/dungeon.json"
+hash = "fed7f60e395641505ceed679d753643bc45248b911697673ac3c50a109db0d41"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/supplies/magic.json"
+hash = "cdb7165ecf23792162fe5ea8c2ab6a0d38dc75e87924d10404643acd95f555ff"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/supplies/nether.json"
+hash = "ec1da2e639c9aa3916956073030442d9b7e4a525555d4d694730d7347ce6acca"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/airships.json"
+hash = "2e27dd4f0538567fa8c177368ddfa52eb12386461d5e1e610ec0e6dcb31bc297"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/backpacks.json"
+hash = "6f078d55e603466fba100eb10bafd8a134f5517c2c226718a15adcae781876f2"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/contraptions.json"
+hash = "61048b64d865a76c28c74db55423679d993b300b7f7d840f7e1919ae2d344cd4"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/currency.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/decoration.json"
+hash = "3bb39541503d836e2990040f8183dfaddfa96ee9b0057278bb253dc870facc36"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/explorer.json"
+hash = "dd57767957fd3f02c4b1f5628f814dff2488ee7e797da2ee1b5e698143ac339e"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/fishing.json"
+hash = "0022a56602b8a9d9c69ac6b4e4f20a24b1c3d285f0d39cc7d481cd623937bd51"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/horses.json"
+hash = "80df9ed3a7146551f7273c922d509e628796722c05757845c16c72299ca8b0db"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/kitchen.json"
+hash = "bdcbde683fcdfd98c405f3b17695624be8b485bf62c182c9ba8001a67c114b7d"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/light.json"
+hash = "a7708b76b66f8b81dd5a2c43303361c966d4f24701349d0f7e1b6d63f02480ac"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/magic.json"
+hash = "b6578958b6f133972eb594557fd68fbb1cd0a0aa6ee8cd3233ee88d39477a84c"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/military.json"
+hash = "7ccdf24cf50d0e717edcff679bad3b726eb5206db34e709c625476f691de1482"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/nether.json"
+hash = "5b521295314b51d93a81edb33edd02f38037a0059489a5322dd4c6be5da00a4d"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/photography.json"
+hash = "ea4c1c53881768df66d906c0c7fd7b2c8cd1a976b62534b42c546f38fc24fa17"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/quiet.json"
+hash = "ccecbd3e0853e3f1c7072af8b6cf12daa43754c0f1fe46001aaa9f5435f90999"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/seeds.json"
+hash = "a2cf0fb6f5e2b7df7578afdfea5d63acdda517cc0313eab3d41788bda890741e"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/wildlife.json"
+hash = "56435e558ff0cc1d14483e4067a2381f639960b72a23db1be7bf25f3ab00cbd6"
 
 [[files]]
 file = "kubejs/data/sbw/neoforge/biome_modifier/desert_camels.json"
@@ -643,7 +1007,7 @@ hash = "104f4126e14bb692bda7278e952352d5e14b7f3a7bb052d1a13864407f6a213d"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
-hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
+hash = "edfcb8ebb262f1ead10c3dc0855f2be6d28229e0fbe07e7cb118e561359176c7"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_deposits.js"
@@ -658,12 +1022,16 @@ file = "kubejs/server_scripts/sbw_food.js"
 hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_loot.js"
+hash = "e584849811a2aec80b2f9c7d12f06ff31605065eb61f8d09142993403f78f67e"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_wildlife.js"
 hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
-hash = "cfc27178e35adc100ae2d800a84a20060f8cdf37ed885da3746965889d615c34"
+hash = "ace52f93a2419b97a4347286e9d32bdae8893aacfb3669335ac86f68f0652eb9"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_deposits.js"

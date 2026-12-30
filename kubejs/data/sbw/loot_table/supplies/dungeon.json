@@ -1,0 +1,74 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/military",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/light",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/magic",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/explorer",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/contraptions",
+          "weight": 9
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/photography",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/seeds",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/fishing",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/backpacks",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/kitchen",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/wildlife",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/decoration",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/horses"
+        }
+      ]
+    }
+  ]
+}

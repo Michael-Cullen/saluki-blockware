@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "naturalist:capture_net",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "naturalist:whistle",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "friendsforlife:collar",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "friendsforlife:ocarina",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crittersandcompanions:silk_lead",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "friendsforlife:pet_roster"
+        }
+      ]
+    }
+  ]
+}
