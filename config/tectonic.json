@@ -2,10 +2,10 @@
   "biomes": {
     "temperature_multiplier": 1.0,
     "temperature_offset": 0.0,
-    "temperature_scale": 0.125,
+    "temperature_scale": 0.175,
     "vegetation_multiplier": 1.0,
     "vegetation_offset": 0.0,
-    "vegetation_scale": 0.125
+    "vegetation_scale": 0.175
   },
   "caves": {
     // Whether old caves/ravines should generate. Game restart required!
