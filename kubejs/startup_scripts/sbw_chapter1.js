@@ -32,9 +32,10 @@ StartupEvents.registry('block', event => {
 
   // The parts inside. Players can still click blocks through the gaps.
   frame('andesite_frame', 'Andesite Frame', 'wood')
-    .box(7.25, 2, 3.75, 8.75, 6.5, 5.25).box(6.5, 6.5, 3.5, 9.5, 9.5, 5.5)
-    .box(6.75, 6.75, 5.5, 9.25, 9.25, 13.5)
-    .box(3, 3, 7, 13, 13, 10)
+    .box(6.5, 2, 6.5, 9.5, 14, 9.5)
+    .box(2.4, 6.5, 2.4, 13.6, 9.5, 13.6)
+    .box(1.25, 6.875, 6.875, 14.75, 9.125, 9.125)
+    .box(6.875, 6.875, 1.25, 9.125, 9.125, 14.75)
   frame('copper_frame', 'Copper Frame', 'copper')
     .box(2.5, 3, 4, 13.5, 11, 12)
     .box(0.5, 6, 7, 15.5, 8, 9)
