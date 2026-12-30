@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/photography"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/magic"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/fishing"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/guns"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/farming"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/wildlife"
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:bundles/travel"
+        }
+      ]
+    }
+  ]
+}

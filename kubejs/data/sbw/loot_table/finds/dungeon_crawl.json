@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:lucky_scarf",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/marksman",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/explorer",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/mage",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

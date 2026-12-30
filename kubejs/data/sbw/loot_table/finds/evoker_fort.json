@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:superstitious_hat",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/mage",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "irons_spellbooks:magic_items/basic_curios",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}
