@@ -19,8 +19,10 @@ const LOOT = {
   // most at the first chest. Chests then hold no more food once it is reached.
   //   perChest: chests are topped up to this until the player has had `least`
   //   biggest:  most food in one chest
+  //   share:    instead of those two, each chest holds up to 1/share of what is left, rounded up.
+  //             A total of 40 comes as 5, 5, 4, 4, 3, 3, 2, 2, 2, 2 and then single items
   small: { least: 16, most: 32, perChest: 4, biggest: 5 },
-  large: { least: 32, most: 48, perChest: 4, biggest: 6 },
+  large: { least: 32, most: 48, share: 8 },
 
   // Chance that a village chest which lost food to that limit gets seeds instead.
   seeds: 0.4,
@@ -271,7 +273,9 @@ const limitFood = (context, bucket, village, memory) => {
     memory.putInt('total', limit.least + Math.floor(context.random.nextFloat() * (limit.most - limit.least + 1)))
   }
   const had = memory ? memory.getInt('food') : limit.least
-  const room = Math.min(limit.biggest, (memory ? memory.getInt('total') : limit.most) - had)
+  const left = (memory ? memory.getInt('total') : limit.most) - had
+  const room = limit.share ? Math.ceil(left / limit.share) : Math.min(limit.biggest, left)
+  const topUp = limit.share ? room : Math.min(limit.perChest, room)
   let kept = 0
   let lost = false
   const stacks = bucket.iterator()
@@ -288,8 +292,8 @@ const limitFood = (context, bucket, village, memory) => {
     stack.count = keep
     kept += keep
   }
-  if (had < limit.least && kept < limit.perChest) {
-    const extra = Math.min(limit.perChest, room) - kept
+  if (had < limit.least && kept < topUp) {
+    const extra = topUp - kept
     if (extra > 0) {
       bucket.addItem(Item.of(village.topUp || 'minecraft:bread', extra))
       kept += extra
