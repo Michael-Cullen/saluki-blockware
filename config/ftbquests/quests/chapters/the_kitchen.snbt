@@ -61,7 +61,7 @@
 			rotation: 0.0d
 			text_on_image: true
 			text_shadow: true
-			width: 4.8d
+			width: 7.161d
 			x: 0.0d
 			y: -0.3d
 		}
@@ -374,6 +374,18 @@
 			y: 30.0d
 		}
 		{
+			click_action: "open_quest:7F0A633C4E0E18FF"
+			height: 0.4d
+			id: "02E9730C747C0265"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.583d
+			x: 0.0d
+			y: 35.6d
+		}
+		{
 			dev: true
 			height: 1.2d
 			id: "1A3E217230176EA6"
@@ -403,7 +415,7 @@
 		}
 		{
 			dev: true
-			height: 0.9d
+			height: 0.6d
 			id: "0E733AA0C1312D50"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
@@ -417,7 +429,7 @@
 		}
 		{
 			dev: true
-			height: 1.2d
+			height: 1.5d
 			id: "51BDD26D14B08164"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
@@ -915,22 +927,6 @@
 			y: 2.5d
 		}
 		{
-			id: "1FDA7015C20A417C"
-			size: 0.75d
-			tasks: [
-				{
-					id: "76EFB4115BF8382D"
-					item: {
-						count: 1
-						id: "naturalist:cooked_duck"
-					}
-					type: "item"
-				}
-			]
-			x: -3.0d
-			y: 2.5d
-		}
-		{
 			id: "2A4D9978F7906222"
 			size: 0.75d
 			tasks: [
@@ -943,7 +939,7 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
+			x: -3.0d
 			y: 2.5d
 		}
 		{
@@ -959,8 +955,8 @@
 					type: "item"
 				}
 			]
-			x: -7.0d
-			y: 3.5d
+			x: -2.0d
+			y: 2.5d
 		}
 		{
 			id: "0C721E75D1A27556"
@@ -975,7 +971,7 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
+			x: -7.0d
 			y: 3.5d
 		}
 		{
@@ -991,7 +987,7 @@
 					type: "item"
 				}
 			]
-			x: -5.0d
+			x: -6.0d
 			y: 3.5d
 		}
 		{
@@ -1007,7 +1003,7 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
+			x: -5.0d
 			y: 3.5d
 		}
 		{
@@ -1023,7 +1019,7 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
+			x: -4.0d
 			y: 3.5d
 		}
 		{
@@ -1039,7 +1035,7 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
+			x: -3.0d
 			y: 3.5d
 		}
 		{
@@ -2544,7 +2540,6 @@
 				"216C41DFE88768FA"
 				"5D8EB03A1A15949B"
 				"744F96B691BDC691"
-				"1FDA7015C20A417C"
 				"2A4D9978F7906222"
 				"136268A72F515CB1"
 				"0C721E75D1A27556"
@@ -2674,7 +2669,6 @@
 				"216C41DFE88768FA"
 				"5D8EB03A1A15949B"
 				"744F96B691BDC691"
-				"1FDA7015C20A417C"
 				"2A4D9978F7906222"
 				"136268A72F515CB1"
 				"0C721E75D1A27556"
