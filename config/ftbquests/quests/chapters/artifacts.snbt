@@ -94,8 +94,8 @@
 			rotation: 0.0d
 			text_on_image: true
 			text_shadow: true
-			width: 4.28d
-			x: 1.64d
+			width: 1.58d
+			x: 0.29d
 			y: 2.75d
 		}
 		{
@@ -105,9 +105,9 @@
 			rotation: 0.0d
 			text_on_image: true
 			text_shadow: true
-			width: 7.68d
-			x: 3.34d
-			y: 5.75d
+			width: 6.95d
+			x: 2.975d
+			y: 7.75d
 		}
 		{
 			height: 0.3d
@@ -116,9 +116,9 @@
 			rotation: 0.0d
 			text_on_image: true
 			text_shadow: true
-			width: 5.82d
-			x: 2.41d
-			y: 7.75d
+			width: 8.03d
+			x: 3.515d
+			y: 5.75d
 		}
 		{
 			height: 0.35d
@@ -129,7 +129,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: 0.5d
-			y: 11.0d
+			y: 10.0d
 		}
 		{
 			height: 0.35d
@@ -140,7 +140,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: 3.0d
-			y: 11.0d
+			y: 10.0d
 		}
 		{
 			height: 0.35d
@@ -151,7 +151,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: 5.5d
-			y: 11.0d
+			y: 10.0d
 		}
 		{
 			height: 0.35d
@@ -162,7 +162,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: 8.0d
-			y: 11.0d
+			y: 10.0d
 		}
 		{
 			height: 0.35d
@@ -173,7 +173,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: 10.5d
-			y: 11.0d
+			y: 10.0d
 		}
 		{
 			height: 0.35d
@@ -184,7 +184,7 @@
 			text_shadow: true
 			width: 2.0d
 			x: 12.5d
-			y: 11.0d
+			y: 10.0d
 		}
 		{
 			height: 0.3d
@@ -193,9 +193,20 @@
 			rotation: 0.0d
 			text_on_image: true
 			text_shadow: true
-			width: 5.25d
-			x: 2.125d
-			y: 11.75d
+			width: 4.8d
+			x: 1.9d
+			y: 10.75d
+		}
+		{
+			height: 0.3d
+			id: "5B1E07C4D2A93F68"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 8.74d
+			x: 3.87d
+			y: 13.75d
 		}
 		{
 			height: 0.3d
@@ -204,9 +215,9 @@
 			rotation: 0.0d
 			text_on_image: true
 			text_shadow: true
-			width: 5.15d
-			x: 2.075d
-			y: 13.75d
+			width: 7.49d
+			x: 3.245d
+			y: 16.75d
 		}
 		{
 			height: 0.3d
@@ -215,9 +226,9 @@
 			rotation: 0.0d
 			text_on_image: true
 			text_shadow: true
-			width: 1.92d
-			x: 0.46d
-			y: 15.75d
+			width: 1.94d
+			x: 0.47d
+			y: 18.75d
 		}
 		{
 			height: 0.3d
@@ -226,9 +237,9 @@
 			rotation: 0.0d
 			text_on_image: true
 			text_shadow: true
-			width: 1.38d
-			x: 0.19d
-			y: 18.75d
+			width: 1.4d
+			x: 0.2d
+			y: 21.75d
 		}
 		{
 			dev: true
@@ -260,34 +271,6 @@
 		}
 		{
 			dev: true
-			height: 1.2d
-			id: "6F1A4079B217BD5A"
-			image: "sbw:textures/gui/blank.png"
-			rotation: 0.0d
-			text_h_align: "start"
-			text_on_image: true
-			text_shadow: true
-			text_v_align: "start"
-			width: 6.0d
-			x: 17.5d
-			y: 6.6d
-		}
-		{
-			dev: true
-			height: 1.2d
-			id: "17E7229BE2ADAFDC"
-			image: "sbw:textures/gui/blank.png"
-			rotation: 0.0d
-			text_h_align: "start"
-			text_on_image: true
-			text_shadow: true
-			text_v_align: "start"
-			width: 6.0d
-			x: 17.5d
-			y: 17.6d
-		}
-		{
-			dev: true
 			height: 1.5d
 			id: "4E2707908E4EDAB6"
 			image: "sbw:textures/gui/blank.png"
@@ -298,7 +281,7 @@
 			text_v_align: "start"
 			width: 6.0d
 			x: 17.5d
-			y: 10.75d
+			y: 6.6d
 		}
 		{
 			dev: true
@@ -312,7 +295,7 @@
 			text_v_align: "start"
 			width: 6.0d
 			x: 17.5d
-			y: 14.45d
+			y: 10.1d
 		}
 	]
 	order_index: 0
@@ -365,7 +348,7 @@
 				}
 			]
 			x: 0.0d
-			y: 3.5d
+			y: 17.5d
 		}
 		{
 			id: "6A1A6729676D2892"
@@ -380,7 +363,7 @@
 				}
 			]
 			x: 1.0d
-			y: 3.5d
+			y: 4.5d
 		}
 		{
 			id: "3C4E80136D646B3A"
@@ -395,7 +378,7 @@
 				}
 			]
 			x: 0.0d
-			y: 4.5d
+			y: 8.5d
 		}
 		{
 			id: "5D139B75C366DE47"
@@ -409,8 +392,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 3.5d
+			x: 3.5d
+			y: 11.5d
 		}
 		{
 			id: "43201EAC3F45328D"
@@ -425,7 +408,7 @@
 				}
 			]
 			x: 5.0d
-			y: 3.5d
+			y: 6.5d
 		}
 		{
 			id: "47F6A88CF6F73702"
@@ -440,7 +423,7 @@
 				}
 			]
 			x: 6.0d
-			y: 3.5d
+			y: 22.5d
 		}
 		{
 			id: "3ED93042CDE3783F"
@@ -455,7 +438,7 @@
 				}
 			]
 			x: 7.5d
-			y: 3.5d
+			y: 6.5d
 		}
 		{
 			id: "29EF48CCA4278967"
@@ -469,8 +452,8 @@
 					type: "item"
 				}
 			]
-			x: 8.5d
-			y: 3.5d
+			x: 7.5d
+			y: 14.5d
 		}
 		{
 			id: "3153C3AA16B908ED"
@@ -485,7 +468,7 @@
 				}
 			]
 			x: 7.5d
-			y: 4.5d
+			y: 17.5d
 		}
 		{
 			id: "75C1244BFF986729"
@@ -500,7 +483,7 @@
 				}
 			]
 			x: 8.5d
-			y: 4.5d
+			y: 19.5d
 		}
 		{
 			id: "6514990C5326B2AB"
@@ -515,7 +498,7 @@
 				}
 			]
 			x: 10.0d
-			y: 3.5d
+			y: 19.5d
 		}
 		{
 			id: "298382303CD508D4"
@@ -530,22 +513,7 @@
 				}
 			]
 			x: 11.0d
-			y: 3.5d
-		}
-		{
-			id: "4C70727E6C9D7559"
-			tasks: [
-				{
-					id: "53FADD1EC007A059"
-					item: {
-						count: 1
-						id: "artifacts:snorkel"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 6.5d
+			y: 8.5d
 		}
 		{
 			id: "1525E5640945087B"
@@ -560,7 +528,7 @@
 				}
 			]
 			x: 5.0d
-			y: 6.5d
+			y: 11.5d
 		}
 		{
 			id: "060F330D149B9323"
@@ -574,7 +542,7 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
+			x: 8.5d
 			y: 6.5d
 		}
 		{
@@ -590,7 +558,7 @@
 				}
 			]
 			x: 8.5d
-			y: 6.5d
+			y: 14.5d
 		}
 		{
 			id: "25C8AEDB6EB8803B"
@@ -605,7 +573,7 @@
 				}
 			]
 			x: 10.0d
-			y: 6.5d
+			y: 8.5d
 		}
 		{
 			id: "257BAC958C0012A7"
@@ -620,7 +588,7 @@
 				}
 			]
 			x: 11.0d
-			y: 6.5d
+			y: 11.5d
 		}
 		{
 			id: "1ABFDC04D24512A9"
@@ -650,7 +618,7 @@
 				}
 			]
 			x: 0.0d
-			y: 8.5d
+			y: 3.5d
 		}
 		{
 			id: "31E3CA2CEDDDC7DD"
@@ -664,8 +632,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 8.5d
+			x: 0.0d
+			y: 4.5d
 		}
 		{
 			id: "59D8673DE22048EF"
@@ -680,22 +648,7 @@
 				}
 			]
 			x: 2.5d
-			y: 8.5d
-		}
-		{
-			id: "77B642EF1A00F49F"
-			tasks: [
-				{
-					id: "396E715726CC55BB"
-					item: {
-						count: 1
-						id: "artifacts:charm_of_sinking"
-					}
-					type: "item"
-				}
-			]
-			x: 3.5d
-			y: 8.5d
+			y: 15.5d
 		}
 		{
 			id: "24D513957DDA6C83"
@@ -710,7 +663,7 @@
 				}
 			]
 			x: 2.5d
-			y: 9.5d
+			y: 11.5d
 		}
 		{
 			id: "74287EB353218AA7"
@@ -725,22 +678,7 @@
 				}
 			]
 			x: 3.5d
-			y: 9.5d
-		}
-		{
-			id: "2DC73AB0E96EB855"
-			tasks: [
-				{
-					id: "3BEE4F8C5FE57A74"
-					item: {
-						count: 1
-						id: "artifacts:universal_attractor"
-					}
-					type: "item"
-				}
-			]
-			x: 5.0d
-			y: 8.5d
+			y: 14.5d
 		}
 		{
 			id: "1EE626FAEFF31AB9"
@@ -754,8 +692,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 8.5d
+			x: 11.0d
+			y: 6.5d
 		}
 		{
 			id: "26759A9D235BA2CD"
@@ -769,8 +707,8 @@
 					type: "item"
 				}
 			]
-			x: 11.0d
-			y: 8.5d
+			x: 10.0d
+			y: 14.5d
 		}
 		{
 			id: "32AF3B45A8F67E40"
@@ -785,7 +723,7 @@
 				}
 			]
 			x: 10.0d
-			y: 9.5d
+			y: 6.5d
 		}
 		{
 			id: "67044C9F6758677B"
@@ -799,8 +737,8 @@
 					type: "item"
 				}
 			]
-			x: 11.0d
-			y: 9.5d
+			x: 10.0d
+			y: 11.5d
 		}
 		{
 			id: "3EAC639338782876"
@@ -830,22 +768,7 @@
 				}
 			]
 			x: 2.5d
-			y: 12.5d
-		}
-		{
-			id: "5ECA82E5DE6A668D"
-			tasks: [
-				{
-					id: "17B6680264A7C875"
-					item: {
-						count: 1
-						id: "artifacts:scarf_of_invisibility"
-					}
-					type: "item"
-				}
-			]
-			x: 3.5d
-			y: 12.5d
+			y: 14.5d
 		}
 		{
 			id: "767F8C83BA7A233A"
@@ -860,7 +783,7 @@
 				}
 			]
 			x: 5.0d
-			y: 12.5d
+			y: 19.5d
 		}
 		{
 			id: "3542A560441BBE8D"
@@ -874,8 +797,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 12.5d
+			x: 5.0d
+			y: 22.5d
 		}
 		{
 			id: "50F676664902B6AB"
@@ -889,8 +812,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 12.5d
+			x: 8.5d
+			y: 20.5d
 		}
 		{
 			id: "0434DB1A5912A371"
@@ -904,8 +827,8 @@
 					type: "item"
 				}
 			]
-			x: 8.5d
-			y: 12.5d
+			x: 7.5d
+			y: 11.5d
 		}
 		{
 			id: "6C93C2D7F3BFA5EC"
@@ -935,7 +858,7 @@
 				}
 			]
 			x: 0.0d
-			y: 14.5d
+			y: 11.5d
 		}
 		{
 			id: "6F42E2F220BA5EF9"
@@ -949,8 +872,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: 14.5d
+			x: 3.5d
+			y: 15.5d
 		}
 		{
 			id: "24325CC53FA7133E"
@@ -980,7 +903,7 @@
 				}
 			]
 			x: 7.5d
-			y: 14.5d
+			y: 19.5d
 		}
 		{
 			id: "40D27F247B1632BD"
@@ -994,8 +917,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 16.5d
+			x: 1.0d
+			y: 3.5d
 		}
 		{
 			id: "6C7E0564963ED166"
@@ -1010,7 +933,7 @@
 				}
 			]
 			x: 2.5d
-			y: 16.5d
+			y: 17.5d
 		}
 		{
 			id: "5C48306CC43FFA6A"
@@ -1025,37 +948,7 @@
 				}
 			]
 			x: 7.5d
-			y: 16.5d
-		}
-		{
-			id: "0E8DEF2409EC99B4"
-			tasks: [
-				{
-					id: "0BE6FEBAEE362615"
-					item: {
-						count: 1
-						id: "artifacts:everlasting_beef"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 16.5d
-		}
-		{
-			id: "134EBC255DB8E958"
-			tasks: [
-				{
-					id: "129D30C942EC5ADA"
-					item: {
-						count: 1
-						id: "artifacts:eternal_steak"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 17.5d
+			y: 20.5d
 		}
 		{
 			id: "0340079B0B5B4E7A"
@@ -1069,8 +962,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: 19.5d
+			x: 6.0d
+			y: 14.5d
 		}
 		{
 			dependencies: [
@@ -1086,7 +979,6 @@
 				"75C1244BFF986729"
 				"6514990C5326B2AB"
 				"298382303CD508D4"
-				"4C70727E6C9D7559"
 				"1525E5640945087B"
 				"060F330D149B9323"
 				"7938305009646865"
@@ -1096,17 +988,14 @@
 				"7E179192246351BD"
 				"31E3CA2CEDDDC7DD"
 				"59D8673DE22048EF"
-				"77B642EF1A00F49F"
 				"24D513957DDA6C83"
 				"74287EB353218AA7"
-				"2DC73AB0E96EB855"
 				"1EE626FAEFF31AB9"
 				"26759A9D235BA2CD"
 				"32AF3B45A8F67E40"
 				"67044C9F6758677B"
 				"3EAC639338782876"
 				"6FFDB555F5638888"
-				"5ECA82E5DE6A668D"
 				"767F8C83BA7A233A"
 				"3542A560441BBE8D"
 				"50F676664902B6AB"
@@ -1119,8 +1008,6 @@
 				"40D27F247B1632BD"
 				"6C7E0564963ED166"
 				"5C48306CC43FFA6A"
-				"0E8DEF2409EC99B4"
-				"134EBC255DB8E958"
 				"0340079B0B5B4E7A"
 			]
 			hide_dependency_lines: true
@@ -1138,7 +1025,7 @@
 				}
 			]
 			x: 6.0d
-			y: 21.5d
+			y: 24.5d
 		}
 	]
 }
