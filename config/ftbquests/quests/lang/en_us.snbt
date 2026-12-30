@@ -826,6 +826,8 @@
 		"Press J to open it. Every animal you've found has a page, with the places it lives and what it drops. The rest are blank shapes."
 		""
 		"You fill it in by looking, not hunting. Use a spyglass, or take a photo by hand. Horse breeds are in Out and About, and anything you catch with a rod is in Fishing."
+		""
+		"Your first animal earns you an Instant Camera."
 	]
 	quest.0CFE85D6AFB32F87.title: "Your Field Guide"
 	quest.0D2BF3EE46F1FA87.quest_desc: [
@@ -1975,6 +1977,8 @@
 	quest.497FFD5845F8993E.quest_desc: ["Eats for you when you get hungry, using food from the backpack. Set the filter first, or your best meals will go the same way as the bread."]
 	quest.498904DA83AEF832.title: "Morgan"
 	quest.499982D01804B389.quest_desc: [
+		"The step up from the Instant Camera. You develop the photos yourself, and you can change the lens, flash and filter."
+		""
 		"Right-click it with film to load it. Then right-click to look through, and right-click again to take the picture. Sneak and right-click to change the film, lens, flash or filter."
 		""
 		"Every animal in the shot goes straight into your Field Guide, blurry or not. You have to be holding the camera, so a stand doesn't count."
@@ -2134,7 +2138,7 @@
 	quest.54CB278ACBB57ABD.quest_desc: [
 		"No film, no developing and no Lightroom. Right-click it with slides to load up to twelve, and each photo comes straight out."
 		""
-		"Here are three slides to start you off. It needs glowstone, so most people get one after their first Nether trip."
+		"Your Field Guide gives you one for your first animal. Here are three slides to go with it. Craft more from paper, bone meal and black dye, or look for them in towers and lighthouses."
 	]
 	quest.54F1C6D3227F72D8.quest_desc: [
 		"Hoglins drop loin, striders drop slices, and ghasts drop Ghasta if you can reach it. A knife gets more from all of them, and Strider Eggs only turn up with one."
