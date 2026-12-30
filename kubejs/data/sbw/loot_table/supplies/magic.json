@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/magic",
+          "weight": 58
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/light",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/photography",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/decoration",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/explorer",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/seeds",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/military",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

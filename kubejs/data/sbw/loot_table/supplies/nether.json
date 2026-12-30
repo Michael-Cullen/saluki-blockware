@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/military",
+          "weight": 38
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/nether",
+          "weight": 24
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/magic",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/light",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/explorer",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/photography",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/kitchen",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/backpacks",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

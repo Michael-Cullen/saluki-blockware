@@ -319,6 +319,17 @@
 				id: "minecraft:writable_book"
 			}
 			id: "0CFE85D6AFB32F87"
+			rewards: [
+				{
+					count: 1
+					id: "5C1E7A93D04B6F28"
+					item: {
+						count: 1
+						id: "exposure_polaroid:instant_camera"
+					}
+					type: "item"
+				}
+			]
 			shape: "circle"
 			size: 1.0d
 			tasks: [

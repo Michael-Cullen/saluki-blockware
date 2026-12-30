@@ -111,7 +111,7 @@
 	image.0D3D1427508790EC.title: "Lift"
 	image.0D3F412F2A039C44.title: "Plates and Salads"
 	image.0D57799808CF4451.title: "&7Arithmetic"
-	image.0D78259F618F1D9B.title: "Mineshafts and dungeons"
+	image.0D78259F618F1D9B.title: "Villages"
 	image.0E01D4264AC006AA.title: "&7[ How it works ]\nFeed the computer scanned samples of many\ndifferent things."
 	image.0E656AE5C4E1C2D4.title: "&7This page used to be half hand-\ncrafting. That's in Chapter 1 now.\nThis is for looking things up while\nyou build, and gates nothing."
 	image.0E6C0762AD34EB18.title: "Locomotive"
@@ -151,8 +151,7 @@
 	image.166ED17FA2EE1263.title: "&7Fan and millstone need Create power, so they\ncome later. No line to the Create chapters yet.\nDecision: should they have one?"
 	image.16880AC46F97F1E4.title: "&7[ The Moon ]\nThe end of the main line,\nand the last quest in the\nbook."
 	image.17CAD0D08318CF47.title: "Basic materials"
-	image.17E7229BE2ADAFDC.title: "&7Needs the Artifacts mod, which is\nnot in the playtest pack yet.\nNothing here can be finished until\nit is added."
-	image.1822EC93BA676E47.title: "Shipwrecks, ocean ruins and buried treasure"
+	image.1822EC93BA676E47.title: "Ships, ocean ruins and buried treasure"
 	image.183E837A4E2A8EDA.title: "&7[ Risk ]\nGoing past the speed limit may\nbreak Create's balance. Playtest\nit before gating much behind it."
 	image.185EB8EB3799E211.title: "&7[ A meteorite ]\nThe compass from chapter\n1 finds one. Its certus\nblocks are the free start.\nNo budding certus, so\nmore has to be made."
 	image.18E96A097193188E.title: "Snow and Mountains"
@@ -209,7 +208,7 @@
 	image.275C3F7EBD780228.title: "&7[ 6 Molten steel ] >\nIron, flux, coke dust and\nhot air. Pipe it straight to\nthe spout."
 	image.2760FF8EB836F35D.title: "Found while exploring"
 	image.28EE75F6A6D431F5.title: "&7No rewards anywhere on this page.\nDecision: does the house menu\ndeserve a trophy? Sixty is a guess."
-	image.290AE72E0EAC6A30.title: "&7It is all luck: most places give a\ncertain artifact only 2 to 10 times\nin 100 chests. That is why nothing\nelse in the book asks for one."
+	image.290AE72E0EAC6A30.title: "&7Easy places have a small chance in\neach chest. Hard places give each\nplayer one good find for sure, and\nabout half the time it is the artifact."
 	image.29166C1255CE55FA.title: "&7No rewards. The finished\nroom is the reward."
 	image.296E83560283CF62.title: "&7The horse medkit has no quest. It\nneeds a Regeneration potion, so it\ncomes much later than everything\nbeside it."
 	image.2975FB4510081C0A.title: "Necklace"
@@ -232,7 +231,7 @@
 	image.2CF56016199727AB.title: "Fluix"
 	image.2D5C3EB121632D6A.title: "Very rare"
 	image.2D932BA86ABD5655.title: "&7Columns are schools.\nRows are equipment slots.\nBlanks are real: the mod has no\nstaff or book for that school.\nNot in the grid: general books,\nboss prizes and the ninth school."
-	image.2E036663B93CA397.title: "Strongholds and ancient cities"
+	image.2E036663B93CA397.title: "Strongholds, catacombs and ancient cities"
 	image.2E0F065BDD93F5CC.title: "Plates and Salads"
 	image.2E2133496EAD46C8.title: "&7Two ideas for the hard part"
 	image.2E31C076AFB8A446.title: "Fields and Farms"
@@ -245,7 +244,7 @@
 	image.2F5A6F6E5B59B1AC.title: "Light a Room"
 	image.2F5F18F52464F9BF.title: "Trade, later"
 	image.2FB85CA4FA343AF3.title: "Locomotive"
-	image.3015523AD4B968A2.title: "Pillager outposts and mansions"
+	image.3015523AD4B968A2.title: "Towers, forts and outposts"
 	image.3067F1190CCE65E1.title: "Focus"
 	image.310A84D340BE7F00.title: "Three or more"
 	image.3172C0DEAD5451B0.title: "Jungle"
@@ -267,7 +266,7 @@
 	image.34BFC85E5C20CD2B.title: "Brass: still to come"
 	image.34DAE1327AAA50E8.title: "The House Menu"
 	image.353FC6C9CEE3C362.title: "&7The chip line"
-	image.3576F9EB9A81B025.title: "&7Left out: only the Mimic Spawn Egg,\nwhich is creative only. All 48\nartifacts are here."
+	image.3576F9EB9A81B025.title: "&7Left out: the Mimic Spawn Egg, which\nis creative only, and six artifacts\nthis pack doesn't have. The other 42\nare all here."
 	image.3596434AF7AB3E4F.title: "Make It Happen"
 	image.35C6B585625BDB54.title: "Bread and Toast"
 	image.35FD2F2B62A5682F.title: "&7[ 8 Brass Frame ]\nMilestone. Opens arms,\nsequenced gearshifts,\nspeed controllers, brass\nfunnels and tunnels, the\ntrade station and\nEnchantment Industry."
@@ -323,7 +322,7 @@
 	image.429A5F3E59CC5B10.title: "&7The mod's own guide book needs\nPatchouli, which isn't installed.\nThis page has to teach it all."
 	image.42C114D09AF115A7.title: "&7[ Coolant ]\nWhich fluid cools the\nmechanism. It has to be\nrenewable."
 	image.42CBBC13BD900D10.title: "Learn to Fish"
-	image.42EACB728F75F29F.title: "&7Across is where you wear it. Down is\nwhere you have the best odds of\nfinding it, easiest trips first. The\ncampsites can give any of them, so\nnobody is stuck on one place."
+	image.42EACB728F75F29F.title: "&7Across is where you wear it. Down is\nwhere you find it, easiest trips first.\nMost turn up in one kind of place only.\nCampsites and mimics give the easy\nones again."
 	image.4364B73EBE84C715.title: "Off the Fire"
 	image.437AFACE764E884C.title: "&7[ Branches ]\nNone planned. An Ender\nmechanism has been\nmentioned."
 	image.4389E02C44E1EE76.title: "Steel: still to come"
@@ -374,7 +373,7 @@
 	image.4FF0FA53C5814892.title: "Strong Drinks"
 	image.4FFC77D2C7538D97.title: "&7To test: every dish has a recipe, but\nnobody has cooked these by hand yet."
 	image.502D03E6A0D5BEE1.title: "&7Balloon first: it hovers while\nyou think. Planes and\nhelicopters punish mistakes."
-	image.50468B6A0B46C313.title: "Temples, igloos and ruined portals"
+	image.50468B6A0B46C313.title: "Igloos, witch huts, wells and ruined portals"
 	image.50AC9BDDE54A32D4.title: "Sweets"
 	image.50AFA1B850D7F9D8.title: "&7What the page would hold"
 	image.50D30B8090CE7A53.title: "&7Left out: Fairy Dust, Heavy\nBolt and Infinity. The mod has\nnames for them, but no items."
@@ -426,6 +425,7 @@
 	image.5A52A93F6C2692D7.title: "&7Naturalist's duck no longer spawns, so\nthe one Duck here is Untitled Duck's.\nAny animal whose name is used by two\nmods has its mod in brackets. For\nCatfish, Piranha and Jellyfish, the\nother one is in Fishing."
 	image.5AD4DDE4BB9C00AB.title: "&7The last quest asked for alloy, which\nChapter 1 teaches. It's a shopping list\nnow. Its two shafts are gone, because\nyou can't make shafts before alloy."
 	image.5B1019526C0A78B8.title: "Plates and Salads"
+	image.5B1E07C4D2A93F68.title: "Mineshafts, dungeons, temples and trial chambers"
 	image.5B5E56BF2EE60AA7.title: "Wildlife and\nPhotography"
 	image.5C27C937C78A8F5B.title: "Nature"
 	image.5C2F0EFCC6C67362.title: "&7To decide: is Guns fine this early? Is the last tier\nstill called Computation? The map uses it for now."
@@ -496,7 +496,6 @@
 	image.6E35733998A22E32.title: "&7Polymer"
 	image.6E3D460221FDBBBA.title: "&7[ Acid ] >\nSulfur, nitrate dust and\nwater, in the vat from the\nsteel tier."
 	image.6EC906A2A03140D8.title: "The End Kitchen"
-	image.6F1A4079B217BD5A.title: "&7The mod says villages have\nartifacts. Ours do not, because the\nreplacement villages use their own\nchests, so no row mentions them."
 	image.6F578AA4EB9816EB.title: "Plates and Salads"
 	image.702A062EA898134F.title: "Everything a Frame Can Become"
 	image.7040E6F899D3FAEC.title: "Feasts"
@@ -653,6 +652,7 @@
 	]
 	quest.030DE11A9586E849.title: "No Balloon Needed"
 	quest.03169B91F686D8E2.title: "Mole"
+	quest.0340079B0B5B4E7A.quest_subtitle: "Vaults in trial chambers"
 	quest.035C7C07E00C0DD0.quest_desc: [
 		"Nervous? Once the craft is assembled, and before you add any heat, put a Rope Connector on the ground and another on the deck. Click one and then the other with a Rope Coupling."
 		""
@@ -687,6 +687,7 @@
 		"This quest wants the oak one, but every wood has its own."
 	]
 	quest.041CCADE1735B4F7.title: "Way Sign"
+	quest.0434DB1A5912A371.quest_subtitle: "Mineshafts, or the top of an engineer tower"
 	quest.049125A6B05915C9.title: "Blobfish"
 	quest.04A116056712D1A9.quest_desc: [
 		"Poison, roots and thick skin. It wears things down while you stay out of reach, and Oakskin helps when you can't."
@@ -701,6 +702,7 @@
 		"Put a Redstone Lamp right beside it and you have a light that only comes on in bad weather. An inverted lamp does the opposite and goes out."
 	]
 	quest.050043307F7305FE.title: "Lights for a Storm"
+	quest.060F330D149B9323.quest_subtitle: "Ruined portals"
 	quest.0649B02149325EEC.quest_desc: [
 		"Place several side by side and send a redstone pulse to one. It lights up and the others in the group go out."
 		""
@@ -824,6 +826,8 @@
 		"Press J to open it. Every animal you've found has a page, with the places it lives and what it drops. The rest are blank shapes."
 		""
 		"You fill it in by looking, not hunting. Use a spyglass, or take a photo by hand. Horse breeds are in Out and About, and anything you catch with a rod is in Fishing."
+		""
+		"Your first animal earns you an Instant Camera."
 	]
 	quest.0CFE85D6AFB32F87.title: "Your Field Guide"
 	quest.0D2BF3EE46F1FA87.quest_desc: [
@@ -1225,6 +1229,7 @@
 		""
 		"Despite what you'd expect, it wants light. Put it under open sky or right beside a lamp, because it won't print if the space above it is dim."
 	]
+	quest.1525E5640945087B.quest_subtitle: "Mountain towers"
 	quest.1571DD8D46FFFC20.quest_desc: ["An anvil that never says Too Expensive. It joins two enchanted items, applies a template, or lifts one enchantment off cleanly so you can use it elsewhere."]
 	quest.157BE2887362B857.title: "Piranha (Naturalist)"
 	quest.15D74A75A7C723B7.title: "Butterfly"
@@ -1305,6 +1310,7 @@
 		"Nourishment stops you getting hungry while it lasts, though healing still uses up food. A bowl of Mushroom Stew gives a shorter spell of it."
 	]
 	quest.1A6ECACC92688E22.title: "A Proper Dinner"
+	quest.1ABFDC04D24512A9.quest_subtitle: "Suspicious sand in desert wells"
 	quest.1AE9326C9E8D4A43.title: "Arabian"
 	quest.1B1330AA89B7D570.quest_desc: [
 		"For cooking on the move. Stand by a lit campfire with the skillet in one hand and raw food in the other, then hold right-click."
@@ -1348,6 +1354,7 @@
 		""
 		"Unripe plants are left alone. One frame cuts into two, and a wider row covers more ground per trip."
 	]
+	quest.1EE626FAEFF31AB9.quest_subtitle: "Witch huts"
 	quest.1F25FB92376F4104.quest_desc: ["Walks on the lava seas in the Nether."]
 	quest.1F25FB92376F4104.title: "Strider"
 	quest.1FD3068477BAC0DA.quest_desc: [
@@ -1444,13 +1451,16 @@
 		"If you die, a grave keeps your things where you fell and the map marks the spot."
 	]
 	quest.2420D15C6777698A.title: "Mark the Map"
+	quest.24325CC53FA7133E.quest_subtitle: "The pharaoh's hidden chest in a desert temple"
 	quest.24C47189F510388F.title: "Jumping Spider"
+	quest.24D513957DDA6C83.quest_subtitle: "Pyromancer towers"
 	quest.2550CAA2E8578ABE.quest_desc: [
 		"Place one against the side of a block and it hangs from its own bracket."
 		""
 		"A row of them at head height lights a corridor without a torch in sight."
 	]
 	quest.2550CAA2E8578ABE.title: "Lanterns on the Wall"
+	quest.257BAC958C0012A7.quest_subtitle: "Pillager outposts"
 	quest.258CA7C5133EC609.quest_desc: [
 		"Tricks, summons and tools. Shield is a wall you can put anywhere, and Spectral Hammer digs out stone by the cube."
 		""
@@ -1458,8 +1468,10 @@
 	]
 	quest.258CA7C5133EC609.title: "Evocation"
 	quest.25C36E63A5004962.title: "Goat"
+	quest.25C8AEDB6EB8803B.quest_subtitle: "Treasure chests in shipwrecks"
 	quest.26350F965FD888F9.quest_desc: ["Old things you wear for a small, permanent advantage. They come from chests and mimics underground, so you'll meet one sooner or later."]
 	quest.26350F965FD888F9.title: "Artifacts"
+	quest.26759A9D235BA2CD.quest_subtitle: "The treasure in a jungle temple"
 	quest.269765FBF1FB34C5.quest_desc: ["Fit a bayonet, hold right click and run at someone. The gun doesn't need to be loaded, which is the beauty of it."]
 	quest.269765FBF1FB34C5.title: "Out of Ideas"
 	quest.270F79D1E6AC6C03.quest_desc: [
@@ -1504,12 +1516,14 @@
 		"Keep it under 96 RPM. It loses its place when it's rushed."
 	]
 	quest.2944E1A68049B9D1.title: "It Won't Turn"
+	quest.298382303CD508D4.quest_subtitle: "Warm ocean ruins, in chests and suspicious sand"
 	quest.29A096F226D268A1.quest_desc: [
 		"Rock Cutting Wheels chew through a whole area at once. Put some on a Borehead Bearing with a chest attached, and it mines as it goes."
 		""
 		"It turns at a quarter of the speed you give it, and stops when the chest is full. Funnel the rocks out through the bearing."
 	]
 	quest.29A096F226D268A1.title: "A Drill You Can Ride"
+	quest.29EF48CCA4278967.quest_subtitle: "Mineshafts"
 	quest.29FB6F0A8F978B59.title: "Ocelot"
 	quest.2A70B64454F0C599.quest_desc: [
 		"Sixty different dishes. Most people live on three."
@@ -1602,6 +1616,7 @@
 		"Try a Sconce Lever for a hidden door. It passes for an ordinary torch, but works as a lever."
 	]
 	quest.31510A56CF3AE20F.title: "Komodo Dragon"
+	quest.3153C3AA16B908ED.quest_subtitle: "Treasure in strongholds"
 	quest.318B4683FAFA2528.quest_desc: [
 		"Shows one real item on a thin shelf. Right-click with something to put it there."
 		""
@@ -1612,6 +1627,7 @@
 		""
 		"It won't break obsidian or anything else that can't be moved."
 	]
+	quest.31E3CA2CEDDDC7DD.quest_subtitle: "Fishing chests in ribbit villages"
 	quest.320DDA0D4CE24819.quest_desc: [
 		"Neptune's Bounty and the usual fishing treasure only bite in open water. A one-block pond gives fish and junk forever, and never tells you why."
 		""
@@ -1631,6 +1647,7 @@
 	]
 	quest.3238873480D2AC96.title: "Take the Boat"
 	quest.324EB942C612C84B.title: "Turtle"
+	quest.32AF3B45A8F67E40.quest_subtitle: "The chest under an igloo"
 	quest.32FD89136FED39B2.quest_desc: ["Lives only in mushroom fields, which are usually islands far out to sea."]
 	quest.32FD89136FED39B2.title: "Mooshroom"
 	quest.333569FFD58DF137.quest_desc: [
@@ -1663,6 +1680,8 @@
 		"Once you have more than one spell, hold X to choose between them on the spell wheel."
 	]
 	quest.34B0FA4F25B847FD.title: "Cast Something"
+	quest.3542A560441BBE8D.quest_subtitle: "End cities"
+	quest.358AD737D7342C02.quest_subtitle: "Ancient cities"
 	quest.35A06B4631CB6D61.quest_desc: [
 		"Hold right click on the wheel and move the mouse. It turns a real shaft by a real angle, and it needs no power from you or an engine."
 		""
@@ -1679,6 +1698,7 @@
 	quest.35CBF55E75529990.title: "Hold This Height"
 	quest.35DD74BD51CF4F97.quest_desc: ["Look at animals to fill your Field Guide, then photograph the good ones. Bring a Spyglass whenever you leave home."]
 	quest.35DD74BD51CF4F97.title: "Wildlife and Photography"
+	quest.3603606077FF9A6E.quest_subtitle: "The top of a strange outpost"
 	quest.363AA4EF9290AE4B.quest_desc: ["Every fish in the world has met you now, and most of them regret it."]
 	quest.363AA4EF9290AE4B.title: "Nothing Left in the Water"
 	quest.36974264ED888989.title: "Shima Enaga"
@@ -1731,9 +1751,9 @@
 	quest.3A8F80340607E969.title: "A Sword That Knows Fireball"
 	quest.3A9066030ADB395E.quest_desc: ["Six slots. A small step, but it's cheap."]
 	quest.3B05997CAE635817.quest_desc: [
-		"Read down the page for places to search, and across for the slot you've got free. Those are only the best odds. An abandoned campsite in a cave can hold any of these."
+		"Read down the page for places to search, and across for the slot you've got free. Point at an artifact to see where it turns up. Dangerous places have one good find for each of you, usually in the last chest."
 		""
-		"Some campsite chests bite. A mimic always drops an artifact, so it's worth the fight. A few others are rigged with TNT, so check around a chest before you open it."
+		"An abandoned campsite in a cave can hold one of the easy ones. Some campsite chests bite. A mimic always drops an artifact, so it's worth the fight. A few others are rigged with TNT, so check around a chest before you open it."
 	]
 	quest.3B05997CAE635817.title: "Where to Look"
 	quest.3B279DB561268BBB.quest_desc: [
@@ -1775,6 +1795,7 @@
 		"The finished engine is a furnace that turns a shaft. Feed it anything a furnace burns. It needs no water, wind or wires, so it suits anything that moves: ships, cars and boats alike."
 	]
 	quest.3BF7D627441D2123.title: "An Engine to Go"
+	quest.3C4E80136D646B3A.quest_subtitle: "The safe on a galleon"
 	quest.3CB42D5604E2B711.quest_desc: ["One of each. You're going to need a bigger stable."]
 	quest.3CB42D5604E2B711.title: "The Whole Stable"
 	quest.3CCFEEF482AFBA2B.quest_desc: [
@@ -1790,6 +1811,7 @@
 	quest.3CDA57FC997E340A.title: "Wings"
 	quest.3D1CDDB2EC26811A.quest_desc: ["Damage, then more damage while they burn. Firebolt costs little and never goes out of date."]
 	quest.3D1CDDB2EC26811A.title: "Fire"
+	quest.3D54FE935F9F6079.quest_subtitle: "Evoker forts"
 	quest.3D729A22A3555418.quest_desc: [
 		"Take a photograph with a Camera and hang it here. The frame grows to fill the space you leave for it, up to 3x3."
 		""
@@ -1806,6 +1828,8 @@
 	quest.3DF7590064EB1B18.quest_desc: ["Every machine and part in this tier. Your workshop has no more excuses."]
 	quest.3DF7590064EB1B18.title: "Fully Equipped"
 	quest.3E8B070891AFF352.quest_desc: ["Give it a redstone signal and everything after it turns the other way. That's how you send a lift up and bring it down again."]
+	quest.3EAC639338782876.quest_subtitle: "Buried treasure"
+	quest.3ED93042CDE3783F.quest_subtitle: "Witch huts"
 	quest.3EF38B8085000A91.quest_desc: [
 		"Each kitchen is one place to gather from, and each row is a kind of dish. The further right it sits, the more you have to find."
 		""
@@ -1842,6 +1866,7 @@
 	quest.406351F6B4539DE0.title: "Near and Far"
 	quest.407D947B6932BD9E.quest_desc: ["Rivers, lakes and the sea all have different fish, so try a few spots. You'll pull up some junk too. Right-click any boxes or chests you catch to open them."]
 	quest.40C991552A18B7D7.quest_desc: ["The undo button. It takes spells out of swords and orbs out of armour, and the orbs come back whole."]
+	quest.40D27F247B1632BD.quest_subtitle: "Village chests"
 	quest.416EDB3114C0A406.quest_desc: ["Found near the bottom of the world, below Y -38, and it needs a netherite pickaxe. It's never beside a cave, so you have to dig for it."]
 	quest.41C73AAACE8C6898.title: "Cow"
 	quest.42271B0D39B35614.quest_desc: [
@@ -1860,6 +1885,7 @@
 		""
 		"Before you fit it, sneak and right-click a block to choose where home is. To take it off, sneak and right-click the pet with an empty hand."
 	]
+	quest.43201EAC3F45328D.quest_subtitle: "Ruined portals"
 	quest.4320D650621E842B.quest_desc: [
 		"Hold right click on a handle and you won't fall off, however bad the flying gets. Sneak and hold to drag the craft itself."
 		""
@@ -1940,6 +1966,7 @@
 	]
 	quest.473AAC950FCFF64D.title: "Start With a Chisel"
 	quest.476FD3B4D542F3B1.title: "Appaloosa"
+	quest.47F6A88CF6F73702.quest_subtitle: "End cities"
 	quest.48A9F2FE387B6F79.quest_desc: [
 		"A Propeller Bearing spins whatever you build on it, as long as it has two sails or more. Each sail you add does more good than the last."
 		""
@@ -1950,6 +1977,8 @@
 	quest.497FFD5845F8993E.quest_desc: ["Eats for you when you get hungry, using food from the backpack. Set the filter first, or your best meals will go the same way as the bread."]
 	quest.498904DA83AEF832.title: "Morgan"
 	quest.499982D01804B389.quest_desc: [
+		"The step up from the Instant Camera. You develop the photos yourself, and you can change the lens, flash and filter."
+		""
 		"Right-click it with film to load it. Then right-click to look through, and right-click again to take the picture. Sneak and right-click to change the film, lens, flash or filter."
 		""
 		"Every animal in the shot goes straight into your Field Guide, blurry or not. You have to be holding the camera, so a stand doesn't count."
@@ -2059,6 +2088,7 @@
 		"It only works while you're holding a tool or a sword, so it won't pull the torch out of your hand."
 	]
 	quest.50D01BB7B072089C.title: "Snail (Critters)"
+	quest.50F676664902B6AB.quest_subtitle: "Bastions"
 	quest.521B85E9BBD57F20.quest_desc: [
 		"Start with this one, because it's by far the easiest to develop. Take some photos, then sneak and right-click with the camera to take the roll out."
 		""
@@ -2108,7 +2138,7 @@
 	quest.54CB278ACBB57ABD.quest_desc: [
 		"No film, no developing and no Lightroom. Right-click it with slides to load up to twelve, and each photo comes straight out."
 		""
-		"Here are three slides to start you off. It needs glowstone, so most people get one after their first Nether trip."
+		"Your Field Guide gives you one for your first animal. Here are three slides to go with it. Craft more from paper, bone meal and black dye, or look for them in towers and lighthouses."
 	]
 	quest.54F1C6D3227F72D8.quest_desc: [
 		"Hoglins drop loin, striders drop slices, and ghasts drop Ghasta if you can reach it. A knife gets more from all of them, and Strider Eggs only turn up with one."
@@ -2169,6 +2199,7 @@
 		""
 		"Use a wrench to set how far it reaches. For odd shapes, Super Glue is easier."
 	]
+	quest.59D8673DE22048EF.quest_subtitle: "Treasure rooms in the big dungeons"
 	quest.5A49C95861332BDB.title: "Pig"
 	quest.5AF320B999338B3D.quest_desc: [
 		"A striped roof for a market stall or platform. It also catches you: land on one and you bounce instead of getting hurt. Let go of sneak before you land, or it won't save you."
@@ -2181,12 +2212,14 @@
 		""
 		"Then run a pipe from the drain to a tank, with a Mechanical Pump in the middle pointing at the tank."
 	]
+	quest.5C48306CC43FFA6A.quest_subtitle: "Nether fortresses"
 	quest.5D05D224DA245737.quest_desc: [
 		"Trains, and the first parts for ships that fly."
 		""
 		"Brass doesn't need it. Build it when you're tired of walking."
 	]
 	quest.5D05D224DA245737.title: "Locomotive Frame"
+	quest.5D139B75C366DE47.quest_subtitle: "The top of an ancient temple or a sacred relic temple"
 	quest.5D412626478E85FF.quest_desc: [
 		"Build four walls, each five wide and four tall, around an empty five by five space. Lay a five by five lid on top. That's 105 blocks, and you can leave the corners and edges empty, because diagonal gaps don't leak."
 		""
@@ -2323,6 +2356,7 @@
 	quest.642FF9297D5C7190.quest_desc: ["108 slots and five upgrades. Now you can stop choosing between tools and comforts."]
 	quest.64849DDB5DA44897.quest_desc: ["Breed a horse with a donkey. If they refuse, try a horse of the other sex."]
 	quest.64849DDB5DA44897.title: "Mule"
+	quest.6514990C5326B2AB.quest_subtitle: "The top of a warped outpost"
 	quest.651599E3576056F7.quest_desc: [
 		"Every ship needs a name, preferably before its first crash. Put a Nameplate on it, right click the plate and type."
 		""
@@ -2351,6 +2385,7 @@
 		"Go slowly, and clear a full circle first."
 	]
 	quest.66E9B20554079769.title: "Fox"
+	quest.67044C9F6758677B.quest_subtitle: "The top of a farmer outpost"
 	quest.683949C7E49EEED0.title: "Black Bear"
 	quest.68C30D14CDB12C01.quest_desc: ["Lets one fluid through and blocks the rest. Use it when two fluids share a pipe or a basin."]
 	quest.68D1356F7C2D3738.quest_desc: ["Every animal there is to find, and you didn't have to hurt any of them."]
@@ -2359,6 +2394,7 @@
 	quest.69389A212F42431A.title: "Every Part"
 	quest.69D99CE73DF51DF3.quest_desc: ["Machines that make decisions: arms, brass funnels and packages that find their own way. This page isn't ready to play yet."]
 	quest.69D99CE73DF51DF3.title: "Brass"
+	quest.6A1A6729676D2892.quest_subtitle: "Tavern village chests"
 	quest.6A35EAAC75DB4A9F.quest_desc: [
 		"Too good to eat? Hang this on a wall and right-click it with the whole fish, before you cut it up."
 		""
@@ -2411,6 +2447,8 @@
 		""
 		"Close it, and from then on each right-click crafts one from what you're carrying. Use a wrench on it to change the recipe."
 	]
+	quest.6C7E0564963ED166.quest_subtitle: "The Dead King's vaults in the catacombs"
+	quest.6C93C2D7F3BFA5EC.quest_subtitle: "Mountain towers"
 	quest.6CA4091697A05F42.quest_desc: [
 		"A scope and a bayonet both use right click, and the scope always wins. Fit one or the other."
 		""
@@ -2450,6 +2488,8 @@
 		"They all bring bites at the same speed, so use whatever you have. Nothing is used up until you land something."
 	]
 	quest.6EFF68C530B76D8F.title: "Better Bait"
+	quest.6F42E2F220BA5EF9.quest_subtitle: "Vaults in trial chambers"
+	quest.6FFDB555F5638888.quest_subtitle: "Spider dungeons"
 	quest.703E7921C502E0AC.title: "Squid"
 	quest.70710672C0100F3F.quest_desc: [
 		"Leather armour, improved. Each piece adds 25 mana, so the full set doubles what you started with."
@@ -2537,6 +2577,7 @@
 		""
 		"You'll want a lot of it, so never leave it behind."
 	]
+	quest.74287EB353218AA7.quest_subtitle: "The treasure in a jungle temple"
 	quest.743085F9E4187513.quest_desc: [
 		"Turns whatever sits on it a quarter at a time when it gets a redstone signal."
 		""
@@ -2568,6 +2609,7 @@
 		"Few people can say that, and fewer should."
 	]
 	quest.75AEE9424B8F6E42.title: "End Kitchen, Done"
+	quest.75C1244BFF986729.quest_subtitle: "Buried chests on ancient battlegrounds"
 	quest.75C2BB081BAF1009.quest_desc: [
 		"The ninth school, and the only one you have to learn spell by spell. Each manuscript teaches one, and only then can you write or cast it."
 		""
@@ -2597,6 +2639,7 @@
 		"The Fishing page has the rods, the bait and where each fish lives."
 	]
 	quest.7665820E9EE78A6B.title: "Gone Fishing"
+	quest.767F8C83BA7A233A.quest_subtitle: "Vaults in the citadel"
 	quest.769491B0D687BC10.quest_desc: [
 		"This is the hinge. Glue your rudder together, stand it against the bearing, and run the wheel's shaft to the bearing's cog."
 		""
@@ -2646,6 +2689,7 @@
 		"Power it with redstone to hold the turn instead."
 	]
 	quest.7877F24476E8C5AD.title: "Back to the Middle"
+	quest.7938305009646865.quest_subtitle: "The basement of an ice spider den"
 	quest.798828DE00BABD2D.quest_desc: [
 		"Put a Block of Experience under a Lightning Rod and wait for a storm. One strike often changes its neighbours as well, so build a pile."
 		""
@@ -2715,6 +2759,7 @@
 		"Right-click a bed or lodestone with the filled map to mark it. Then put it in an item frame where everyone can see it."
 	]
 	quest.7DED7D9DB08767D0.title: "A Map for the Wall"
+	quest.7E179192246351BD.quest_subtitle: "Village chests"
 	quest.7E777AC1536D4C24.quest_desc: [
 		"Every dish the Nether has, and you've still got your eyebrows."
 		""

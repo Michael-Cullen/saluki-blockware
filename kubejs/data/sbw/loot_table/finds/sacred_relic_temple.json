@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "artifacts:charm_of_shrinking",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/mage",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:kits/portrait",
+          "weight": 5
+        }
+      ]
+    }
+  ]
+}
