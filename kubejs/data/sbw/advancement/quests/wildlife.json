@@ -204,12 +204,6 @@
         "entry": "entity:naturalist/bass"
       }
     },
-    "naturalist/duck": {
-      "trigger": "fieldguide:entry_unlocked",
-      "conditions": {
-        "entry": "entity:naturalist/duck"
-      }
-    },
     "untitledduckmod/duck": {
       "trigger": "fieldguide:entry_unlocked",
       "conditions": {
@@ -400,6 +394,12 @@
       "trigger": "fieldguide:entry_unlocked",
       "conditions": {
         "entry": "entity:naturalist/rhino"
+      }
+    },
+    "minecraft/camel": {
+      "trigger": "fieldguide:entry_unlocked",
+      "conditions": {
+        "entry": "entity:minecraft/camel"
       }
     },
     "minecraft/goat": {
