@@ -338,6 +338,10 @@ file = "kubejs/server_scripts/sbw_chapter1.js"
 hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_chests.js"
+hash = "2b7e1f5210961e1ce2c083360b36f6e4c61b8a5133e761538d64d9063a9e485b"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_deposits.js"
 hash = "4f5874b1caf4084b4384e31fc92a0020f02504fa9fe2974ad15fa1e950120f42"
 
