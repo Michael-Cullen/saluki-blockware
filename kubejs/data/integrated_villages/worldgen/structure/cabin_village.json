@@ -4,7 +4,7 @@
   "size": 13,
   "valid_biome_radius_check": 2,
   "terrain_height_radius_check": 3,
-  "allowed_terrain_height_range": 32,
+  "allowed_terrain_height_range": 31,
   "allowed_y_range_from_start": 90,
   "max_distance_from_center": 200,
   "cannot_spawn_in_liquid": true,
