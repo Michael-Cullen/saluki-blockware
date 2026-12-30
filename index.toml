@@ -119,7 +119,7 @@ hash = "cef86cfa09841ff393d500c240cda8afbc0b8f98c76a0a1123b25b960bc007d5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wildlife_and_photography.snbt"
-hash = "eb66051a635661375eaf78c12a589c9b4acb6b7b0571713aaa7c12e3a73f365b"
+hash = "66add1e90e6fcb0cd3ef93d6eb9aa5a385ea80255785824632ea79db11058ac7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop_guides.snbt"
@@ -131,7 +131,7 @@ hash = "d0c63ef265ae5b2ebbfff136bc50d3eeee93698eee1d2f4b89c795f7664b49b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "381b008d1680a6ea0dff3cf5153cb31efa9914347c52646848af66b822c06970"
+hash = "835fc2a9c586c0a5872e845d718109e166f2e6d68267dbc5be44ce1e32bcc5ca"
 
 [[files]]
 file = "config/gravestone-server.toml"
@@ -499,7 +499,7 @@ hash = "f8b95fd3680accf1ee828c2563418d5d5780de8996e43ba1d6b86df6f538d205"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/bundles/farming.json"
-hash = "056a587d9b2f79a8cfe3e3c99ea29f699d47c898b28c1b0a416f87fd1da69742"
+hash = "e6fc3f969ad0abee8594af05496839951342802500795e61704bcdca255559d3"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/bundles/fishing.json"
@@ -507,7 +507,7 @@ hash = "4e6081082b540cda38318c72c890965296f6b4f6dc8236be5c072efc155e8ffb"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/bundles/flight.json"
-hash = "a284d9c409ba8e52788cb108112d11e84e005d11b9c6d4c0574b721fadae2ee4"
+hash = "8953a1ec4a56c58cc3cbc3479208f00ded97f82f32f990c2c853a1e39c5ce6b6"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/bundles/guns.json"
@@ -587,7 +587,7 @@ hash = "2a8df07bd983f470c2d63954176e96d61a72258bf2bbf8bfc083748f2aa8aaac"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/finds/mountain_tower.json"
-hash = "f0c124c7051a237b8edfc5fa8aaedb153acc523eb5113258311afe1bf487755d"
+hash = "6e4833566a6adaa3417cda06b08fa5390a8906f2dfa0cb4ad675593f82630e89"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/finds/nether_fortress.json"
@@ -698,6 +698,10 @@ file = "kubejs/data/sbw/loot_table/kits/archer.json"
 hash = "dd186502b8b3997ab9fa88efedf73b2e4b31299af640904a10daeed7aa90952c"
 
 [[files]]
+file = "kubejs/data/sbw/loot_table/kits/balloonist.json"
+hash = "004d0a86c3558103cb58a75fcdf87e48a5d63e1a4451237864b7daa6b418d196"
+
+[[files]]
 file = "kubejs/data/sbw/loot_table/kits/explorer.json"
 hash = "7261220301160acdc30114ac5112b7f241e962088344dbd699fd2c8d787f555b"
 
@@ -723,19 +727,87 @@ hash = "d4546a46ee1cc01e6375baef351a11c506f48a824f6601b9aef1c1ec8cce85d9"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/supplies/deep.json"
-hash = "9e93930cb9614d257a6eded520290a17c936c455c826a7c05deea4351f6059ec"
+hash = "d27316a6e35866dec298a6d7e11e043663a3302ac4c177925b891dcbc81a116f"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/supplies/dungeon.json"
-hash = "5958baa130a69c7f4164e560da09b588d6380a2bef0d88f0ccaa17e53a25cd43"
+hash = "fed7f60e395641505ceed679d753643bc45248b911697673ac3c50a109db0d41"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/supplies/magic.json"
-hash = "e7d46f38ca5e71d26d3f52e30c166f59f9c6b4d0c6375521e0d60447268453fa"
+hash = "cdb7165ecf23792162fe5ea8c2ab6a0d38dc75e87924d10404643acd95f555ff"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/supplies/nether.json"
-hash = "0f9c13d09a88cb0183b0801f54c8a40e7d129afc874cf4408063f51d0fbd5709"
+hash = "ec1da2e639c9aa3916956073030442d9b7e4a525555d4d694730d7347ce6acca"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/airships.json"
+hash = "2e27dd4f0538567fa8c177368ddfa52eb12386461d5e1e610ec0e6dcb31bc297"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/backpacks.json"
+hash = "6f078d55e603466fba100eb10bafd8a134f5517c2c226718a15adcae781876f2"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/contraptions.json"
+hash = "61048b64d865a76c28c74db55423679d993b300b7f7d840f7e1919ae2d344cd4"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/currency.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/decoration.json"
+hash = "3bb39541503d836e2990040f8183dfaddfa96ee9b0057278bb253dc870facc36"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/explorer.json"
+hash = "dd57767957fd3f02c4b1f5628f814dff2488ee7e797da2ee1b5e698143ac339e"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/fishing.json"
+hash = "0022a56602b8a9d9c69ac6b4e4f20a24b1c3d285f0d39cc7d481cd623937bd51"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/horses.json"
+hash = "80df9ed3a7146551f7273c922d509e628796722c05757845c16c72299ca8b0db"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/kitchen.json"
+hash = "bdcbde683fcdfd98c405f3b17695624be8b485bf62c182c9ba8001a67c114b7d"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/light.json"
+hash = "a7708b76b66f8b81dd5a2c43303361c966d4f24701349d0f7e1b6d63f02480ac"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/magic.json"
+hash = "b6578958b6f133972eb594557fd68fbb1cd0a0aa6ee8cd3233ee88d39477a84c"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/military.json"
+hash = "7ccdf24cf50d0e717edcff679bad3b726eb5206db34e709c625476f691de1482"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/nether.json"
+hash = "5b521295314b51d93a81edb33edd02f38037a0059489a5322dd4c6be5da00a4d"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/photography.json"
+hash = "ea4c1c53881768df66d906c0c7fd7b2c8cd1a976b62534b42c546f38fc24fa17"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/quiet.json"
+hash = "ccecbd3e0853e3f1c7072af8b6cf12daa43754c0f1fe46001aaa9f5435f90999"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/seeds.json"
+hash = "7e60f79801fdcb5de74bf2036ea12691188c8b7d2a50015da35126de276294a9"
+
+[[files]]
+file = "kubejs/data/sbw/loot_table/themes/wildlife.json"
+hash = "56435e558ff0cc1d14483e4067a2381f639960b72a23db1be7bf25f3ab00cbd6"
 
 [[files]]
 file = "kubejs/data/sbw/neoforge/biome_modifier/desert_camels.json"
@@ -947,7 +1019,7 @@ hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_loot.js"
-hash = "0071f27f2dc04d95bffa8e1968039d081254fc6ed223701b26af14a7999a381c"
+hash = "c0ad0c2cd58e3e8affd31c5fbba63d38a590d63403876732aa01b76254358823"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_wildlife.js"
