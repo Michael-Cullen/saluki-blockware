@@ -1,0 +1,2466 @@
+{
+	autofocus_id: "3EF38B8085000A91"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_long_menu"
+	group: "51187CE7A93D9FA1"
+	icon: {
+		count: 1
+		id: "culturaldelights:beef_burrito"
+	}
+	id: "619408B347610EED"
+	images: [
+		{
+			height: 0.5d
+			id: "07DCC29E7AED1AD4"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.717d
+			x: -1.492d
+			y: -1.25d
+		}
+		{
+			height: 0.6d
+			id: "797300F5B3B2E236"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 5.783d
+			x: -0.958d
+			y: 2.0d
+		}
+		{
+			height: 0.3d
+			id: "2233C30CEE581609"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 3.0d
+		}
+		{
+			height: 0.3d
+			id: "35C6B585625BDB54"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 4.0d
+		}
+		{
+			height: 0.3d
+			id: "3310DC3EB5A93BD2"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 5.0d
+		}
+		{
+			height: 0.3d
+			id: "7B5866376060B076"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 6.0d
+		}
+		{
+			height: 0.3d
+			id: "1302E8AC45E57007"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 7.0d
+		}
+		{
+			height: 0.3d
+			id: "5B1019526C0A78B8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 8.0d
+		}
+		{
+			height: 0.3d
+			id: "544F8B1D3817AEFF"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 9.0d
+		}
+		{
+			height: 0.3d
+			id: "63C03BD36EBEC6F3"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 10.0d
+		}
+		{
+			height: 0.3d
+			id: "6B4B807EBD203A32"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 11.0d
+		}
+		{
+			height: 0.3d
+			id: "4FF0FA53C5814892"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 12.0d
+		}
+		{
+			height: 0.3d
+			id: "5F44F1B43EA0698C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 13.0d
+		}
+		{
+			height: 0.6d
+			id: "1A0FFCD55167ED26"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 5.783d
+			x: -0.958d
+			y: 14.5d
+		}
+		{
+			height: 0.3d
+			id: "4364B73EBE84C715"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 15.5d
+		}
+		{
+			height: 0.3d
+			id: "14D07A4DF924A5C7"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 16.5d
+		}
+		{
+			height: 0.3d
+			id: "76F3A6F6A4860773"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 17.5d
+		}
+		{
+			height: 0.3d
+			id: "7040E6F899D3FAEC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 18.5d
+		}
+		{
+			click_action: "open_quest:5475E265C69880B5"
+			height: 0.4d
+			id: "5E4C6F1E1261EA64"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 5.117d
+			x: 4.5d
+			y: 22.1d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "3C208658FFC17096"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.717d
+			x: 16.0d
+			y: 1.1d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "7100BD49909585E8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.65d
+			x: 16.0d
+			y: 2.75d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "4BC4AD9281AFAEA8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.183d
+			x: 16.0d
+			y: 4.25d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "2F87ECFD587D0B1A"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.017d
+			x: 16.0d
+			y: 5.75d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "5F68C9C907DB5DF3"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.717d
+			x: 16.0d
+			y: 7.25d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7F0A633C4E0E18FF"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "35E486DC81C4712F"
+					item: {
+						count: 1
+						id: "culturaldelights:oven"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0B629A8A1E9F1E8B"
+			tasks: [
+				{
+					id: "56ABA86567EE67BA"
+					item: {
+						count: 1
+						id: "culturaldelights:vat"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:book"
+			}
+			id: "3EF38B8085000A91"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1ED0C5D02CDF9FEF"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "culturaldelights:corn_cob"
+			}
+			id: "4AF3B9BE4341F1A9"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "610306C6CE7DBB6A"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "farmersdelight:iron_knife"
+			}
+			id: "38447878B2E96E98"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "7AD7A7D63AA0CA7E"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "3505EB41E3B2053F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7A178234F45D5F85"
+					item: {
+						count: 1
+						id: "culturaldelights:cooked_sausage"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "6D8D6F0A929E7CE0"
+			size: 0.75d
+			tasks: [
+				{
+					id: "732936FBB44DCB0A"
+					item: {
+						count: 1
+						id: "culturaldelights:popcorn"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "42AA2D809D880392"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3DD2D781C8E763C1"
+					item: {
+						count: 1
+						id: "culturaldelights:tortilla"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "05EC62C9DE75E2EE"
+			size: 0.75d
+			tasks: [
+				{
+					id: "481B851344364162"
+					item: {
+						count: 1
+						id: "culturaldelights:smoked_tomato"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "4D9D259F12F634C2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "60F5CE7CF15F7377"
+					item: {
+						count: 1
+						id: "culturaldelights:smoked_eggplant"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "0C828F3823050D0A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0FE9AB3A76105BA9"
+					item: {
+						count: 1
+						id: "rusticdelight:roasted_bell_pepper_green"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			id: "0F9AE251B90C39A3"
+			size: 0.75d
+			tasks: [
+				{
+					id: "552DF396ECF4F7D6"
+					item: {
+						count: 1
+						id: "culturaldelights:cooked_calamari"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "02084EE6DC7DACD2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "414308EE21335A83"
+					item: {
+						count: 1
+						id: "quark:cooked_crab_leg"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			id: "18CB4F641C92E6F8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0C2A4E632AF158C2"
+					item: {
+						count: 1
+						id: "rusticdelight:syrup_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "19D51A9A3ECAB522"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4ECC5F67DE52063C"
+					item: {
+						count: 1
+						id: "culturaldelights:mutton_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "5C15A2E4716FB66C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7BA91CAB15EF987A"
+					item: {
+						count: 1
+						id: "culturaldelights:avocado_toast"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "61F3F5FE43AEDFBC"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1BF430CBB36EC099"
+					item: {
+						count: 1
+						id: "culturaldelights:buttered_toast"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			id: "6173D0CCD942AC26"
+			size: 0.75d
+			tasks: [
+				{
+					id: "02CE77B6A29ED476"
+					item: {
+						count: 1
+						id: "culturaldelights:hot_dog"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "2CBA10119BD30EEB"
+			size: 0.75d
+			tasks: [
+				{
+					id: "37ACB27D527BCFB4"
+					item: {
+						count: 1
+						id: "culturaldelights:eggplant_burger"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			id: "0F9ADAE8A5400F04"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7CFACC4D8D37FB22"
+					item: {
+						count: 1
+						id: "culturaldelights:chips_with_cheese"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "7AE038063066D161"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6FE6415D67577346"
+					item: {
+						count: 1
+						id: "culturaldelights:cheesy_chip_wrap"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "1A2492D3FDC08CBF"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4F6710C17CCBF775"
+					item: {
+						count: 1
+						id: "culturaldelights:pork_wrap"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			id: "7B95A44ECB09DBFC"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7BDCD42C5B09DCEC"
+					item: {
+						count: 1
+						id: "culturaldelights:fish_taco"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			id: "423D67F5EA300968"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4893CA5FD7FF8F01"
+					item: {
+						count: 1
+						id: "culturaldelights:empanada"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "2BDB620DB3FA6EA5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2011E30F0F5E6A98"
+					item: {
+						count: 1
+						id: "culturaldelights:chicken_taco"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			id: "0ADC7457B4A07DE9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "20CA74B69E9859BC"
+					item: {
+						count: 1
+						id: "culturaldelights:beef_burrito"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			id: "3ED8E39F40374AEE"
+			size: 0.75d
+			tasks: [
+				{
+					id: "635106EA1F915D33"
+					item: {
+						count: 1
+						id: "culturaldelights:egg_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "64310B965B052946"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5A4AC056B998FAAC"
+					item: {
+						count: 1
+						id: "culturaldelights:chicken_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			id: "167D730A3C12F259"
+			size: 0.75d
+			tasks: [
+				{
+					id: "054D4078247F78D7"
+					item: {
+						count: 1
+						id: "culturaldelights:rice_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			id: "3F01A80FAD439E46"
+			size: 0.75d
+			tasks: [
+				{
+					id: "40DBA8E3AE220B1C"
+					item: {
+						count: 1
+						id: "culturaldelights:pufferfish_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			id: "691DD5E68C3CAD1E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2E106BA548EC46D7"
+					item: {
+						count: 1
+						id: "culturaldelights:tropical_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "1419BCF7FB4F1862"
+			size: 0.75d
+			tasks: [
+				{
+					id: "64BCECE1EB46EA2C"
+					item: {
+						count: 1
+						id: "culturaldelights:calamari_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "1918FE2426C220FD"
+			size: 0.75d
+			tasks: [
+				{
+					id: "03F88A8BFAD8C65B"
+					item: {
+						count: 1
+						id: "rusticdelight:bell_pepper_roll_green"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "518D34D791E34921"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1FEDEB6F20A8AAAC"
+					item: {
+						count: 1
+						id: "rusticdelight:cherry_blossom_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			id: "41BB77C0358B8AE1"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0ED8F41E49063971"
+					item: {
+						count: 1
+						id: "culturaldelights:midori_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "2BC0807950322DBE"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6172A5CCFCA570FF"
+					item: {
+						count: 1
+						id: "rusticdelight:fried_fish"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "7B936BC26157E773"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3AA655057B83BF1C"
+					item: {
+						count: 1
+						id: "culturaldelights:fried_potato"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			id: "1334871019D79A41"
+			size: 0.75d
+			tasks: [
+				{
+					id: "428AED6B40982B2E"
+					item: {
+						count: 1
+						id: "culturaldelights:corn_dog"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			id: "6FCDDCDD0EDADF57"
+			size: 0.75d
+			tasks: [
+				{
+					id: "703866758D514A99"
+					item: {
+						count: 1
+						id: "rusticdelight:fried_chicken"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			id: "146AC37788A87618"
+			size: 0.75d
+			tasks: [
+				{
+					id: "09B3CE4554A3BD22"
+					item: {
+						count: 1
+						id: "rusticdelight:fried_mushrooms"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			id: "0B8A9D660EE141F9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1C468D2FC54674D4"
+					item: {
+						count: 1
+						id: "rusticdelight:spring_rolls"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			id: "524AA19D1A24A061"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4C90B89939F885B4"
+					item: {
+						count: 1
+						id: "culturaldelights:fish_and_chips"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			id: "2D80EA72F0527D91"
+			size: 0.75d
+			tasks: [
+				{
+					id: "26B0B32FBA25E800"
+					item: {
+						count: 1
+						id: "rusticdelight:fried_calamari"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			id: "46029E9B58A29663"
+			size: 0.75d
+			tasks: [
+				{
+					id: "52B947BC73525213"
+					item: {
+						count: 1
+						id: "rusticdelight:fried_dumplings"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			id: "2D33F0177496D110"
+			size: 0.75d
+			tasks: [
+				{
+					id: "69042329C07289D7"
+					item: {
+						count: 1
+						id: "culturaldelights:creamed_corn"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "64EFB7C489DACFD0"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0BF97D528D71F7AE"
+					item: {
+						count: 1
+						id: "culturaldelights:elote"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "2F690FCC56107D85"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0FB441B6D8CC3A03"
+					item: {
+						count: 1
+						id: "rusticdelight:potato_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			id: "02D9ADB983935D24"
+			size: 0.75d
+			tasks: [
+				{
+					id: "447046A3B9EF8B14"
+					item: {
+						count: 1
+						id: "rusticdelight:sweet_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			id: "2EBFABA24DC44709"
+			size: 0.75d
+			tasks: [
+				{
+					id: "624FB7DB13ED8B68"
+					item: {
+						count: 1
+						id: "culturaldelights:sausages_and_mash"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "098E803B78C54D3B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7A05CDB69AAA72B6"
+					item: {
+						count: 1
+						id: "rusticdelight:coffee_braised_beef"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			id: "055AE4E34EB9ADF2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "770A437E6F33FED8"
+					item: {
+						count: 1
+						id: "culturaldelights:refried_beans"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			id: "7AECC7AB57C33CAE"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1310DFE0D8C51CC4"
+					item: {
+						count: 1
+						id: "rusticdelight:calamari_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			id: "77B330B568DCD544"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7DDCDBF8819B8D18"
+					item: {
+						count: 1
+						id: "rusticdelight:stuffed_bell_pepper_green"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			id: "330458A468BFA798"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2548381E5E5107C7"
+					item: {
+						count: 1
+						id: "culturaldelights:poached_eggplants"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			id: "3700A710DB15BF8D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6997DE3751F0EB07"
+					item: {
+						count: 1
+						id: "culturaldelights:hearty_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			id: "36202C77CB910CB9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "79958EE6D1B57284"
+					item: {
+						count: 1
+						id: "culturaldelights:cinnamon_mint_curry"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			id: "1213C557F8C8EF32"
+			size: 0.75d
+			tasks: [
+				{
+					id: "07E22FA55A5B7C15"
+					item: {
+						count: 1
+						id: "culturaldelights:marshmallow"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "1A62E004701D6988"
+			size: 0.75d
+			tasks: [
+				{
+					id: "371421901B2FBBE4"
+					item: {
+						count: 1
+						id: "culturaldelights:wafer"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			id: "0D91AF932D6EF14D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6FD6CE0B0EC14EA1"
+					item: {
+						count: 1
+						id: "rusticdelight:syrup_cookie"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			id: "788ADF473D006609"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4595BAABC28FCC36"
+					item: {
+						count: 1
+						id: "rusticdelight:fruit_beignet"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			id: "24382D0EE32E1116"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7AC89C93ABFE3AAA"
+					item: {
+						count: 1
+						id: "culturaldelights:cheese_cracker"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			id: "0A49A2930149ED09"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5C079545CBA06C86"
+					item: {
+						count: 1
+						id: "culturaldelights:ice_cream"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			id: "669AB5373C4F3B96"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4EE5EE8DD9E37A00"
+					item: {
+						count: 1
+						id: "culturaldelights:popcorn_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			id: "4D1E51D28038491B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "078D3A6774A0E59F"
+					item: {
+						count: 1
+						id: "culturaldelights:chocolate_muffin"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			id: "7470D18E7B9ACA60"
+			size: 0.75d
+			tasks: [
+				{
+					id: "510C622C73CAE5BA"
+					item: {
+						count: 1
+						id: "culturaldelights:pickled_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			id: "50FBD5D748652C83"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4A954C012C1A6A86"
+					item: {
+						count: 1
+						id: "culturaldelights:cheese_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			id: "45DDB28E22631E38"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4201BC2211ECB537"
+					item: {
+						count: 1
+						id: "culturaldelights:tofu"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			id: "74599C48E322B70C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7B43BCD7CB66B78E"
+					item: {
+						count: 1
+						id: "culturaldelights:pickle"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			id: "7B753585D8172C8A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7ADF72B5BB942EC3"
+					item: {
+						count: 1
+						id: "culturaldelights:beer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			id: "762AAD2520374AF8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5AD4E473F33A9E3A"
+					item: {
+						count: 1
+						id: "culturaldelights:lemonade"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 11.0d
+		}
+		{
+			id: "5226A0C4EB7AD8DC"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6BEA1BE60E5B922C"
+					item: {
+						count: 1
+						id: "rusticdelight:coffee"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			id: "4BB89E160B87D5F4"
+			size: 0.75d
+			tasks: [
+				{
+					id: "112351215AC3AE86"
+					item: {
+						count: 1
+						id: "rusticdelight:milk_coffee"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			id: "1F2E57CA76DF80E5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "211AA77DBFE29997"
+					item: {
+						count: 1
+						id: "culturaldelights:wine"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 11.0d
+		}
+		{
+			id: "6C1BE90C7FF924DA"
+			size: 0.75d
+			tasks: [
+				{
+					id: "79210B8C4539402E"
+					item: {
+						count: 1
+						id: "culturaldelights:mead"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 11.0d
+		}
+		{
+			id: "4CF10E9FD3EA60B6"
+			size: 0.75d
+			tasks: [
+				{
+					id: "373EC5FC981CAAB1"
+					item: {
+						count: 1
+						id: "culturaldelights:glow_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 11.0d
+		}
+		{
+			id: "51EE228CFC534C03"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0761652382571539"
+					item: {
+						count: 1
+						id: "culturaldelights:butterbeer"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 11.0d
+		}
+		{
+			id: "5A6A53402E96F46B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "59E06034AE9A27E2"
+					item: {
+						count: 1
+						id: "culturaldelights:whiskey"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			id: "49454B6F85A6702A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "03976FDEB0AA51B8"
+					item: {
+						count: 1
+						id: "culturaldelights:vodka"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 12.0d
+		}
+		{
+			id: "77D5C79B79B92839"
+			size: 0.75d
+			tasks: [
+				{
+					id: "36CFDC5CE62BCB06"
+					item: {
+						count: 1
+						id: "culturaldelights:rum"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			id: "20AE8BD803DEF476"
+			size: 0.75d
+			tasks: [
+				{
+					id: "61BC1338309771CE"
+					item: {
+						count: 1
+						id: "culturaldelights:gin"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 12.0d
+		}
+		{
+			id: "3371E15549652502"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2B7D39BA5DA56D90"
+					item: {
+						count: 1
+						id: "culturaldelights:brandy"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			id: "1C29823B740EBD68"
+			size: 0.75d
+			tasks: [
+				{
+					id: "637CD6374678DF83"
+					item: {
+						count: 1
+						id: "culturaldelights:tequila"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 12.0d
+		}
+		{
+			id: "16C6BBEC5738F4BA"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4D36DAF0FBD3F0D9"
+					item: {
+						count: 1
+						id: "culturaldelights:lemon_liqueur"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			id: "686B014B7AC5539B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5EBBD731DCFE9C71"
+					item: {
+						count: 1
+						id: "culturaldelights:mojito"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 12.0d
+		}
+		{
+			id: "24B1A15C521A28A4"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1C973835B6CA2CC0"
+					item: {
+						count: 1
+						id: "culturaldelights:margarita"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			id: "17AE37BA13A3C53A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "57FA60FA5AA38628"
+					item: {
+						count: 1
+						id: "culturaldelights:bloody_mary"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 12.0d
+		}
+		{
+			id: "450AE6B3ACDB9EAF"
+			size: 0.75d
+			tasks: [
+				{
+					id: "225257A43A924746"
+					item: {
+						count: 1
+						id: "rusticdelight:pancakes"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			id: "6DF534ABB2B6B765"
+			size: 0.75d
+			tasks: [
+				{
+					id: "53899298DDBA434A"
+					item: {
+						count: 1
+						id: "culturaldelights:rustic_loaf"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 13.0d
+		}
+		{
+			id: "18DCA0F8DEEBBE73"
+			size: 0.75d
+			tasks: [
+				{
+					id: "60A01C363205EDF4"
+					item: {
+						count: 1
+						id: "rusticdelight:coffee_cheesecake"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 13.0d
+		}
+		{
+			id: "7EB75CFEDEB95D44"
+			size: 0.75d
+			tasks: [
+				{
+					id: "37870080A21EF3BA"
+					item: {
+						count: 1
+						id: "culturaldelights:butterscotch_cinnamon_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 13.0d
+		}
+		{
+			id: "1661524B10407BA9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7E17B774279DCE63"
+					item: {
+						count: 1
+						id: "culturaldelights:eggplant_parmesan_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 13.0d
+		}
+		{
+			id: "0984C1E51D51DA24"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7976D78D63647A4F"
+					item: {
+						count: 1
+						id: "culturaldelights:exotic_roll_medley"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 13.0d
+		}
+		{
+			id: "3C16D10AE1DE38A5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0219DE1C3519676F"
+					item: {
+						count: 1
+						id: "rusticdelight:bell_pepper_medley"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 13.0d
+		}
+		{
+			id: "0A637225C924E18B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "35212275AFA66B56"
+					item: {
+						count: 1
+						id: "rusticdelight:rice_roll_royale"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 13.0d
+		}
+		{
+			id: "0E9E88CE7571B85E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "676F1C92A071FD58"
+					item: {
+						count: 1
+						id: "minersdelight:baked_cave_carrot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			id: "4F9F16FF4E89767A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6EB74A0561E6CB38"
+					item: {
+						count: 1
+						id: "minersdelight:smoked_bat_wing"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 15.5d
+		}
+		{
+			id: "26F1E781290DD895"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2B0FE09D6C70AAF0"
+					item: {
+						count: 1
+						id: "minersdelight:baked_spider_leg"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 15.5d
+		}
+		{
+			id: "4988D8452CF3CDB2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "738057BEABD738CF"
+					item: {
+						count: 1
+						id: "minersdelight:cooked_arthropod"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 15.5d
+		}
+		{
+			id: "40B2148744DFE7DC"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1A9597B148BEBED5"
+					item: {
+						count: 1
+						id: "minersdelight:baked_tentacles"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 15.5d
+		}
+		{
+			id: "28B7378A42392A9C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7175A88E156AF66A"
+					item: {
+						count: 1
+						id: "minersdelight:baked_squid"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 15.5d
+		}
+		{
+			id: "18F44438C6E76662"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2314B671D5C7CBC4"
+					item: {
+						count: 1
+						id: "minersdelight:bat_cookie"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			id: "52C7BAD98B37F0CE"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7F014958CF5DDF8A"
+					item: {
+						count: 1
+						id: "minersdelight:squid_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 16.5d
+		}
+		{
+			id: "5DE6CAE0696157A2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "397925ED26F7EEFF"
+					item: {
+						count: 1
+						id: "minersdelight:tentacles_on_a_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			id: "0F175378D4094477"
+			size: 0.75d
+			tasks: [
+				{
+					id: "617317F1ABC47933"
+					item: {
+						count: 1
+						id: "minersdelight:vegan_wrap"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 16.5d
+		}
+		{
+			id: "5D8F26E8F8DE10BE"
+			size: 0.75d
+			tasks: [
+				{
+					id: "22E5736F9E520D28"
+					item: {
+						count: 1
+						id: "minersdelight:improvised_barbecue_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 16.5d
+		}
+		{
+			id: "49E7733631B844BE"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1F0731EFA360EC41"
+					item: {
+						count: 1
+						id: "minersdelight:crunchy_bar"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 16.5d
+		}
+		{
+			id: "36087ECF70889CB6"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6749E4178E32B91C"
+					item: {
+						count: 1
+						id: "minersdelight:insect_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 16.5d
+		}
+		{
+			id: "219ED9C22218674D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "08F518AF38562482"
+					item: {
+						count: 1
+						id: "minersdelight:nutritional_bar"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 16.5d
+		}
+		{
+			id: "15D4D3A18CC50B2F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6A55CCEA86D8EA06"
+					item: {
+						count: 1
+						id: "minersdelight:insect_wrap"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 16.5d
+		}
+		{
+			id: "020BA69B9E4CCD60"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4EB29CF3B2222496"
+					item: {
+						count: 1
+						id: "minersdelight:vegan_hamburger"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 16.5d
+		}
+		{
+			id: "4CB1653C5111251A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5005547D0DA2D03A"
+					item: {
+						count: 1
+						id: "minersdelight:cave_hamburger"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 16.5d
+		}
+		{
+			id: "055CD69159C1601A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "626C920A3054D5A8"
+					item: {
+						count: 1
+						id: "minersdelight:cave_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			id: "6BD971EA5E854EAA"
+			size: 0.75d
+			tasks: [
+				{
+					id: "551509EA6F19EA5E"
+					item: {
+						count: 1
+						id: "minersdelight:bat_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 17.5d
+		}
+		{
+			id: "0965F1C3B7070619"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2D1CD222AD32F347"
+					item: {
+						count: 1
+						id: "minersdelight:weird_caviar"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 17.5d
+		}
+		{
+			id: "3D5B9F4E68794362"
+			size: 0.75d
+			tasks: [
+				{
+					id: "61BF8C0CC179EA41"
+					item: {
+						count: 1
+						id: "minersdelight:bat_rolls"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 17.5d
+		}
+		{
+			id: "0473A222C85A448E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2CDC929256EFD109"
+					item: {
+						count: 1
+						id: "minersdelight:seasoned_arthropods"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 17.5d
+		}
+		{
+			id: "6656B12A5924B7A8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0A1F23C2EBA729FF"
+					item: {
+						count: 1
+						id: "minersdelight:insect_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 17.5d
+		}
+		{
+			id: "21F7AD9108D482FF"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3940B4660A890746"
+					item: {
+						count: 1
+						id: "minersdelight:pasta_with_veggieballs"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 17.5d
+		}
+		{
+			id: "0908B5B8B1AE7736"
+			size: 0.75d
+			tasks: [
+				{
+					id: "698C8BA74B24BDC0"
+					item: {
+						count: 1
+						id: "minersdelight:glow_ink_pasta"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 17.5d
+		}
+		{
+			id: "575D172F9DA24776"
+			size: 0.75d
+			tasks: [
+				{
+					id: "12C8B696813BDBF0"
+					item: {
+						count: 1
+						id: "minersdelight:takoyaki"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 17.5d
+		}
+		{
+			id: "3C29206768FEAD86"
+			size: 0.75d
+			tasks: [
+				{
+					id: "796C92C5A1CA72A8"
+					item: {
+						count: 1
+						id: "minersdelight:vegan_steak_and_potatoes"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 17.5d
+		}
+		{
+			id: "74C875C22F02D7B7"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2DBDFC55030B03A8"
+					item: {
+						count: 1
+						id: "minersdelight:fake_meatloaf"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.5d
+		}
+		{
+			id: "338FF4A659E9AEC8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3029260D4B2B9B13"
+					item: {
+						count: 1
+						id: "minersdelight:glazed_arachnid_limbs"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 18.5d
+		}
+		{
+			id: "63DD1C7C64281E9A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "106362BDE7040332"
+					item: {
+						count: 1
+						id: "minersdelight:stuffed_squid"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"3505EB41E3B2053F"
+				"6D8D6F0A929E7CE0"
+				"42AA2D809D880392"
+				"05EC62C9DE75E2EE"
+				"4D9D259F12F634C2"
+				"0C828F3823050D0A"
+				"0F9AE251B90C39A3"
+				"02084EE6DC7DACD2"
+				"18CB4F641C92E6F8"
+				"19D51A9A3ECAB522"
+				"5C15A2E4716FB66C"
+				"61F3F5FE43AEDFBC"
+				"6173D0CCD942AC26"
+				"2CBA10119BD30EEB"
+				"0F9ADAE8A5400F04"
+				"7AE038063066D161"
+				"1A2492D3FDC08CBF"
+				"7B95A44ECB09DBFC"
+				"423D67F5EA300968"
+				"2BDB620DB3FA6EA5"
+				"0ADC7457B4A07DE9"
+				"3ED8E39F40374AEE"
+				"64310B965B052946"
+				"167D730A3C12F259"
+				"3F01A80FAD439E46"
+				"691DD5E68C3CAD1E"
+				"1419BCF7FB4F1862"
+				"1918FE2426C220FD"
+				"518D34D791E34921"
+				"41BB77C0358B8AE1"
+				"2BC0807950322DBE"
+				"7B936BC26157E773"
+				"1334871019D79A41"
+				"6FCDDCDD0EDADF57"
+				"146AC37788A87618"
+				"0B8A9D660EE141F9"
+				"524AA19D1A24A061"
+				"2D80EA72F0527D91"
+				"46029E9B58A29663"
+				"2D33F0177496D110"
+				"64EFB7C489DACFD0"
+				"2F690FCC56107D85"
+				"02D9ADB983935D24"
+				"2EBFABA24DC44709"
+				"098E803B78C54D3B"
+				"055AE4E34EB9ADF2"
+				"7AECC7AB57C33CAE"
+				"77B330B568DCD544"
+				"330458A468BFA798"
+				"3700A710DB15BF8D"
+				"36202C77CB910CB9"
+				"1213C557F8C8EF32"
+				"1A62E004701D6988"
+				"0D91AF932D6EF14D"
+				"788ADF473D006609"
+				"24382D0EE32E1116"
+				"0A49A2930149ED09"
+				"669AB5373C4F3B96"
+				"4D1E51D28038491B"
+				"7470D18E7B9ACA60"
+				"50FBD5D748652C83"
+				"45DDB28E22631E38"
+				"74599C48E322B70C"
+				"7B753585D8172C8A"
+				"762AAD2520374AF8"
+				"5226A0C4EB7AD8DC"
+				"4BB89E160B87D5F4"
+				"1F2E57CA76DF80E5"
+				"6C1BE90C7FF924DA"
+				"4CF10E9FD3EA60B6"
+				"51EE228CFC534C03"
+				"5A6A53402E96F46B"
+				"49454B6F85A6702A"
+				"77D5C79B79B92839"
+				"20AE8BD803DEF476"
+				"3371E15549652502"
+				"1C29823B740EBD68"
+				"16C6BBEC5738F4BA"
+				"686B014B7AC5539B"
+				"24B1A15C521A28A4"
+				"17AE37BA13A3C53A"
+				"450AE6B3ACDB9EAF"
+				"6DF534ABB2B6B765"
+				"18DCA0F8DEEBBE73"
+				"7EB75CFEDEB95D44"
+				"1661524B10407BA9"
+				"0984C1E51D51DA24"
+				"3C16D10AE1DE38A5"
+				"0A637225C924E18B"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "culturaldelights:beef_burrito"
+			}
+			id: "38EE848E2C56885F"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1F4BA37613E121AF"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"0E9E88CE7571B85E"
+				"4F9F16FF4E89767A"
+				"26F1E781290DD895"
+				"4988D8452CF3CDB2"
+				"40B2148744DFE7DC"
+				"28B7378A42392A9C"
+				"18F44438C6E76662"
+				"52C7BAD98B37F0CE"
+				"5DE6CAE0696157A2"
+				"0F175378D4094477"
+				"5D8F26E8F8DE10BE"
+				"49E7733631B844BE"
+				"36087ECF70889CB6"
+				"219ED9C22218674D"
+				"15D4D3A18CC50B2F"
+				"020BA69B9E4CCD60"
+				"4CB1653C5111251A"
+				"055CD69159C1601A"
+				"6BD971EA5E854EAA"
+				"0965F1C3B7070619"
+				"3D5B9F4E68794362"
+				"0473A222C85A448E"
+				"6656B12A5924B7A8"
+				"21F7AD9108D482FF"
+				"0908B5B8B1AE7736"
+				"575D172F9DA24776"
+				"3C29206768FEAD86"
+				"74C875C22F02D7B7"
+				"338FF4A659E9AEC8"
+				"63DD1C7C64281E9A"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "minersdelight:cave_hamburger"
+			}
+			id: "6B7BB10DE69192BD"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "45973254CB057388"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"38EE848E2C56885F"
+				"6B7BB10DE69192BD"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "rusticdelight:rice_roll_royale"
+			}
+			id: "73EC5B223B9C9141"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "58C86967B0626B49"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 20.5d
+		}
+	]
+}
