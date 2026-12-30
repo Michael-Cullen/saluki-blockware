@@ -167,11 +167,11 @@ hash = "661c5094f99c6aad062ea1ed6e30cbbccc1c199319845633c719a8c7c57824e5"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "8911fb37360b7361fc8589667bdbf275b555feef6afe0b75a15f429ad16d4d0e"
+hash = "597fc138f87b27995fc0d7d19cf42e781f949a75a9f145192be3b3bcf2e57c4b"
 
 [[files]]
 file = "config/terrablender.toml"
-hash = "313889a88b1b3b6fa4c7507238b91b754d5ede485038249525cb2b4a9062040c"
+hash = "386b0318404124fc17b67fc7e5b19407aa8fbe6d20f414d1d2a417b2f7893ac2"
 
 [[files]]
 file = "config/tfmg-common.toml"
