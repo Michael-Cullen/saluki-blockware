@@ -12,7 +12,7 @@
     "salt": 768473,
     "enhanced_exclusion_zone": {
       "other_set": "#sbw:quarry_avoids/nickel",
-      "chunk_count": 1
+      "chunk_count": 2
     }
   }
 }
