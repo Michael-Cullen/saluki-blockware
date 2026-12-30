@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "sbw:quarry_marker",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 56,
+    "separation": 28,
+    "salt": 713040
+  }
+}
