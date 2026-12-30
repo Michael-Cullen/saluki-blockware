@@ -687,7 +687,7 @@
 		"This quest wants the oak one, but every wood has its own."
 	]
 	quest.041CCADE1735B4F7.title: "Way Sign"
-	quest.0434DB1A5912A371.quest_subtitle: "The top of an engineer tower"
+	quest.0434DB1A5912A371.quest_subtitle: "Mineshafts, or the top of an engineer tower"
 	quest.049125A6B05915C9.title: "Blobfish"
 	quest.04A116056712D1A9.quest_desc: [
 		"Poison, roots and thick skin. It wears things down while you stay out of reach, and Oakskin helps when you can't."
@@ -2219,7 +2219,7 @@
 		"Brass doesn't need it. Build it when you're tired of walking."
 	]
 	quest.5D05D224DA245737.title: "Locomotive Frame"
-	quest.5D139B75C366DE47.quest_subtitle: "The top of a sacred relic temple"
+	quest.5D139B75C366DE47.quest_subtitle: "The top of an ancient temple or a sacred relic temple"
 	quest.5D412626478E85FF.quest_desc: [
 		"Build four walls, each five wide and four tall, around an empty five by five space. Lay a five by five lid on top. That's 105 blocks, and you can leave the corners and edges empty, because diagonal gaps don't leak."
 		""
