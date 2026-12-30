@@ -3,6 +3,8 @@
   "package": "sbw.tweaks.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "DispenserBlockMixin",
+    "FireBlockMixin",
     "MeteoritePlacerMixin"
   ],
   "client": [
