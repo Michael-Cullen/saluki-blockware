@@ -4,54 +4,66 @@
     {
       "weight": 1,
       "element": {
-        "element_type": "minecraft:single_pool_element",
-        "location": "sbw:quarry",
-        "processors": {
-          "processors": [
-            {
-              "processor_type": "minecraft:rule",
-              "rules": [
+        "element_type": "minecraft:list_pool_element",
+        "projection": "rigid",
+        "elements": [
+          {
+            "element_type": "minecraft:single_pool_element",
+            "location": "sbw:quarry",
+            "processors": {
+              "processors": [
                 {
-                  "input_predicate": {
-                    "predicate_type": "minecraft:block_match",
-                    "block": "minecraft:end_stone"
-                  },
-                  "location_predicate": {
-                    "predicate_type": "minecraft:always_true"
-                  },
-                  "output_state": {
-                    "Name": "create_rns:redstone_deposit_block"
-                  }
-                },
-                {
-                  "input_predicate": {
-                    "predicate_type": "minecraft:block_match",
-                    "block": "minecraft:purpur_block"
-                  },
-                  "location_predicate": {
-                    "predicate_type": "minecraft:always_true"
-                  },
-                  "output_state": {
-                    "Name": "create_rns:gold_deposit_block"
-                  }
-                },
-                {
-                  "input_predicate": {
-                    "predicate_type": "minecraft:block_match",
-                    "block": "minecraft:prismarine"
-                  },
-                  "location_predicate": {
-                    "predicate_type": "minecraft:always_true"
-                  },
-                  "output_state": {
-                    "Name": "create_rns:iron_deposit_block"
-                  }
+                  "processor_type": "minecraft:rule",
+                  "rules": [
+                    {
+                      "input_predicate": {
+                        "predicate_type": "minecraft:block_match",
+                        "block": "minecraft:end_stone"
+                      },
+                      "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                      },
+                      "output_state": {
+                        "Name": "create_rns:redstone_deposit_block"
+                      }
+                    },
+                    {
+                      "input_predicate": {
+                        "predicate_type": "minecraft:block_match",
+                        "block": "minecraft:purpur_block"
+                      },
+                      "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                      },
+                      "output_state": {
+                        "Name": "create_rns:gold_deposit_block"
+                      }
+                    },
+                    {
+                      "input_predicate": {
+                        "predicate_type": "minecraft:block_match",
+                        "block": "minecraft:prismarine"
+                      },
+                      "location_predicate": {
+                        "predicate_type": "minecraft:always_true"
+                      },
+                      "output_state": {
+                        "Name": "create_rns:iron_deposit_block"
+                      }
+                    }
+                  ]
                 }
               ]
-            }
-          ]
-        },
-        "projection": "rigid"
+            },
+            "projection": "rigid"
+          },
+          {
+            "element_type": "minecraft:single_pool_element",
+            "location": "sbw:quarry_marker",
+            "processors": "sbw:on_the_ground",
+            "projection": "rigid"
+          }
+        ]
       }
     }
   ]
