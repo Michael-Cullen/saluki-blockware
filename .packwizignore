@@ -6,3 +6,5 @@ README.md
 sbw_tweaks/
 playtest.ps1
 save-quests.ps1
+shaderpacks/*
+!shaderpacks/*.pw.toml

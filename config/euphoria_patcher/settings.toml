@@ -1,0 +1,8 @@
+# Euphoria Patches fills in the rest of its options when the game starts.
+
+[display]
+doPopUpLogging = false
+doDisplayShaderInGameMessage = false
+
+[updates]
+doUpdateChecking = "none"
