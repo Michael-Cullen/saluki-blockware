@@ -346,6 +346,42 @@ file = "kubejs/data/dungeonsdelight/tags/worldgen/biome/wild_rotbulb_generates_i
 hash = "1feb1d1940a976de99a104b16ecd4a830888ef76134a5f5a33de3950f6bea9e8"
 
 [[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/cabin_village.json"
+hash = "66be6141d23dc2ac91586fb790bfd6c13817a3fa44d8da349b1190148a6d3a9f"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/clockwork_village.json"
+hash = "bdf710c825d0a9350fcbe379cc1933069da4175374bcf1c64d8bdce2880cf0a9"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/kutcha_village.json"
+hash = "f6ae8f1cebb26aeb28e7af8f95d0258c50efd1406dd301512c7d6d5e14cdb2ad"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/marketstead_village.json"
+hash = "ae81d73960b8784f4e045ab982ddc2316b5657b6738ea0ff4a114797f63e00ea"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/mediterranean_village.json"
+hash = "03b642bd013b95e5160b6dded52ff83be7e84cead831cbdbdca3e71b7532b469"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/mossy_mounds.json"
+hash = "192ca964ff8b1ed104b2e2cbfbf64a0faab2972026b83edfddede280dc8f0c86"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/oasis_village.json"
+hash = "7fef04b9f36c7a07a8e973ec0429ae83ac61671613ac968eeca4fdec77901787"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/quark/minka_village.json"
+hash = "3f5cd69a69d6257c365120a76403171dcdf2ababe59eeee37da287c73556521b"
+
+[[files]]
+file = "kubejs/data/integrated_villages/worldgen/structure/tavern_village.json"
+hash = "5d18433e20856ca5c0b12bc8cfae77812d11462f8a0c3ca3773b81efa77f5a8e"
+
+[[files]]
 file = "kubejs/data/minersdelight/loot_modifiers/add_loot_abandoned_mineshaft.json"
 hash = "00d740f4d732b143bea1face1049edfc23b6fa281bd6c7b4d08885d62c9734ae"
 
