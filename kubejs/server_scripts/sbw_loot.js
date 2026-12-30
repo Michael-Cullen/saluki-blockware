@@ -76,13 +76,13 @@ const FINDS = [
   { at: ['irons_spellbooks:impaled_icebreaker'], find: 'icebreaker', last: ['irons_spellbooks:chests/impaled_icebreaker/captain_quarters'] },
   { at: ['irons_spellbooks:pyromancer_tower'], find: 'pyromancer_tower', last: ['irons_spellbooks:chests/pyromancer_tower/burnt_chest', 'irons_spellbooks:chests/pyromancer_tower/fire_ale_trove'] },
   { at: ['irons_spellbooks:evoker_fort'], find: 'evoker_fort', last: ['irons_spellbooks:chests/evoker_fort'] },
-  { at: ['irons_spellbooks:ancient_battleground'], find: 'battleground', last: ['irons_spellbooks:chests/battleground/burial_loot'] },
+  { at: ['irons_spellbooks:ancient_battleground'], find: 'battleground', last: ['irons_spellbooks:chests/battleground/burial_loot'], after: 3 },
   { at: ['structory_towers:nether/warped_outpost'], find: 'warped_outpost', last: ['structory_towers:top/warped_top'] },
   { at: ['structory_towers:nether/strange_outpost'], find: 'strange_outpost', last: ['structory_towers:top/strange_top'] },
   { at: ['structory_towers:sacred_relic_temple'], find: 'sacred_relic_temple', last: ['structory_towers:top/sacred_temple_top'] },
   { at: ['minecraft:pillager_outpost'], find: 'pillager_outpost', last: ['minecraft:chests/pillager_outpost'] },
   { at: ['supplementaries:galleon'], find: 'galleon', last: ['supplementaries:loot/galleon/safe'] },
-  { at: ['minecraft:mansion'], find: 'mansion', last: [], after: 4 }
+  { at: ['minecraft:mansion'], find: 'mansion', last: [], after: 1 }
 ]
 
 // ---- Places ---------------------------------------------------------------
@@ -107,6 +107,7 @@ const PLACES = [
   { at: [TOWER + 'lighthouse'], in: [TOWER + 'top/lighthouse_top'], once: { 'bundles/photography': 0.25 } },
   { at: [TOWER + 'nomad_outpost'], in: [TOWER + 'top/nomad_top'], once: { 'bundles/travel': 0.4 } },
   { at: [TOWER + 'wizard_tower'], in: [TOWER + 'top/wizard_top'], once: { 'bundles/magic': 0.4 } },
+  { at: [TOWER + 'ancient_temple'], in: [TOWER + 'top/dark_top'], once: { 'homes/ancient_temple': 0.35 } },
   { at: [TOWER + 'engineer_tower'], themes: { contraptions: 0.35, airships: 0.2 } },
   { at: [TOWER + 'farmer_outpost'], themes: { seeds: 0.4 } },
   { at: [TOWER + 'foraging_outpost'], themes: { seeds: 0.15, wildlife: 0.2 } },
@@ -166,6 +167,7 @@ const NOT_FOOD = {
 // ---- How it works ---------------------------------------------------------
 const $LootFood = Java.loadClass('net.minecraft.core.component.DataComponents').FOOD
 const $LootRegistries = Java.loadClass('net.minecraft.core.registries.Registries')
+const $LootSectionPos = Java.loadClass('net.minecraft.core.SectionPos')
 const $LootBlockPos = Java.loadClass('net.minecraft.core.BlockPos')
 
 const SITES = {}
@@ -185,6 +187,17 @@ const isVillageFood = stack => {
 
 const give = (bucket, table) => bucket.addEntry(LootEntry.reference('sbw:' + table))
 
+// These are recorded at one height and then built at another, so only their sides are checked.
+const ANY_HEIGHT = ['minecraft:igloo', 'minecraft:buried_treasure', 'minecraft:shipwreck', 'minecraft:shipwreck_beached', 'minecraft:ocean_ruin_warm', 'minecraft:ocean_ruin_cold']
+const startOver = (manager, pos, structure) => {
+  let found = null
+  manager['startsForStructure(net.minecraft.core.SectionPos,net.minecraft.world.level.levelgen.structure.Structure)']($LootSectionPos.of(pos), structure).forEach(start => {
+    const box = start.getBoundingBox()
+    if (pos.x >= box.minX() && pos.x <= box.maxX() && pos.z >= box.minZ() && pos.z <= box.maxZ()) found = start
+  })
+  return found
+}
+
 // The structures with a rule that this position is inside: [{ rules, key }]. The key is the same
 // for every chest of one structure and different for the next one of its kind.
 const sitesAt = context => {
@@ -194,12 +207,14 @@ const sitesAt = context => {
   const manager = context.level.structureManager()
   const registry = context.level.registryAccess().registryOrThrow($LootRegistries.STRUCTURE)
   const structures = manager.getAllStructuresAt(pos).keySet().iterator()
+  // KubeJS stops with an error on a const inside a loop, so these are declared outside.
+  let structure, id, start
   while (structures.hasNext()) {
-    const structure = structures.next()
-    const id = String(registry.getKey(structure))
+    structure = structures.next()
+    id = String(registry.getKey(structure))
     if (!SITES[id]) continue
-    const start = manager.getStructureAt(pos, structure)
-    if (start.isValid()) found.push({ rules: SITES[id], key: id + '@' + start.chunkPos.x + ',' + start.chunkPos.z })
+    start = ANY_HEIGHT.includes(id) ? startOver(manager, pos, structure) : manager.getStructureAt(pos, structure)
+    if (start && start.isValid()) found.push({ rules: SITES[id], key: id + '@' + start.chunkPos.x + ',' + start.chunkPos.z })
   }
   return found
 }
@@ -260,10 +275,11 @@ const limitFood = (context, bucket, village, memory) => {
   let kept = 0
   let lost = false
   const stacks = bucket.iterator()
+  let stack, keep
   while (stacks.hasNext()) {
-    const stack = stacks.next()
+    stack = stacks.next()
     if (!isVillageFood(stack)) continue
-    const keep = Math.min(stack.count, room - kept)
+    keep = Math.min(stack.count, room - kept)
     if (keep <= 0) {
       stacks.remove()
       lost = true
@@ -280,7 +296,7 @@ const limitFood = (context, bucket, village, memory) => {
     }
   }
   if (memory) memory.putInt('food', had + kept)
-  // Potatoes and berries in here are for planting, so they don't count.
+  // The odd potato, bean or berry in here is for planting, so they don't count.
   if (lost && context.random.nextFloat() < LOOT.seeds) give(bucket, 'themes/seeds')
 }
 
