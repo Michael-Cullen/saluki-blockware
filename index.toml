@@ -347,39 +347,39 @@ hash = "1feb1d1940a976de99a104b16ecd4a830888ef76134a5f5a33de3950f6bea9e8"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/cabin_village.json"
-hash = "56e34f2889e001c2b5b779dc99af562a45139be3772bd08661af3f9d7f1b96b2"
+hash = "7e0c398f29f5744e26de872ffbfa7f16a48dec8803353a0dff42a42f65fc3fb1"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/clockwork_village.json"
-hash = "d4d6c95cd174d5c5fc79f3c9a118c1cd66bcf545247fb116225ce4c5076a5c7d"
+hash = "bdf710c825d0a9350fcbe379cc1933069da4175374bcf1c64d8bdce2880cf0a9"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/kutcha_village.json"
-hash = "36af8af24236732f8d018d9a49e209c556506544b9a42fa6405301e87530ee79"
+hash = "f6ae8f1cebb26aeb28e7af8f95d0258c50efd1406dd301512c7d6d5e14cdb2ad"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/marketstead_village.json"
-hash = "c0aadd01e6c1320177465823b4a045aa6272b12d478bc4b9995150db7280cc09"
+hash = "ae81d73960b8784f4e045ab982ddc2316b5657b6738ea0ff4a114797f63e00ea"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/mediterranean_village.json"
-hash = "7ffb99112ac11fcde5f6b7e8cc562731e10e76053ebf83f28d2035884c6b08f6"
+hash = "03b642bd013b95e5160b6dded52ff83be7e84cead831cbdbdca3e71b7532b469"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/mossy_mounds.json"
-hash = "55b9814380ffa2943ff61ed9206951016ac4bf70b623459bb7315d175a17edd2"
+hash = "192ca964ff8b1ed104b2e2cbfbf64a0faab2972026b83edfddede280dc8f0c86"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/oasis_village.json"
-hash = "8db85e3530dfe22aee6ebeb736b323cb77dae2e1bd334301581d1ed8d51818c7"
+hash = "7fef04b9f36c7a07a8e973ec0429ae83ac61671613ac968eeca4fdec77901787"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/quark/minka_village.json"
-hash = "39b516fffd1bae826e127ab55ba10c0ea54b772dee65bf004ae39feb5003ed59"
+hash = "3f5cd69a69d6257c365120a76403171dcdf2ababe59eeee37da287c73556521b"
 
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/tavern_village.json"
-hash = "9852c0f0da6869ff69c8e5faffc1b03b54df1ab0663ab08bfec59622c23113d7"
+hash = "5d18433e20856ca5c0b12bc8cfae77812d11462f8a0c3ca3773b81efa77f5a8e"
 
 [[files]]
 file = "kubejs/data/minersdelight/loot_modifiers/add_loot_abandoned_mineshaft.json"
