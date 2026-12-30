@@ -254,6 +254,10 @@ file = "kubejs/data/ad_astra/worldgen/structure_set/oil_well.json"
 hash = "0d56bac883f957decb8c6fead623d2d0b352470d7b35613108a027fe317fd3c6"
 
 [[files]]
+file = "kubejs/data/betterjungletemples/worldgen/structure_set/jungle_temples.json"
+hash = "cc99cf2c570c3ca1de0b8ad60e3b37a45bc617f3738a1a6468a2d97e5d76bc18"
+
+[[files]]
 file = "kubejs/data/create/worldgen/configured_feature/striated_ores_nether.json"
 hash = "516f237fa997470e6c7b990c1db0fe4afccbbca62fbbbc059d3c41927c822c6d"
 
@@ -380,6 +384,10 @@ hash = "3f5cd69a69d6257c365120a76403171dcdf2ababe59eeee37da287c73556521b"
 [[files]]
 file = "kubejs/data/integrated_villages/worldgen/structure/tavern_village.json"
 hash = "5d18433e20856ca5c0b12bc8cfae77812d11462f8a0c3ca3773b81efa77f5a8e"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/worldgen/structure_set/mangrove_hut.json"
+hash = "23f1ac59147843db844a4a32c2d02a6b37c8139ff2fc636b7b9753bc118e02b7"
 
 [[files]]
 file = "kubejs/data/minersdelight/loot_modifiers/add_loot_abandoned_mineshaft.json"
