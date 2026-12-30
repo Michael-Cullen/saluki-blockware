@@ -350,6 +350,10 @@ file = "kubejs/server_scripts/sbw_food.js"
 hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_lootr.js"
+hash = "3c4f51da49ab0f5942537fbc2ca2f7ab2504bebd0814b367f4067f3108c47396"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_wildlife.js"
 hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 
