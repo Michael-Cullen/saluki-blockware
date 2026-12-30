@@ -454,8 +454,36 @@ file = "kubejs/data/sbw/neoforge/biome_modifier/desert_camels.json"
 hash = "edae731cd80f8f3838343429764f411a0e3d5f7dbc79c5c917c2eb922c5f72d9"
 
 [[files]]
-file = "kubejs/data/sbw/structure/oil_site.nbt"
-hash = "db434b972502fa2d4a16c93a0b55238ec5dcb1187ec8494480d2e7a19cbe9d73"
+file = "kubejs/data/sbw/structure/oil_site/1.nbt"
+hash = "b889b3356839a7ea41a89520a17b61bd479e7f95b2d19bc22994bbe7f76bd8c4"
+
+[[files]]
+file = "kubejs/data/sbw/structure/oil_site/2.nbt"
+hash = "c3e30deea77a091cf066f167565a95767deb6a124333a4339bc54f3de9a92f69"
+
+[[files]]
+file = "kubejs/data/sbw/structure/oil_site/3.nbt"
+hash = "fd12b51010884acee7db4cd9a259749cf0bb28adeb04ba2b2fd97956d1f57966"
+
+[[files]]
+file = "kubejs/data/sbw/structure/oil_site/4.nbt"
+hash = "c314a91ddfe374ba51b7c0b992514c4261c41fbc478896c028826b3aaaa2f0d7"
+
+[[files]]
+file = "kubejs/data/sbw/structure/oil_site/5.nbt"
+hash = "2117707c8bbe8160b4c5da91c9ab7969a041d2d33c740c204c5ee21d1da1cb8a"
+
+[[files]]
+file = "kubejs/data/sbw/structure/oil_site/6.nbt"
+hash = "fd0db9ee1e6639a512229d6339f08b08299c59a2c29544a917a5a6cb083340a3"
+
+[[files]]
+file = "kubejs/data/sbw/structure/oil_site/7.nbt"
+hash = "49812297bf2b41bc68b0b674dfbeb277d186c776291b2291755b99e2022ab41b"
+
+[[files]]
+file = "kubejs/data/sbw/structure/oil_site/8.nbt"
+hash = "d4935cf9914b03d83d5d95cb9f517b9a3501ed7944acf58264f1fdb1b5002e34"
 
 [[files]]
 file = "kubejs/data/sbw/structure/quarry.nbt"
@@ -468,6 +496,10 @@ hash = "35628a383a49692fba70feb39b6efe376746a91223197d0474be2a704e679b9a"
 [[files]]
 file = "kubejs/data/sbw/tags/item/simple_meals.json"
 hash = "c30c9d7017cfbb1ee69762ee3b7ac31a198e508c23d32958b42d5de2f6fc810a"
+
+[[files]]
+file = "kubejs/data/sbw/tags/worldgen/biome/has_oil.json"
+hash = "94635422aabe38b80a3713c3b54b8dd8a8596d9c5cde2538843073770983a352"
 
 [[files]]
 file = "kubejs/data/sbw/tags/worldgen/biome/has_site.json"
@@ -515,7 +547,7 @@ hash = "e6bd99a85e66263bf4b99aa0c8341099cefa0e66da1dec5b86a42cfd162afb6f"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure/oil_site.json"
-hash = "13ff8f8e950e502d9a9cd3ed7c0802afc93d9e3faded4102f43437451a9875ea"
+hash = "f8c75023ba807d1b3f86e033112767d440d4c6b6a8347dde40297470a9125f6d"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/oil_site.json"
@@ -559,7 +591,7 @@ hash = "a667e8b044a72b19bf61bbc918ae7f56c119a01e8ea5e2e6fe2344095926a989"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/template_pool/oil_site.json"
-hash = "93c9dcc9c38f3a4550f5823f625fa4b6679f9387e6c706e2abe32e43da29c243"
+hash = "0d9a4390e51516e8d2da4ee2869cda7c9fadfe75b4211a446171a778eebc6dd6"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/template_pool/quarry/coal.json"
