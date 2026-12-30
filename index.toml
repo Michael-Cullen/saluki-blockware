@@ -10,6 +10,11 @@ file = "config/emi_ores-client.json"
 hash = "2591819596737fc3225362de41f1ae4dacc28c8889c5931384eb5d713ac69f39"
 
 [[files]]
+file = "config/euphoria_patcher/settings.toml"
+hash = "ce12a28592b4eb23763ebebaf9cf2e159df64b96f9261dbe76369f8f97b8659d"
+preserve = true
+
+[[files]]
 file = "config/ftbchunks-client.snbt"
 hash = "81cbb22eae32009befee8105bf779a4389eaa870a6a037efafd6c3ce8af58010"
 
@@ -469,6 +474,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "bf615dd658ed81b7ace04f64d533831217e1c7e36025feafd01bf83df315c04f"
 metafile = true
 
 [[files]]
