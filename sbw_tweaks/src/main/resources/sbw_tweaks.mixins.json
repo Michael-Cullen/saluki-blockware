@@ -8,6 +8,7 @@
   "client": [
     "client.ClientRecipeBookMixin",
     "client.ImageButtonMixin",
+    "client.IrisBlockListMixin",
     "client.RecipeBookComponentMixin",
     "client.SoundEngineMixin"
   ],
