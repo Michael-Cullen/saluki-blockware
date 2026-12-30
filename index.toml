@@ -354,6 +354,10 @@ file = "kubejs/server_scripts/sbw_food.js"
 hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_vertical_planks.js"
+hash = "1055d915c7393e4044034f33853b343f6280c07de406589e667aa4ba56872a98"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_wildlife.js"
 hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 
