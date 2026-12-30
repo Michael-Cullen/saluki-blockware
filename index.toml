@@ -1023,7 +1023,7 @@ hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_loot.js"
-hash = "e41b43007b908dd4f7cf639253bff63ab193c0af9079e59445cb500f928a70ef"
+hash = "e584849811a2aec80b2f9c7d12f06ff31605065eb61f8d09142993403f78f67e"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_wildlife.js"
