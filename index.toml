@@ -167,7 +167,7 @@ hash = "9cd817af55497c5a4113957a961e5e772282f59b115dbd27d7bb3c4ddc7b27c9"
 
 [[files]]
 file = "kubejs/assets/sbw/models/block/andesite_frame_open.json"
-hash = "7e57730e70104dd51a5dc1aad534e4c37e5c00e56e7691852373637874132b37"
+hash = "0b4ea49cb1780705c3c63266f8ca500a9f17c6faf701c66116a0aac8a41863b4"
 
 [[files]]
 file = "kubejs/assets/sbw/models/block/copper_frame_open.json"
@@ -207,27 +207,27 @@ hash = "50b068e07b4bf235705c19b77da49fdbbc7e98ddc0a46f1c6659cca98c963904"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/axial_mechanism.png"
-hash = "ebfbe92f40e925d0f573bb90c2d5594bf89ab53839625eb54c3bed19a36e7263"
+hash = "da0be99a47e4e33e268e82c20bff833d4ec9f4f98520577f36e2a0bddae6d730"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/hardened_mechanism.png"
-hash = "dc0f5cfe6682a54c0455559be28cfbc3872f6fba964ca5325fb7a2efd795d764"
+hash = "1ee1c5555eccd1a56275e78f7f08feedfd81b2a431128516b14e6b5923be0ebd"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/hydraulic_mechanism.png"
-hash = "ba5b1dba53a20e70f679604f9c1bd630ef6ee20f5a5c982408b773585b16e8f0"
+hash = "9135968b8f824db07d48c5107ed2b4bc2d89a3d6fb2cda8e725072aa4d2557ce"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/incomplete_axial_mechanism.png"
-hash = "793c1323329ed7e91d0f0e187fc08b87e9c0117a01d2039fc3629277efb7e7e7"
+hash = "a0acf58d0282eeaa2ad1771145d32e4dc0df5179d2991ffef37f60a268ec1bdd"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/incomplete_hardened_mechanism.png"
-hash = "237af56cead2d92e62b428c4de115ba939b24710101cf888836f8effd231368b"
+hash = "4f614be44b8a008497f8e6f27a08228b19756a5107dafac256c68be386bef6b3"
 
 [[files]]
 file = "kubejs/assets/sbw/textures/item/incomplete_hydraulic_mechanism.png"
-hash = "43664e7bd708c813de717b5987bfaa85d1a4c10f9f2a304fbc0616a54128010f"
+hash = "46244412bc44abe3aca4c00d1fb23607e09cb0340e5132ab022243dc86c72ebd"
 
 [[files]]
 file = "kubejs/config/defaultoptions.txt"
@@ -291,7 +291,7 @@ hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
-hash = "e1683a59a5cecb68763b3a3b4eb22969d701da93100e1b14df2c62cdef75d162"
+hash = "ace52f93a2419b97a4347286e9d32bdae8893aacfb3669335ac86f68f0652eb9"
 
 [[files]]
 file = "mods/ad-astra.pw.toml"
