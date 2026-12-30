@@ -1,0 +1,6 @@
+{
+  "scanner_icon_item": "tfmg:crude_oil_bucket",
+  "map_icon_item": "tfmg:crude_oil_bucket",
+  "structure": "sbw:oil_site",
+  "dimension": "minecraft:overworld"
+}
