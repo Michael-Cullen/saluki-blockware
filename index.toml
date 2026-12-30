@@ -131,7 +131,7 @@ hash = "d0c63ef265ae5b2ebbfff136bc50d3eeee93698eee1d2f4b89c795f7664b49b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "835fc2a9c586c0a5872e845d718109e166f2e6d68267dbc5be44ce1e32bcc5ca"
+hash = "1061ca41a021b7d8049a2fd9def5746f5b5e14c432fa342092d38b06b9f02e4d"
 
 [[files]]
 file = "config/gravestone-server.toml"
@@ -638,6 +638,10 @@ file = "kubejs/data/sbw/loot_table/finds/zombie_dungeon.json"
 hash = "0f827aa2115363a527f59261298441fac61bb4a46f6ba73ac971f6e496409c77"
 
 [[files]]
+file = "kubejs/data/sbw/loot_table/homes/ancient_temple.json"
+hash = "652e8b42ae644edc7fc7509cd4b29778840a901f4016d62d41e45623bea45059"
+
+[[files]]
 file = "kubejs/data/sbw/loot_table/homes/buried_treasure.json"
 hash = "628e6d43103130dbcf36d1447cec3ba33ef50be12eaa4efaa9c02faf15c241c5"
 
@@ -659,7 +663,7 @@ hash = "435def3530e694e93f0e4cf6c56ccc18d6114cdde757a0dbcb62a4ae7535db99"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/homes/mineshaft.json"
-hash = "17d9d05cb60ab5cb91a129a920eb00a8c066304d76dd9528c879032a1ee2d213"
+hash = "c663406d6cce3c82b99f67c90d4aaeb342a5cac3c6e5e38daea58492af571b05"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/homes/ocean_ruin.json"
@@ -803,7 +807,7 @@ hash = "ccecbd3e0853e3f1c7072af8b6cf12daa43754c0f1fe46001aaa9f5435f90999"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/themes/seeds.json"
-hash = "7e60f79801fdcb5de74bf2036ea12691188c8b7d2a50015da35126de276294a9"
+hash = "a2cf0fb6f5e2b7df7578afdfea5d63acdda517cc0313eab3d41788bda890741e"
 
 [[files]]
 file = "kubejs/data/sbw/loot_table/themes/wildlife.json"
@@ -1019,7 +1023,7 @@ hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_loot.js"
-hash = "c0ad0c2cd58e3e8affd31c5fbba63d38a590d63403876732aa01b76254358823"
+hash = "e41b43007b908dd4f7cf639253bff63ab193c0af9079e59445cb500f928a70ef"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_wildlife.js"
