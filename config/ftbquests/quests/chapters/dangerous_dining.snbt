@@ -1,0 +1,2756 @@
+{
+	autofocus_id: "2D2DAD77E16C8C30"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dangerous_dining"
+	group: "51187CE7A93D9FA1"
+	icon: {
+		count: 1
+		id: "dungeonsdelight:monster_pot"
+	}
+	id: "2B9B40E225BF8333"
+	images: [
+		{
+			height: 0.5d
+			id: "419EDA81F5AA8134"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 4.717d
+			x: -1.492d
+			y: -1.25d
+		}
+		{
+			height: 0.6d
+			id: "3E0B27CAA50DF09E"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.45d
+			x: -0.625d
+			y: 2.0d
+		}
+		{
+			height: 0.3d
+			id: "6634CE85B0C6EA82"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 3.0d
+		}
+		{
+			height: 0.3d
+			id: "061CC648C433E23C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 4.0d
+		}
+		{
+			height: 0.3d
+			id: "4C590E790AD9EF6D"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 5.0d
+		}
+		{
+			height: 0.3d
+			id: "6F578AA4EB9816EB"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 6.0d
+		}
+		{
+			height: 0.3d
+			id: "50AC9BDDE54A32D4"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 7.0d
+		}
+		{
+			height: 0.3d
+			id: "3E334E124099CB15"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 8.0d
+		}
+		{
+			height: 0.6d
+			id: "6EC906A2A03140D8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 5.383d
+			x: -1.159d
+			y: 9.5d
+		}
+		{
+			height: 0.3d
+			id: "596BD2FE9289F798"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 10.5d
+		}
+		{
+			height: 0.3d
+			id: "2A18BAAD9E95D718"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 11.5d
+		}
+		{
+			height: 0.3d
+			id: "3EE74D7CBFC8FAC3"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 12.5d
+		}
+		{
+			height: 0.3d
+			id: "365B30EC5927B4EE"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 13.5d
+		}
+		{
+			height: 0.3d
+			id: "321139F4E02C9C96"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 14.5d
+		}
+		{
+			height: 0.3d
+			id: "79EEBFC5EA77F6E0"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 15.5d
+		}
+		{
+			height: 0.6d
+			id: "3E923FBC82216A48"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 6.983d
+			x: -0.359d
+			y: 17.0d
+		}
+		{
+			height: 0.3d
+			id: "39317DD9B8D634C9"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 18.0d
+		}
+		{
+			height: 0.3d
+			id: "3698C09FD2384F9B"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 19.0d
+		}
+		{
+			height: 0.3d
+			id: "2EFD5D75A2EE10ED"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 20.0d
+		}
+		{
+			height: 0.3d
+			id: "2E0F065BDD93F5CC"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 21.0d
+		}
+		{
+			height: 0.3d
+			id: "3AC42C11F488BEF8"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 22.0d
+		}
+		{
+			height: 0.3d
+			id: "7D9418CCF872F16C"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 23.0d
+		}
+		{
+			height: 0.3d
+			id: "29BDEC07B23FCEA1"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_on_image: true
+			text_shadow: true
+			width: 3.2d
+			x: -2.25d
+			y: 24.0d
+		}
+		{
+			dev: true
+			height: 1.2d
+			id: "3A957B3A29E8CB98"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.05d
+			x: 16.0d
+			y: 1.1d
+		}
+		{
+			dev: true
+			height: 0.9d
+			id: "396B28C7270FA1B6"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.917d
+			x: 16.0d
+			y: 2.75d
+		}
+		{
+			dev: true
+			height: 1.5d
+			id: "77E73DE6A34E14BD"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 7.117d
+			x: 16.0d
+			y: 4.55d
+		}
+		{
+			dev: true
+			height: 0.6d
+			id: "4FFC77D2C7538D97"
+			image: "sbw:textures/gui/blank.png"
+			rotation: 0.0d
+			text_h_align: "start"
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "start"
+			width: 6.55d
+			x: 16.0d
+			y: 6.2d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5475E265C69880B5"
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "01399053CF1B052F"
+					item: {
+						count: 1
+						id: "dungeonsdelight:monster_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "minecraft:book"
+			}
+			id: "2D2DAD77E16C8C30"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "6C217221D696D99B"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "mynethersdelight:bullet_pepper"
+			}
+			id: "54F1C6D3227F72D8"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "49F6DD9D09C1CA84"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "ends_delight:chorus_succulent"
+			}
+			id: "3B69E4E070303A51"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "1067DCCCD86BC560"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				count: 1
+				id: "dungeonsdelight:rotbulb"
+			}
+			id: "7ED038893AA7C545"
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					id: "05C84333F8C3EC61"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "13F8EAC580F69C6A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "68CC4CFD8AD16042"
+					item: {
+						count: 1
+						id: "mynethersdelight:cooked_loin"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "3E3A6AC20EDCBBC6"
+			size: 0.75d
+			tasks: [
+				{
+					id: "69DB7062055FDA3B"
+					item: {
+						count: 1
+						id: "mynethersdelight:roasted_sausage"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			id: "4DDAAB534926DAC4"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3D17CC1862E8B90C"
+					item: {
+						count: 1
+						id: "mynethersdelight:boiled_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "357EE6E9FA994DCF"
+			size: 0.75d
+			tasks: [
+				{
+					id: "633FE05350E9D5C8"
+					item: {
+						count: 1
+						id: "dungeonsdelight:fried_ghast_calamari"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "3261C1A67C06BDE4"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5392F9C70D610DF2"
+					item: {
+						count: 1
+						id: "mynethersdelight:toasts"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			id: "7C6CD91D180C04D7"
+			size: 0.75d
+			tasks: [
+				{
+					id: "10D27B271BB7E25F"
+					item: {
+						count: 1
+						id: "mynethersdelight:stuffed_pepper"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "6EC0A86BA649A28A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "248A3004BE234C4A"
+					item: {
+						count: 1
+						id: "mynethersdelight:bacon-wrapped_sausage_on_a_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "15DB947E75A0A0B7"
+			size: 0.75d
+			tasks: [
+				{
+					id: "49083F9D1FE19615"
+					item: {
+						count: 1
+						id: "mynethersdelight:red_loin_on_a_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "36B6EC7944EF992D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "680F1715FC465B4E"
+					item: {
+						count: 1
+						id: "mynethersdelight:nether_burger"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			id: "492FEB25EAB9F115"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7F4EFFB70A07B1D0"
+					item: {
+						count: 1
+						id: "mynethersdelight:burnt_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			id: "5E9285EA7674EEBF"
+			size: 0.75d
+			tasks: [
+				{
+					id: "578249205A3776A8"
+					item: {
+						count: 1
+						id: "mynethersdelight:chilidog"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			id: "2815910451253FF0"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6D4250F02FA85A36"
+					item: {
+						count: 1
+						id: "mynethersdelight:scotch_eggs"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "6636BD4C449BC7C5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "50B52B3B23C17C53"
+					item: {
+						count: 1
+						id: "mynethersdelight:spicy_cotton"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			id: "557FE1942E3C84E7"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7F05628D0C0CB2FA"
+					item: {
+						count: 1
+						id: "mynethersdelight:spicy_skewer"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "121AA7E873111C7C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1507CA9271213935"
+					item: {
+						count: 1
+						id: "mynethersdelight:deviled_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			id: "1808BE28075EBF95"
+			size: 0.75d
+			tasks: [
+				{
+					id: "10736168EF675DC6"
+					item: {
+						count: 1
+						id: "mynethersdelight:crimson_stroganoff"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "2CE77F55B2B3BC66"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4C48CDD03961F282"
+					item: {
+						count: 1
+						id: "mynethersdelight:egg_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "07FEE8A50FC8F298"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1047C2091A502115"
+					item: {
+						count: 1
+						id: "mynethersdelight:spicy_hoglin_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			id: "6A45252C99479183"
+			size: 0.75d
+			tasks: [
+				{
+					id: "73DB4B28E7359BEA"
+					item: {
+						count: 1
+						id: "mynethersdelight:rock_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			id: "5845F4F5DAB7F1E9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "71E1F0B228DB0B38"
+					item: {
+						count: 1
+						id: "mynethersdelight:strider_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			id: "7937D3425FA56A48"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6921F98A9BC59947"
+					item: {
+						count: 1
+						id: "mynethersdelight:spicy_noodle_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			id: "34ED3E8E5AA89D3A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5178A1E2E3E61CBF"
+					item: {
+						count: 1
+						id: "mynethersdelight:spicy_curry"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			id: "4E59C609114DCD2F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "34EAF9EB5FC7C54E"
+					item: {
+						count: 1
+						id: "mynethersdelight:sausage_and_potatoes"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "5AD6470281B2F86C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2B2050CCD0BA3634"
+					item: {
+						count: 1
+						id: "mynethersdelight:bleeding_tartar"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			id: "4B90F676C4F9039D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1E66E267A3A0EB47"
+					item: {
+						count: 1
+						id: "mynethersdelight:strider_with_grilled_fungus"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			id: "757D6F8BFE33A515"
+			size: 0.75d
+			tasks: [
+				{
+					id: "63AA962DA339DEC8"
+					item: {
+						count: 1
+						id: "mynethersdelight:fries_ghasta"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			id: "61C735AF0010C042"
+			size: 0.75d
+			tasks: [
+				{
+					id: "675971659F00E28F"
+					item: {
+						count: 1
+						id: "mynethersdelight:hot_wings"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "0F1D15DBE9FCA2A4"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7787FD106186D053"
+					item: {
+						count: 1
+						id: "mynethersdelight:fried_hoglin_chop"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "38C0E44C387A03FD"
+			size: 0.75d
+			tasks: [
+				{
+					id: "794344EA6902B74B"
+					item: {
+						count: 1
+						id: "mynethersdelight:ghast_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			id: "45793D8EDA9F009E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5B0B9112829B5BC3"
+					item: {
+						count: 1
+						id: "mynethersdelight:twisted_ghasta"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			id: "4D85F52C9B41D568"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3A84D9C739314A15"
+					item: {
+						count: 1
+						id: "mynethersdelight:giant_takoyaki"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "1645065B0DE2ACC7"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6502F6CAFFA04AAA"
+					item: {
+						count: 1
+						id: "mynethersdelight:breakfast_sampler"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			id: "04871C4AFA02C375"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5BC0C34079ED0A6D"
+					item: {
+						count: 1
+						id: "mynethersdelight:blue_tenderloin_steak"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			id: "67CCD12AF1E3EFAD"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3213BE6D259F86FD"
+					item: {
+						count: 1
+						id: "mynethersdelight:dried_ghast_with_milk"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "30E754D369A4C104"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7AC124C4286533FE"
+					item: {
+						count: 1
+						id: "mynethersdelight:tear_popsicle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			id: "2104B249DA81E727"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5F8E10FEEECE118A"
+					item: {
+						count: 1
+						id: "mynethersdelight:hot_cream"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			id: "2D54DA9FFF300105"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1E6B575E552263D2"
+					item: {
+						count: 1
+						id: "mynethersdelight:sizzling_pudding"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			id: "6FE9B47C64AEEBDB"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3B51095B625A3CE4"
+					item: {
+						count: 1
+						id: "mynethersdelight:striderloaf"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "6D95ECA0C36F208C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4E0F02BEBAB61A71"
+					item: {
+						count: 1
+						id: "mynethersdelight:bread_loaf"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "582E1672BBDC8CD1"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6B863ECAB392ABEE"
+					item: {
+						count: 1
+						id: "mynethersdelight:magma_cake_block"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			id: "11BCBFAFE7A27EDF"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0C434828CB951C44"
+					item: {
+						count: 1
+						id: "mynethersdelight:ghasta_with_cream"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			id: "4055F863D231C7F0"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2B7126BC76D37624"
+					item: {
+						count: 1
+						id: "mynethersdelight:roast_stuffed_hoglin"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			id: "46C892452A3C9D9F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4EC72B006AB3474A"
+					item: {
+						count: 1
+						id: "ends_delight:dried_endermite_meat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			id: "4A1A7917F66F6085"
+			size: 0.75d
+			tasks: [
+				{
+					id: "24B99E3DEFE12CCB"
+					item: {
+						count: 1
+						id: "ends_delight:roasted_shulker_meat"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			id: "20C204B3C4A97E7D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "04925F53CEB704B4"
+					item: {
+						count: 1
+						id: "ends_delight:shulker_omelette"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			id: "31E8265923F0BE2C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3FF7FB39B21F2CE5"
+					item: {
+						count: 1
+						id: "ends_delight:smoked_dragon_leg"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			id: "0E3C54E1351400EA"
+			size: 0.75d
+			tasks: [
+				{
+					id: "18B9716A0A8CE5EB"
+					item: {
+						count: 1
+						id: "ends_delight:ender_sausage"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			id: "130B97C2C0777B09"
+			size: 0.75d
+			tasks: [
+				{
+					id: "46679C1DB9490F27"
+					item: {
+						count: 1
+						id: "ends_delight:fried_dragon_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			id: "792993139EF7EEA9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2C5D538E8F0C4E92"
+					item: {
+						count: 1
+						id: "ends_delight:shulker_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			id: "5C119CFFD4D47266"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5EF2236F2B7F55F3"
+					item: {
+						count: 1
+						id: "ends_delight:enderman_gristle_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 11.5d
+		}
+		{
+			id: "4834F3B9E9327218"
+			size: 0.75d
+			tasks: [
+				{
+					id: "654BA4280D031475"
+					item: {
+						count: 1
+						id: "ends_delight:ender_congee"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 11.5d
+		}
+		{
+			id: "229F28B2331C5949"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2FE40539D39699A3"
+					item: {
+						count: 1
+						id: "ends_delight:ender_noodle"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			id: "24EACF1ADA659A48"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5EE607240CABEF23"
+					item: {
+						count: 1
+						id: "ends_delight:dragon_breath_and_chorus_soup"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 11.5d
+		}
+		{
+			id: "1874101225843B2A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0D388AE342DEDAAA"
+					item: {
+						count: 1
+						id: "ends_delight:stir_fried_shulker_meat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			id: "2E22EA464773EC00"
+			size: 0.75d
+			tasks: [
+				{
+					id: "11749E0F62E0F323"
+					item: {
+						count: 1
+						id: "ends_delight:end_mixed_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 12.5d
+		}
+		{
+			id: "08C192698CC4810C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "250F5ACBF607B0A9"
+					item: {
+						count: 1
+						id: "ends_delight:assorted_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			id: "469B87CC9EB09463"
+			size: 0.75d
+			tasks: [
+				{
+					id: "44E2C11A216C88A9"
+					item: {
+						count: 1
+						id: "ends_delight:end_barbecue_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 12.5d
+		}
+		{
+			id: "32EBC1CBF5B9CD9A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4B587472B98C7DC7"
+					item: {
+						count: 1
+						id: "ends_delight:roasted_dragon_steak"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			id: "41D0B0D9113A0C5E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2ECAB647D2BD1254"
+					item: {
+						count: 1
+						id: "ends_delight:ender_bamboo_rice"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 12.5d
+		}
+		{
+			id: "7B38D72EFEED13C7"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1CE4D98EDBD0A2D9"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_cookie"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			id: "6D1BC971C9AE1C96"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6BF71C4A91F35962"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_fruit_popsicle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 13.5d
+		}
+		{
+			id: "7B4B9B987BEB5D1F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "48DA1985916A3399"
+					item: {
+						count: 1
+						id: "ends_delight:stuffed_rice_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			id: "7D9828EDC8D155FB"
+			size: 0.75d
+			tasks: [
+				{
+					id: "69D4DEB6F38F457A"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_flower_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			id: "16E98EE0F2B0EAF3"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6DD0F94BAA95DD5F"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_fruit_wine"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			id: "17B46993FCEFE35A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1192915213EEA02B"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_fruit_milk_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 14.5d
+		}
+		{
+			id: "67AF50196A4CE206"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3AFBABA8F1DB7DC7"
+					item: {
+						count: 1
+						id: "ends_delight:bubble_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 14.5d
+		}
+		{
+			id: "544BEB389C4BB21C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4ABB76BC9F316365"
+					item: {
+						count: 1
+						id: "ends_delight:dragon_breath_soda"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 14.5d
+		}
+		{
+			id: "3B5AC6249EF003E6"
+			size: 0.75d
+			tasks: [
+				{
+					id: "429D1026BFB47E2F"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_flower_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 14.5d
+		}
+		{
+			id: "0A5F36265E0F01EA"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5A482DB29C4CE712"
+					item: {
+						count: 1
+						id: "ends_delight:chorus_fruit_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			id: "3222269ED9665837"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6742E7ECB429C413"
+					item: {
+						count: 1
+						id: "ends_delight:grilled_shulker_block"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 15.5d
+		}
+		{
+			id: "641FB12B063B7317"
+			size: 0.75d
+			tasks: [
+				{
+					id: "29809DA16CA5FAFF"
+					item: {
+						count: 1
+						id: "ends_delight:dragon_leg_with_sauce_block"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 15.5d
+		}
+		{
+			id: "625031B6EFB92641"
+			size: 0.75d
+			tasks: [
+				{
+					id: "67F05D1147561D19"
+					item: {
+						count: 1
+						id: "ends_delight:dragon_meat_stew_block"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 15.5d
+		}
+		{
+			id: "234C9E6A7EF92B21"
+			size: 0.75d
+			tasks: [
+				{
+					id: "16DC3A79A3B4F566"
+					item: {
+						count: 1
+						id: "ends_delight:steamed_dragon_egg_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 15.5d
+		}
+		{
+			id: "0CBFC429C1097B90"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4A679B9B0FA05808"
+					item: {
+						count: 1
+						id: "dungeonsdelight:smoked_spider_meat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			id: "3D8AF086D86B4E93"
+			size: 0.75d
+			tasks: [
+				{
+					id: "77C0EA54DCBAB3D3"
+					item: {
+						count: 1
+						id: "dungeonsdelight:cooked_sniffer_shank"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 18.0d
+		}
+		{
+			id: "27E9BC0FAFD93CE6"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0EFB6240865C87D8"
+					item: {
+						count: 1
+						id: "dungeonsdelight:soft_serve_sniffer_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			id: "6BCB9AFD092AE658"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1C3BD9C77BD19D50"
+					item: {
+						count: 1
+						id: "dungeonsdelight:cooked_snifferwurst"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 18.0d
+		}
+		{
+			id: "72CBF22B6007E037"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3AC7DCF0E2974C38"
+					item: {
+						count: 1
+						id: "dungeonsdelight:soaked_skewer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			id: "7FD37EC3549814AD"
+			size: 0.75d
+			tasks: [
+				{
+					id: "53A846B2CE403C2C"
+					item: {
+						count: 1
+						id: "dungeonsdelight:sculk_apple"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 19.0d
+		}
+		{
+			id: "2A6048769F064C7D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "28B126A59B36E731"
+					item: {
+						count: 1
+						id: "dungeonsdelight:wispy_rice_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 19.0d
+		}
+		{
+			id: "69AF74E1385186AF"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4E1BBF4DB66C177F"
+					item: {
+						count: 1
+						id: "dungeonsdelight:chicken_jockey_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 19.0d
+		}
+		{
+			id: "57D20E8C81DF9891"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6B99AEDBF60FE85A"
+					item: {
+						count: 1
+						id: "dungeonsdelight:croak_monster"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 19.0d
+		}
+		{
+			id: "78C048556AD42FD8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0806C62BC516DB3A"
+					item: {
+						count: 1
+						id: "dungeonsdelight:ghast_roll"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 19.0d
+		}
+		{
+			id: "1E8993494F5CAFA5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1B2DEF965E7F3FDE"
+					item: {
+						count: 1
+						id: "dungeonsdelight:malicious_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 19.0d
+		}
+		{
+			id: "167500820F2C6B00"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0748BA51252E3C81"
+					item: {
+						count: 1
+						id: "dungeonsdelight:snuffledog"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 19.0d
+		}
+		{
+			id: "2F71E3B38E230C72"
+			size: 0.75d
+			tasks: [
+				{
+					id: "634321F72CC025D1"
+					item: {
+						count: 1
+						id: "dungeonsdelight:monster_burger"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 19.0d
+		}
+		{
+			id: "1612323B308F6235"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4576C4D5D19D9B19"
+					item: {
+						count: 1
+						id: "dungeonsdelight:poi"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			id: "35A4D5F880C88ACB"
+			size: 0.75d
+			tasks: [
+				{
+					id: "21D47FC0EEB861A5"
+					item: {
+						count: 1
+						id: "dungeonsdelight:rubaboo"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 20.0d
+		}
+		{
+			id: "4A00F828DCA47026"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4562C4AA655ACC61"
+					item: {
+						count: 1
+						id: "dungeonsdelight:salt_soaked_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 20.0d
+		}
+		{
+			id: "0B323DD4A26728B2"
+			size: 0.75d
+			tasks: [
+				{
+					id: "687B693379D0DED1"
+					item: {
+						count: 1
+						id: "dungeonsdelight:spider_salmagundi"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 20.0d
+		}
+		{
+			id: "3CDA40A938CCA6C3"
+			size: 0.75d
+			tasks: [
+				{
+					id: "74EDB2B4B343DDAE"
+					item: {
+						count: 1
+						id: "dungeonsdelight:spider_bisque"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 20.0d
+		}
+		{
+			id: "7F062C1D3F7F9688"
+			size: 0.75d
+			tasks: [
+				{
+					id: "65CF3D8D3B705A61"
+					item: {
+						count: 1
+						id: "dungeonsdelight:ghoulash"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 20.0d
+		}
+		{
+			id: "11CE7D3DFDB64482"
+			size: 0.75d
+			tasks: [
+				{
+					id: "26C907F2C72DF49A"
+					item: {
+						count: 1
+						id: "dungeonsdelight:sinigang"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 20.0d
+		}
+		{
+			id: "35BAAEA58D0743B8"
+			size: 0.75d
+			tasks: [
+				{
+					id: "703502CA7E11C0AC"
+					item: {
+						count: 1
+						id: "dungeonsdelight:shiokara"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 20.0d
+		}
+		{
+			id: "262D0AA701D3EB22"
+			size: 0.75d
+			tasks: [
+				{
+					id: "30BDFF6E2D838701"
+					item: {
+						count: 1
+						id: "dungeonsdelight:chloropasta"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 20.0d
+		}
+		{
+			id: "60EF5FC0121A73A5"
+			size: 0.75d
+			tasks: [
+				{
+					id: "265189DBE0FF731A"
+					item: {
+						count: 1
+						id: "dungeonsdelight:devilish_eggs"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			id: "58DEBC2A82FA2939"
+			size: 0.75d
+			tasks: [
+				{
+					id: "08C093BB0C451191"
+					item: {
+						count: 1
+						id: "dungeonsdelight:gelled_salad"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 21.0d
+		}
+		{
+			id: "4C9282D1031916BC"
+			size: 0.75d
+			tasks: [
+				{
+					id: "741D18C2C54CFF59"
+					item: {
+						count: 1
+						id: "dungeonsdelight:haggis"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 21.0d
+		}
+		{
+			id: "7CB314175FE305C9"
+			size: 0.75d
+			tasks: [
+				{
+					id: "78AD4FA46FA99F31"
+					item: {
+						count: 1
+						id: "dungeonsdelight:brains_in_a_brick"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 21.0d
+		}
+		{
+			id: "4A54FE7C6CEDED69"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4F3B2B9DB50B4D71"
+					item: {
+						count: 1
+						id: "dungeonsdelight:rot_roast"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 21.0d
+		}
+		{
+			id: "245B2F98FE461BF7"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0F7804863181F6A3"
+					item: {
+						count: 1
+						id: "dungeonsdelight:wardenzola"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 21.0d
+		}
+		{
+			id: "360E13D1055CDE95"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1B201931B19A6A34"
+					item: {
+						count: 1
+						id: "dungeonsdelight:au_rotten_potatoes"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 21.0d
+		}
+		{
+			id: "66D6F22D238F14CA"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3D36C3A761156EF5"
+					item: {
+						count: 1
+						id: "dungeonsdelight:silverfish_fried_rice"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 21.0d
+		}
+		{
+			id: "34209062CB4CA3BA"
+			size: 0.75d
+			tasks: [
+				{
+					id: "04D8F2DBF4FFE185"
+					item: {
+						count: 1
+						id: "dungeonsdelight:bloated_baked_potato"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 21.0d
+		}
+		{
+			id: "6EEAE8233DE96802"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5BD5A1489520B3B5"
+					item: {
+						count: 1
+						id: "dungeonsdelight:poisonous_poutine"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 21.0d
+		}
+		{
+			id: "1F52325C3D440580"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0A27ABEE24854ACB"
+					item: {
+						count: 1
+						id: "dungeonsdelight:terrine_loaf"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 21.0d
+		}
+		{
+			id: "74381D811FDACAB4"
+			size: 0.75d
+			tasks: [
+				{
+					id: "77C6855AECBDD708"
+					item: {
+						count: 1
+						id: "dungeonsdelight:gyudon"
+					}
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 21.0d
+		}
+		{
+			id: "1AD4EFB557385E95"
+			size: 0.75d
+			tasks: [
+				{
+					id: "06245BB9FBB177F5"
+					item: {
+						count: 1
+						id: "dungeonsdelight:cob_n_candy"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			id: "4A8F08D76EA11A88"
+			size: 0.75d
+			tasks: [
+				{
+					id: "30F2E16AEB553930"
+					item: {
+						count: 1
+						id: "dungeonsdelight:spider_tanghulu"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 22.0d
+		}
+		{
+			id: "4A90268AADF31F2D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "75E91E2D11C611F5"
+					item: {
+						count: 1
+						id: "dungeonsdelight:slicorice"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 22.0d
+		}
+		{
+			id: "37E3AA9F292C4E12"
+			size: 0.75d
+			tasks: [
+				{
+					id: "59E496FE2331901B"
+					item: {
+						count: 1
+						id: "dungeonsdelight:bubblegunk"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 22.0d
+		}
+		{
+			id: "30C801DFF7047027"
+			size: 0.75d
+			tasks: [
+				{
+					id: "57D156AEC728C008"
+					item: {
+						count: 1
+						id: "dungeonsdelight:rotpop"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 22.0d
+		}
+		{
+			id: "1EE88D614A320677"
+			size: 0.75d
+			tasks: [
+				{
+					id: "2AE63DBE82874A0D"
+					item: {
+						count: 1
+						id: "dungeonsdelight:amethyst_rock_candy"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 22.0d
+		}
+		{
+			id: "14BE5DB58FCE439D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "74699C8141375967"
+					item: {
+						count: 1
+						id: "dungeonsdelight:monster_muffin"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 22.0d
+		}
+		{
+			id: "4FE859E5D120A25A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1D603B188E789BFB"
+					item: {
+						count: 1
+						id: "dungeonsdelight:marshbellow"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 22.0d
+		}
+		{
+			id: "24292C09F1EDEF5C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4769EDBD3C18E45C"
+					item: {
+						count: 1
+						id: "dungeonsdelight:jelly_beans"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 22.0d
+		}
+		{
+			id: "0E7659F25962F056"
+			size: 0.75d
+			tasks: [
+				{
+					id: "54BA91D44E90A1B4"
+					item: {
+						count: 1
+						id: "dungeonsdelight:breeze_cream_cone"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 22.0d
+		}
+		{
+			id: "56101024A886205E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4399695A0356DD3F"
+					item: {
+						count: 1
+						id: "dungeonsdelight:echo_rock_candy"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 22.0d
+		}
+		{
+			id: "595309E92966EADC"
+			size: 0.75d
+			tasks: [
+				{
+					id: "6BCDF5E568FEE6DC"
+					item: {
+						count: 1
+						id: "dungeonsdelight:taro_milk_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 23.0d
+		}
+		{
+			id: "4F3B6741E396E0CE"
+			size: 0.75d
+			tasks: [
+				{
+					id: "1F302189CB72F5E6"
+					item: {
+						count: 1
+						id: "dungeonsdelight:necronog"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 23.0d
+		}
+		{
+			id: "368046419156835B"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0A3D29C11F628C15"
+					item: {
+						count: 1
+						id: "dungeonsdelight:putrid_spice_latte"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 23.0d
+		}
+		{
+			id: "4B9663E64AD81397"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3609F0ECABAB5B87"
+					item: {
+						count: 1
+						id: "dungeonsdelight:spider_bubble_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 23.0d
+		}
+		{
+			id: "043F1B06FE6DF94C"
+			size: 0.75d
+			tasks: [
+				{
+					id: "65E61894D8B86802"
+					item: {
+						count: 1
+						id: "dungeonsdelight:ghastly_spirits"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 23.0d
+		}
+		{
+			id: "02377E7FE8CE1C2A"
+			size: 0.75d
+			tasks: [
+				{
+					id: "616CCD28D1FA6332"
+					item: {
+						count: 1
+						id: "dungeonsdelight:trial_freakshake"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 23.0d
+		}
+		{
+			id: "573831257B15202F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "57E3F7A3D5778F74"
+					item: {
+						count: 1
+						id: "dungeonsdelight:spider_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			id: "73D124AC8300BF8D"
+			size: 0.75d
+			tasks: [
+				{
+					id: "28103E244FFF260B"
+					item: {
+						count: 1
+						id: "dungeonsdelight:spider_donut"
+					}
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 24.0d
+		}
+		{
+			id: "05D31A595D9B4611"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7B642AFB97AE287E"
+					item: {
+						count: 1
+						id: "dungeonsdelight:ossobuco_block"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 24.0d
+		}
+		{
+			id: "4E7CC2A846B0369E"
+			size: 0.75d
+			tasks: [
+				{
+					id: "03217227CB314277"
+					item: {
+						count: 1
+						id: "dungeonsdelight:guardian_angel_block"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 24.0d
+		}
+		{
+			id: "0A314A9919EDD195"
+			size: 0.75d
+			tasks: [
+				{
+					id: "64B37AFFAF4E1129"
+					item: {
+						count: 1
+						id: "dungeonsdelight:silverfish_and_chips_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 24.0d
+		}
+		{
+			id: "504EC14CA5F1BA33"
+			size: 0.75d
+			tasks: [
+				{
+					id: "715E856A16115B7C"
+					item: {
+						count: 1
+						id: "dungeonsdelight:monster_cake"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 24.0d
+		}
+		{
+			id: "65DB55FAEAA3BCD3"
+			size: 0.75d
+			tasks: [
+				{
+					id: "59D6A6ABA0D268C0"
+					item: {
+						count: 1
+						id: "dungeonsdelight:monster_mousse_block"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 24.0d
+		}
+		{
+			id: "7DF841C2DB1D1173"
+			size: 0.75d
+			tasks: [
+				{
+					id: "5ED747D7AC1FF800"
+					item: {
+						count: 1
+						id: "dungeonsdelight:sculk_tart"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 24.0d
+		}
+		{
+			id: "329AF8BCD6C50419"
+			size: 0.75d
+			tasks: [
+				{
+					id: "46B8AF369AEFA7BB"
+					item: {
+						count: 1
+						id: "dungeonsdelight:polterghast_pizza"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 24.0d
+		}
+		{
+			dependencies: [
+				"13F8EAC580F69C6A"
+				"3E3A6AC20EDCBBC6"
+				"4DDAAB534926DAC4"
+				"357EE6E9FA994DCF"
+				"3261C1A67C06BDE4"
+				"7C6CD91D180C04D7"
+				"6EC0A86BA649A28A"
+				"15DB947E75A0A0B7"
+				"36B6EC7944EF992D"
+				"492FEB25EAB9F115"
+				"5E9285EA7674EEBF"
+				"2815910451253FF0"
+				"6636BD4C449BC7C5"
+				"557FE1942E3C84E7"
+				"121AA7E873111C7C"
+				"1808BE28075EBF95"
+				"2CE77F55B2B3BC66"
+				"07FEE8A50FC8F298"
+				"6A45252C99479183"
+				"5845F4F5DAB7F1E9"
+				"7937D3425FA56A48"
+				"34ED3E8E5AA89D3A"
+				"4E59C609114DCD2F"
+				"5AD6470281B2F86C"
+				"4B90F676C4F9039D"
+				"757D6F8BFE33A515"
+				"61C735AF0010C042"
+				"0F1D15DBE9FCA2A4"
+				"38C0E44C387A03FD"
+				"45793D8EDA9F009E"
+				"4D85F52C9B41D568"
+				"1645065B0DE2ACC7"
+				"04871C4AFA02C375"
+				"67CCD12AF1E3EFAD"
+				"30E754D369A4C104"
+				"2104B249DA81E727"
+				"2D54DA9FFF300105"
+				"6FE9B47C64AEEBDB"
+				"6D95ECA0C36F208C"
+				"582E1672BBDC8CD1"
+				"11BCBFAFE7A27EDF"
+				"4055F863D231C7F0"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "mynethersdelight:magma_cake_block"
+			}
+			id: "7E777AC1536D4C24"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "561167BF2BF7077D"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"46C892452A3C9D9F"
+				"4A1A7917F66F6085"
+				"20C204B3C4A97E7D"
+				"31E8265923F0BE2C"
+				"0E3C54E1351400EA"
+				"130B97C2C0777B09"
+				"792993139EF7EEA9"
+				"5C119CFFD4D47266"
+				"4834F3B9E9327218"
+				"229F28B2331C5949"
+				"24EACF1ADA659A48"
+				"1874101225843B2A"
+				"2E22EA464773EC00"
+				"08C192698CC4810C"
+				"469B87CC9EB09463"
+				"32EBC1CBF5B9CD9A"
+				"41D0B0D9113A0C5E"
+				"7B38D72EFEED13C7"
+				"6D1BC971C9AE1C96"
+				"7B4B9B987BEB5D1F"
+				"7D9828EDC8D155FB"
+				"16E98EE0F2B0EAF3"
+				"17B46993FCEFE35A"
+				"67AF50196A4CE206"
+				"544BEB389C4BB21C"
+				"3B5AC6249EF003E6"
+				"0A5F36265E0F01EA"
+				"3222269ED9665837"
+				"641FB12B063B7317"
+				"625031B6EFB92641"
+				"234C9E6A7EF92B21"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "ends_delight:chorus_fruit_pie"
+			}
+			id: "75AEE9424B8F6E42"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "784713C8EA96E917"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"0CBFC429C1097B90"
+				"3D8AF086D86B4E93"
+				"27E9BC0FAFD93CE6"
+				"6BCB9AFD092AE658"
+				"72CBF22B6007E037"
+				"7FD37EC3549814AD"
+				"2A6048769F064C7D"
+				"69AF74E1385186AF"
+				"57D20E8C81DF9891"
+				"78C048556AD42FD8"
+				"1E8993494F5CAFA5"
+				"167500820F2C6B00"
+				"2F71E3B38E230C72"
+				"1612323B308F6235"
+				"35A4D5F880C88ACB"
+				"4A00F828DCA47026"
+				"0B323DD4A26728B2"
+				"3CDA40A938CCA6C3"
+				"7F062C1D3F7F9688"
+				"11CE7D3DFDB64482"
+				"35BAAEA58D0743B8"
+				"262D0AA701D3EB22"
+				"60EF5FC0121A73A5"
+				"58DEBC2A82FA2939"
+				"4C9282D1031916BC"
+				"7CB314175FE305C9"
+				"4A54FE7C6CEDED69"
+				"245B2F98FE461BF7"
+				"360E13D1055CDE95"
+				"66D6F22D238F14CA"
+				"34209062CB4CA3BA"
+				"6EEAE8233DE96802"
+				"1F52325C3D440580"
+				"74381D811FDACAB4"
+				"1AD4EFB557385E95"
+				"4A8F08D76EA11A88"
+				"4A90268AADF31F2D"
+				"37E3AA9F292C4E12"
+				"30C801DFF7047027"
+				"1EE88D614A320677"
+				"14BE5DB58FCE439D"
+				"4FE859E5D120A25A"
+				"24292C09F1EDEF5C"
+				"0E7659F25962F056"
+				"56101024A886205E"
+				"595309E92966EADC"
+				"4F3B6741E396E0CE"
+				"368046419156835B"
+				"4B9663E64AD81397"
+				"043F1B06FE6DF94C"
+				"02377E7FE8CE1C2A"
+				"573831257B15202F"
+				"73D124AC8300BF8D"
+				"05D31A595D9B4611"
+				"4E7CC2A846B0369E"
+				"0A314A9919EDD195"
+				"504EC14CA5F1BA33"
+				"65DB55FAEAA3BCD3"
+				"7DF841C2DB1D1173"
+				"329AF8BCD6C50419"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "dungeonsdelight:monster_burger"
+			}
+			id: "06CB5E43392F8836"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2A588DE19E103CBC"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"7E777AC1536D4C24"
+				"75AEE9424B8F6E42"
+				"06CB5E43392F8836"
+			]
+			hide_dependency_lines: true
+			icon: {
+				count: 1
+				id: "ends_delight:dragon_leg_with_sauce_block"
+			}
+			id: "6B210C1450A4CF1D"
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5215B09A78891965"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 26.0d
+		}
+	]
+}
