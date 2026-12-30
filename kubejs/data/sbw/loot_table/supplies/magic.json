@@ -5,118 +5,39 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:common_ink",
-          "weight": 25,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:uncommon_ink",
-          "weight": 6
-        },
-        {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:scroll",
-          "weight": 12,
-          "functions": [
-            {
-              "function": "irons_spellbooks:randomize_spell",
-              "quality": {
-                "min": 0,
-                "max": 0.3
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:blank_rune",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:magic_cloth",
-          "weight": 3
-        },
-        {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:arcane_essence",
-          "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 4
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/magic",
+          "weight": 58
         },
         {
           "type": "minecraft:loot_table",
-          "value": "irons_spellbooks:magic_items/random_elixir",
+          "value": "sbw:themes/light",
+          "weight": 12
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/photography",
           "weight": 8
         },
         {
-          "type": "minecraft:item",
-          "name": "supplementaries:antique_ink",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 3
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/decoration",
+          "weight": 8
         },
         {
-          "type": "minecraft:item",
-          "name": "dungeonsdelight:living_torch",
-          "weight": 12,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/explorer",
+          "weight": 6
         },
         {
-          "type": "minecraft:item",
-          "name": "exposure:black_and_white_film",
-          "weight": 5
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/seeds",
+          "weight": 4
         },
         {
-          "type": "minecraft:item",
-          "name": "irons_artifice:bullet",
-          "weight": 5,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 4,
-                "max": 8
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/military",
+          "weight": 4
         }
       ]
     }

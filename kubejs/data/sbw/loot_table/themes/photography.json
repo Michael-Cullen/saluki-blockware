@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "exposure_polaroid:instant_black_and_white_slide",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure_polaroid:instant_color_slide",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure:black_and_white_film",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure:color_film",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure:photograph_frame",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure:album"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure:camera_stand"
+        }
+      ]
+    }
+  ]
+}

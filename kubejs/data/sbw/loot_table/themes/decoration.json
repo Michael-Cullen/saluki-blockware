@@ -1,0 +1,100 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:globe",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:globe_sepia",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "quark:paper_lantern",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "quark:paper_lantern_sakura",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:hourglass",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:statue",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "supplementaries:wind_vane",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "naturalist:plush_bear",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "exposure:photograph_frame",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "farmersdelight:canvas_rug",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

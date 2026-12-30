@@ -16,13 +16,13 @@
         },
         {
           "type": "minecraft:loot_table",
-          "value": "sbw:bundles/flight",
-          "weight": 5
+          "value": "sbw:kits/balloonist",
+          "weight": 6
         },
         {
           "type": "minecraft:loot_table",
           "value": "sbw:kits/mage",
-          "weight": 5
+          "weight": 4
         }
       ]
     }

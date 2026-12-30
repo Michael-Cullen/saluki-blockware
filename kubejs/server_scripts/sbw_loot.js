@@ -6,7 +6,9 @@
 //   homes     artifacts with a small chance in an easy place
 //   bundles   small sets that start a branch
 //   kits      bigger sets, used by the finds
-//   supplies  what filler turns into
+//   themes    small pools, each about one part of the pack. The rest is built from these
+//   supplies  what filler turns into: a mix of themes
+// To add a coin, put it in themes/currency.json. Every chest below already rolls that table.
 
 // ---- Numbers to tune ------------------------------------------------------
 const LOOT = {
@@ -19,6 +21,12 @@ const LOOT = {
   //   biggest:  most food in one chest
   small: { least: 16, most: 32, perChest: 4, biggest: 5 },
   large: { least: 32, most: 48, perChest: 4, biggest: 6 },
+
+  // Chance that a village chest which lost food to that limit gets seeds instead.
+  seeds: 0.4,
+
+  // Chance for each village chest of something from the village's own themes.
+  smallTheme: 0.25, largeTheme: 0.12,
 
   // Chance for each village chest. A player gets each at most once per village.
   smallHat: 0.015, smallBundle: 0.03,
@@ -77,27 +85,51 @@ const FINDS = [
   { at: ['minecraft:mansion'], find: 'mansion', last: [], after: 4 }
 ]
 
-// ---- Easy places ----------------------------------------------------------
-// in: only these chests. give: table and chance for each chest, at most once per player and structure.
+// ---- Places ---------------------------------------------------------------
+// in:     only these chests. All of the structure's chests if left out.
+// once:   table and chance for each chest, at most once per player and structure
+// themes: theme and chance for each chest
+const TOWER = 'structory_towers:'
 const PLACES = [
-  { at: ['minecraft:igloo'], give: { 'homes/igloo': 0.35, 'bundles/photography': 0.2 } },
-  { at: ['minecraft:buried_treasure'], give: { 'homes/buried_treasure': 0.35 } },
-  { at: ['minecraft:shipwreck', 'minecraft:shipwreck_beached'], in: ['minecraft:chests/shipwreck_treasure'], give: { 'homes/shipwreck': 0.25 } },
-  { at: ['minecraft:shipwreck', 'minecraft:shipwreck_beached'], in: ['minecraft:chests/shipwreck_supply'], give: { 'bundles/fishing': 0.15 } },
-  { at: ['betterwitchhuts:witch_hut', 'betterwitchhuts:witch_circle', 'irons_spellbooks:mangrove_hut'], give: { 'homes/witch_hut': 0.3, 'bundles/magic': 0.3 } },
-  { at: ['minecraft:ruined_portal', 'minecraft:ruined_portal_desert', 'minecraft:ruined_portal_jungle', 'minecraft:ruined_portal_mountain', 'minecraft:ruined_portal_nether', 'minecraft:ruined_portal_ocean', 'minecraft:ruined_portal_swamp'], give: { 'homes/ruined_portal': 0.2 } },
-  { at: ['minecraft:ocean_ruin_warm'], in: ['minecraft:chests/underwater_ruin_big'], give: { 'homes/ocean_ruin': 0.2 } },
-  { at: ['structory_towers:engineer_tower'], in: ['structory_towers:top/workshop_top'], give: { 'homes/engineer_tower': 0.35, 'bundles/flight': 0.2 } },
-  { at: ['structory_towers:farmer_outpost'], in: ['structory_towers:top/farm_top'], give: { 'homes/farmer_outpost': 0.35, 'bundles/farming': 0.3 } },
-  { at: ['structory_towers:foraging_outpost'], in: ['structory_towers:top/forager_top'], give: { 'bundles/wildlife': 0.4 } },
-  { at: ['structory_towers:lighthouse'], in: ['structory_towers:top/lighthouse_top'], give: { 'bundles/photography': 0.25 } },
-  { at: ['structory_towers:nomad_outpost'], in: ['structory_towers:top/nomad_top'], give: { 'bundles/travel': 0.4 } },
-  { at: ['structory_towers:wizard_tower'], in: ['structory_towers:top/wizard_top'], give: { 'bundles/magic': 0.4 } },
-  { at: ['dungeoncrawl:dungeon'], in: ['dungeoncrawl:chests/stage_1', 'dungeoncrawl:chests/stage_2'], give: { 'bundles/dungeon': 0.02 } },
-  { at: ['ribbits:ribbit_village'], in: ['ribbits:chests/fisherman_main', 'ribbits:chests/fisherman_storage'], give: { 'homes/ribbit_village': 0.02, 'bundles/fishing': 0.03 } }
+  { at: ['minecraft:igloo'], once: { 'homes/igloo': 0.35, 'bundles/photography': 0.2 }, themes: { photography: 0.3, light: 0.3 } },
+  { at: ['minecraft:buried_treasure'], once: { 'homes/buried_treasure': 0.35 }, themes: { decoration: 0.25 } },
+  { at: ['minecraft:shipwreck', 'minecraft:shipwreck_beached'], in: ['minecraft:chests/shipwreck_treasure'], once: { 'homes/shipwreck': 0.25 } },
+  { at: ['minecraft:shipwreck', 'minecraft:shipwreck_beached'], in: ['minecraft:chests/shipwreck_supply'], once: { 'bundles/fishing': 0.15 }, themes: { fishing: 0.35, military: 0.15 } },
+  { at: ['minecraft:shipwreck', 'minecraft:shipwreck_beached'], in: ['minecraft:chests/shipwreck_map'], themes: { decoration: 0.3, explorer: 0.2 } },
+  { at: ['betterwitchhuts:witch_hut', 'betterwitchhuts:witch_circle', 'irons_spellbooks:mangrove_hut'], once: { 'homes/witch_hut': 0.3, 'bundles/magic': 0.3 }, themes: { magic: 0.3, light: 0.2 } },
+  { at: ['minecraft:ruined_portal', 'minecraft:ruined_portal_desert', 'minecraft:ruined_portal_jungle', 'minecraft:ruined_portal_mountain', 'minecraft:ruined_portal_nether', 'minecraft:ruined_portal_ocean', 'minecraft:ruined_portal_swamp'], once: { 'homes/ruined_portal': 0.2 }, themes: { military: 0.1, nether: 0.15 } },
+  { at: ['minecraft:ocean_ruin_warm'], in: ['minecraft:chests/underwater_ruin_big'], once: { 'homes/ocean_ruin': 0.2 } },
+  { at: ['minecraft:ocean_ruin_warm', 'minecraft:ocean_ruin_cold'], themes: { fishing: 0.25 } },
+
+  { at: [TOWER + 'engineer_tower'], in: [TOWER + 'top/workshop_top'], once: { 'homes/engineer_tower': 0.35, 'bundles/flight': 0.2 } },
+  { at: [TOWER + 'farmer_outpost'], in: [TOWER + 'top/farm_top'], once: { 'homes/farmer_outpost': 0.35, 'bundles/farming': 0.3 } },
+  { at: [TOWER + 'foraging_outpost'], in: [TOWER + 'top/forager_top'], once: { 'bundles/wildlife': 0.4 } },
+  { at: [TOWER + 'lighthouse'], in: [TOWER + 'top/lighthouse_top'], once: { 'bundles/photography': 0.25 } },
+  { at: [TOWER + 'nomad_outpost'], in: [TOWER + 'top/nomad_top'], once: { 'bundles/travel': 0.4 } },
+  { at: [TOWER + 'wizard_tower'], in: [TOWER + 'top/wizard_top'], once: { 'bundles/magic': 0.4 } },
+  { at: [TOWER + 'engineer_tower'], themes: { contraptions: 0.35, airships: 0.2 } },
+  { at: [TOWER + 'farmer_outpost'], themes: { seeds: 0.4 } },
+  { at: [TOWER + 'foraging_outpost'], themes: { seeds: 0.15, wildlife: 0.2 } },
+  { at: [TOWER + 'lighthouse'], themes: { light: 0.3, photography: 0.2 } },
+  { at: [TOWER + 'nomad_outpost'], themes: { backpacks: 0.15, horses: 0.15, explorer: 0.15 } },
+  { at: [TOWER + 'quarter_outpost'], themes: { backpacks: 0.15, decoration: 0.2 } },
+  { at: [TOWER + 'wizard_tower', TOWER + 'ancient_temple'], themes: { magic: 0.3 } },
+  { at: [TOWER + 'mirage_outpost', TOWER + 'small_firetower', TOWER + 'taiga_outpost'], themes: { photography: 0.2, light: 0.2 } },
+  { at: [TOWER + 'ocean_pillar', TOWER + 'overgrown_mangrove'], themes: { fishing: 0.3 } },
+  { at: [TOWER + 'pillager_lookout'], themes: { military: 0.35, photography: 0.15 } },
+
+  { at: ['minecraft:pillager_outpost'], themes: { military: 0.6, horses: 0.35 } },
+  { at: ['minecraft:mansion'], themes: { decoration: 0.25, light: 0.25 } },
+  { at: ['supplementaries:galleon'], themes: { military: 0.4, decoration: 0.2 } },
+  { at: ['irons_spellbooks:impaled_icebreaker'], themes: { fishing: 0.3 } },
+  { at: ['irons_spellbooks:mountain_tower'], themes: { airships: 0.4 } },
+  { at: ['betterdungeons:skeleton_dungeon'], themes: { military: 0.12 } },
+  { at: ['betterdungeons:zombie_dungeon'], themes: { kitchen: 0.08, light: 0.08 } },
+  { at: ['dungeoncrawl:dungeon'], in: ['dungeoncrawl:chests/stage_1', 'dungeoncrawl:chests/stage_2'], once: { 'bundles/dungeon': 0.02 } },
+  { at: ['ribbits:ribbit_village'], in: ['ribbits:chests/fisherman_main', 'ribbits:chests/fisherman_storage'], once: { 'homes/ribbit_village': 0.02, 'bundles/fishing': 0.03 } }
 ]
 ;['acacia', 'desert', 'dripstone', 'ice', 'jungle', 'lush', 'mesa', 'mushroom', 'oak', 'overgrown', 'red_desert', 'spruce', 'spruce_snowy'].forEach(wood => {
-  PLACES.push({ at: ['bettermineshafts:mineshaft_' + wood], in: ['minecraft:chests/abandoned_mineshaft'], give: { 'homes/mineshaft': 0.1, 'bundles/any': 0.05 } })
+  PLACES.push({ at: ['bettermineshafts:mineshaft_' + wood], in: ['minecraft:chests/abandoned_mineshaft'], once: { 'homes/mineshaft': 0.1, 'bundles/any': 0.05 }, themes: { contraptions: 0.2, light: 0.15 } })
 })
 
 // Dig sites. The find replaces what the block held.
@@ -107,22 +139,22 @@ const DIGS = {
 }
 
 // ---- Villages -------------------------------------------------------------
-// bundle: the sort of starter set that village has. Any of them if left out.
+// themes: what its chests may have a little of. bundle: its starter set, or any of them if left out.
 const VILLAGES = {
-  'integrated_villages:airship_village': { size: 'large', bundle: 'flight' },
-  'integrated_villages:mangrove_village': { size: 'large', bundle: 'fishing' },
-  'integrated_villages:mediterranean_village': { size: 'large', bundle: 'farming' },
-  'integrated_villages:mossy_mounds': { size: 'large', bundle: 'wildlife' },
-  'integrated_villages:oasis_village': { size: 'large', bundle: 'travel' },
-  'integrated_villages:pirate_village': { size: 'large', bundle: 'guns' },
-  'integrated_villages:sunken_village': { size: 'large', bundle: 'magic' },
-  'integrated_villages:cabin_village': { size: 'small', bundle: 'wildlife' },
-  'integrated_villages:clockwork_village': { size: 'small', bundle: 'photography' },
-  'integrated_villages:kutcha_village': { size: 'small', bundle: 'travel' },
-  'integrated_villages:marketstead_village': { size: 'small' },
-  'integrated_villages:quark/minka_village': { size: 'small', bundle: 'photography' },
-  'integrated_villages:tavern_village': { size: 'small', hat: 'tavern' },
-  'ribbits:ribbit_village': { size: 'small', topUp: 'minecraft:dried_kelp', ownFinds: true }
+  'integrated_villages:airship_village': { size: 'large', bundle: 'flight', themes: ['airships', 'airships', 'explorer', 'photography'] },
+  'integrated_villages:mangrove_village': { size: 'large', bundle: 'fishing', themes: ['fishing', 'light', 'wildlife'] },
+  'integrated_villages:mediterranean_village': { size: 'large', bundle: 'farming', themes: ['decoration', 'kitchen', 'photography'] },
+  'integrated_villages:mossy_mounds': { size: 'large', bundle: 'wildlife', themes: ['light', 'decoration', 'wildlife'] },
+  'integrated_villages:oasis_village': { size: 'large', bundle: 'travel', themes: ['explorer', 'backpacks', 'light'] },
+  'integrated_villages:pirate_village': { size: 'large', bundle: 'guns', themes: ['military', 'fishing', 'explorer'] },
+  'integrated_villages:sunken_village': { size: 'large', bundle: 'magic', themes: ['magic', 'fishing', 'light'] },
+  'integrated_villages:cabin_village': { size: 'small', bundle: 'wildlife', themes: ['wildlife', 'light', 'horses'] },
+  'integrated_villages:clockwork_village': { size: 'small', bundle: 'photography', themes: ['contraptions', 'airships', 'decoration'] },
+  'integrated_villages:kutcha_village': { size: 'small', bundle: 'travel', themes: ['explorer', 'decoration', 'horses'] },
+  'integrated_villages:marketstead_village': { size: 'small', themes: ['kitchen', 'backpacks', 'decoration'] },
+  'integrated_villages:quark/minka_village': { size: 'small', bundle: 'photography', themes: ['decoration', 'light', 'photography'] },
+  'integrated_villages:tavern_village': { size: 'small', hat: 'tavern', themes: ['kitchen', 'decoration', 'horses'] },
+  'ribbits:ribbit_village': { size: 'small', topUp: 'minecraft:dried_kelp', ownFinds: true, themes: ['fishing', 'light'] }
 }
 
 // Not counted as village food: things nobody wants to eat, and golden apples, which are treasure.
@@ -226,6 +258,7 @@ const limitFood = (context, bucket, village, memory) => {
   const had = memory ? memory.getInt('food') : limit.least
   const room = Math.min(limit.biggest, (memory ? memory.getInt('total') : limit.most) - had)
   let kept = 0
+  let lost = false
   const stacks = bucket.iterator()
   while (stacks.hasNext()) {
     const stack = stacks.next()
@@ -233,6 +266,7 @@ const limitFood = (context, bucket, village, memory) => {
     const keep = Math.min(stack.count, room - kept)
     if (keep <= 0) {
       stacks.remove()
+      lost = true
       continue
     }
     stack.count = keep
@@ -246,9 +280,14 @@ const limitFood = (context, bucket, village, memory) => {
     }
   }
   if (memory) memory.putInt('food', had + kept)
+  // Potatoes and berries in here are for planting, so they don't count.
+  if (lost && context.random.nextFloat() < LOOT.seeds) give(bucket, 'themes/seeds')
 }
 
 const visitVillage = (context, bucket, village, memory) => {
+  if (context.random.nextFloat() < LOOT[village.size + 'Theme']) {
+    give(bucket, 'themes/' + village.themes[Math.floor(context.random.nextFloat() * village.themes.length)])
+  }
   if (!village.ownFinds) {
     giveByChance(context, bucket, 'homes/' + (village.hat || 'village'), LOOT[village.size + 'Hat'], memory)
     giveByChance(context, bucket, 'bundles/' + (village.bundle || 'any'), LOOT[village.size + 'Bundle'], memory)
@@ -259,7 +298,7 @@ LootJS.modifiers(event => {
   // Artifacts adds its items to vanilla chests, dig sites and cows. Every home is listed here instead.
   event.removeGlobalModifiers(/artifacts:inject\/.*/)
 
-  event.addTableModifier(/.*:(.*\/)?chests\/.*/, /structory_towers:top\/.*/, /supplementaries:loot\/galleon\/.*/).customAction((context, bucket) => {
+  event.addTableModifier(/.*:(.*\/)?chests\/.*/, /structory_towers:(top|basic)\/.*/, /supplementaries:loot\/galleon\/.*/).customAction((context, bucket) => {
     const table = String(context.id)
     swapFiller(context, bucket, table)
     sitesAt(context).forEach(site => {
@@ -270,8 +309,10 @@ LootJS.modifiers(event => {
       site.rules.finds.forEach(rule => giveFind(bucket, table, rule, memory))
       site.rules.places.forEach(rule => {
         if (rule.in && !rule.in.includes(table)) return
-        Object.keys(rule.give).forEach(name => giveByChance(context, bucket, name, rule.give[name], memory))
+        if (rule.once) Object.keys(rule.once).forEach(name => giveByChance(context, bucket, name, rule.once[name], memory))
+        if (rule.themes) Object.keys(rule.themes).forEach(name => giveByChance(context, bucket, 'themes/' + name, rule.themes[name], null))
       })
+      give(bucket, 'themes/currency')
     })
   })
 

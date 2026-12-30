@@ -5,124 +5,44 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "minecraft:white_wool",
-          "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/magic",
+          "weight": 26
         },
         {
-          "type": "minecraft:item",
-          "name": "dungeonsdelight:living_torch",
-          "weight": 12,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/quiet",
+          "weight": 20
         },
         {
-          "type": "minecraft:item",
-          "name": "supplementaries:rope",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 2,
-                "max": 6
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/military",
+          "weight": 15
         },
         {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:common_ink",
-          "weight": 12,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/light",
+          "weight": 12
         },
         {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:uncommon_ink",
-          "weight": 6
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/photography",
+          "weight": 10
         },
         {
-          "type": "minecraft:item",
-          "name": "irons_spellbooks:scroll",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "irons_spellbooks:randomize_spell",
-              "quality": {
-                "min": 0,
-                "max": 0.3
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/explorer",
+          "weight": 9
         },
         {
-          "type": "minecraft:item",
-          "name": "irons_artifice:bullet",
-          "weight": 14,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 6,
-                "max": 12
-              }
-            }
-          ]
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/contraptions",
+          "weight": 5
         },
         {
-          "type": "minecraft:item",
-          "name": "exposure:color_film",
-          "weight": 8
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:potion",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_potion",
-              "id": "minecraft:swiftness"
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "supplementaries:bomb",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "name": "sophisticatedbackpacks:upgrade_base",
-          "weight": 2
+          "type": "minecraft:loot_table",
+          "value": "sbw:themes/backpacks",
+          "weight": 3
         }
       ]
     }
