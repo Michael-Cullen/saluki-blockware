@@ -1,0 +1,14 @@
+# Carry On only picks up what's on two lists, so machines, multi-block parts, spawners, vaults,
+# Lootr containers and anything from a new mod stay put unless they're added:
+#   kubejs/data/carryon/tags/block/block_whitelist.json
+#   kubejs/data/carryon/tags/entity_type/entity_whitelist.json
+# kubejs/server_scripts/sbw_carry_on.js also blocks chests with unopened loot, and blocks on ships.
+# Carry On fills in settings that aren't listed here.
+
+[settings]
+	useWhitelistBlocks = true
+	useWhitelistEntities = true
+	# Carry On has open reports of players getting stuck after carrying each other.
+	pickupPlayers = false
+	# Stacking a mob on a Create stock keeper crashed the game in a past report.
+	stackableEntities = false
