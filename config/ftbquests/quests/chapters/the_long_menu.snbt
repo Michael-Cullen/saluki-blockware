@@ -265,20 +265,6 @@
 		{
 			dev: true
 			height: 0.9d
-			id: "2F87ECFD587D0B1A"
-			image: "sbw:textures/gui/blank.png"
-			rotation: 0.0d
-			text_h_align: "start"
-			text_on_image: true
-			text_shadow: true
-			text_v_align: "start"
-			width: 7.017d
-			x: 16.0d
-			y: 5.75d
-		}
-		{
-			dev: true
-			height: 0.9d
 			id: "5F68C9C907DB5DF3"
 			image: "sbw:textures/gui/blank.png"
 			rotation: 0.0d
@@ -288,7 +274,7 @@
 			text_v_align: "start"
 			width: 6.717d
 			x: 16.0d
-			y: 7.25d
+			y: 5.75d
 		}
 	]
 	order_index: 1
@@ -1514,6 +1500,22 @@
 			y: 11.0d
 		}
 		{
+			id: "010CBF55EAF6560F"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3D96268478449087"
+					item: {
+						count: 1
+						id: "culturaldelights:cola"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 11.0d
+		}
+		{
 			id: "5A6A53402E96F46B"
 			size: 0.75d
 			tasks: [
@@ -2354,6 +2356,7 @@
 				"6C1BE90C7FF924DA"
 				"4CF10E9FD3EA60B6"
 				"51EE228CFC534C03"
+				"010CBF55EAF6560F"
 				"5A6A53402E96F46B"
 				"49454B6F85A6702A"
 				"77D5C79B79B92839"

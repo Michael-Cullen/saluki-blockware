@@ -91,7 +91,7 @@ hash = "8977bfc63aed76c27de183321df62b5fa115841f78d62e71029e70880143a1f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/the_long_menu.snbt"
-hash = "e6f53ced931e85fe4ba473496e83f60053a4633a54934b237e40c4d4d883c594"
+hash = "5052958bd5479fbce31d370e8920bdd906e98ff9a8894f99496d17ecf0880b3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tips_and_tricks.snbt"
@@ -115,7 +115,7 @@ hash = "d0c63ef265ae5b2ebbfff136bc50d3eeee93698eee1d2f4b89c795f7664b49b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "496192eebdb6c813ed7a898758921096c5c73249ee12fa9e7f4f6934c0a8f90a"
+hash = "9096842820ec3f1aa4c830f20ba6c143fcd649538c252b7f151fc8ac49fe13ba"
 
 [[files]]
 file = "config/gravestone-server.toml"
