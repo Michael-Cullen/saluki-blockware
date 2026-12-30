@@ -18,6 +18,10 @@ file = "config/biomesoplenty/biome_toggles.json"
 hash = "835406355ce1ba0e49a35ad6feec0bd317f007559ded84ac626d2de7427700e9"
 
 [[files]]
+file = "config/carryon-common.toml"
+hash = "5b9ff55b47c34f546e50c19bd4d15bd76fa8b0c2540a35e751f1188566029ab0"
+
+[[files]]
 file = "config/dungeonsdelight-config.toml"
 hash = "03437fe8e29e15d59159d6a327e5b0c916e21b63f57fc92a60685f66d94251ba"
 
@@ -301,6 +305,14 @@ hash = "bdb0130f7a0a99edd4cad7c1632533ba0a0f3f62b39f3edb3904efa3b3723440"
 [[files]]
 file = "kubejs/data/betterjungletemples/worldgen/structure_set/jungle_temples.json"
 hash = "cc99cf2c570c3ca1de0b8ad60e3b37a45bc617f3738a1a6468a2d97e5d76bc18"
+
+[[files]]
+file = "kubejs/data/carryon/tags/block/block_whitelist.json"
+hash = "67b4f4ac052fe4b43e353e7cb1db2e8a893e63fd7ec89109d725b9e5ca79b3f8"
+
+[[files]]
+file = "kubejs/data/carryon/tags/entity_type/entity_whitelist.json"
+hash = "b59d58f99541aa1516b9fd248781312b953db6953c25953579f0dba308a93981"
 
 [[files]]
 file = "kubejs/data/create/worldgen/configured_feature/striated_ores_nether.json"
@@ -1011,6 +1023,10 @@ file = "kubejs/data/tfmg/worldgen/configured_feature/sulfur.json"
 hash = "104f4126e14bb692bda7278e952352d5e14b7f3a7bb052d1a13864407f6a213d"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_carry_on.js"
+hash = "ce84fac4a05c67db2d4d6b37c8f356dd1140fb88114ec330148e1d4e720c1b23"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
 hash = "edfcb8ebb262f1ead10c3dc0855f2be6d28229e0fbe07e7cb118e561359176c7"
 
@@ -1117,6 +1133,11 @@ metafile = true
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "a4931e5abbec081a08ab3a1d69b2d470596b6361d707a7756f6ad34c0f21f81e"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
