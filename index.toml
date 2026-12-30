@@ -444,7 +444,7 @@ hash = "db434b972502fa2d4a16c93a0b55238ec5dcb1187ec8494480d2e7a19cbe9d73"
 
 [[files]]
 file = "kubejs/data/sbw/structure/quarry.nbt"
-hash = "6d7f48e75639e1a654b321f7388b523e98a12a292c9fe21d1c6079663b7e8f8e"
+hash = "e575e589d88ce62bfed4493726b74068b695378c329f1a0e8d14efbd6cb289da"
 
 [[files]]
 file = "kubejs/data/sbw/tags/item/foraged_foods.json"
@@ -508,15 +508,15 @@ hash = "8427a13870adba23cdd0c70223104bb790bda3a8a17bade78e2064203160fc5c"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/coal.json"
-hash = "be53276b1db77ef8d5c3a6b1bf81dd0f10b662e5f1487e6cf4c109469fe30553"
+hash = "12027c18a97e301f25e75afe6b55adf0b874f1a4b61b519fdfa0ba10afe71303"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/copper.json"
-hash = "c216f610a3649dc429a1bd037867aefc28b4b64e10c3ac6eeaee6e9076cefe60"
+hash = "bbba1d08a0617ad13ee6282339f2ac1e518c77a1bbb2802db4e30c52b04402d2"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/gold.json"
-hash = "04cf49213e8c0df6d5dc06a05cd6a2d67dc356c7eff8dcfa9121041ba1e4424c"
+hash = "6884a14b5fe272984434893203faff43ff11094ce29f5d42bcf06a50afbd7dfb"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/iron.json"
@@ -524,23 +524,23 @@ hash = "18ae2276e0d9f49a25ebaaab55c89ce825846990c318df771c2fe75c5f48c9c0"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/lapis.json"
-hash = "58dbb0892589f1fd4cf67e97829460b34295a22bf87aa6dcb18983ccc2f29213"
+hash = "d035cc9cecebaf4880720f9fadd69354a6355554e81e93e2c090d7c18ba1134a"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/lead.json"
-hash = "8bdb36efaa3f0fa83360780fa5ec9b37879989e6361899f8283dec1884f64850"
+hash = "7c6b99d61c989f6375c57c8e2caeda268cf50be6f1aa746578c1a76271433ef8"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/nickel.json"
-hash = "5ec7c0477e087ccca3643366a12fdd3120da7ff2c8280f2aa4e13d749bc44f1d"
+hash = "d2354fd1d3ae641fc28064b0e1676325a82feedd84bcb317c6cf7b81c2d69141"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/redstone.json"
-hash = "c71a3273ff338eb57d3ec660a45b5bbb10de2cda3af782ab06bc016d4899da52"
+hash = "51408204ee1ca07b5d4ff51369511447f212c6220b121c77d819de683b0664a1"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/structure_set/quarry/zinc.json"
-hash = "a4b8a727a3aeda6cbe337169aa2616ebee25338c29e90c19a8f9ffcefbe357eb"
+hash = "a667e8b044a72b19bf61bbc918ae7f56c119a01e8ea5e2e6fe2344095926a989"
 
 [[files]]
 file = "kubejs/data/sbw/worldgen/template_pool/oil_site.json"

@@ -12,7 +12,7 @@
     "salt": 744716,
     "enhanced_exclusion_zone": {
       "other_set": "#sbw:quarry_avoids/coal",
-      "chunk_count": 1
+      "chunk_count": 2
     }
   }
 }

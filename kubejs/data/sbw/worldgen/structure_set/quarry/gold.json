@@ -12,7 +12,7 @@
     "salt": 736797,
     "enhanced_exclusion_zone": {
       "other_set": "#sbw:quarry_avoids/gold",
-      "chunk_count": 1
+      "chunk_count": 2
     }
   }
 }
