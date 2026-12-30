@@ -387,7 +387,7 @@ hash = "5d18433e20856ca5c0b12bc8cfae77812d11462f8a0c3ca3773b81efa77f5a8e"
 
 [[files]]
 file = "kubejs/data/irons_spellbooks/worldgen/structure_set/mangrove_hut.json"
-hash = "495cec6d5f6ff26f7b5b6707f46f81824db50d547b561b7abc07429318298b20"
+hash = "23f1ac59147843db844a4a32c2d02a6b37c8139ff2fc636b7b9753bc118e02b7"
 
 [[files]]
 file = "kubejs/data/minersdelight/loot_modifiers/add_loot_abandoned_mineshaft.json"
