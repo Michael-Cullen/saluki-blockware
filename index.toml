@@ -350,6 +350,10 @@ file = "kubejs/server_scripts/sbw_food.js"
 hash = "cba88da3aef3079ac6f71c0d4013ea476555e9cc3c2face6947e28af514a49a0"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_lootr.js"
+hash = "97e7251f0474e6b11fa18d1511c89a20d0666e29f567a2b4083ed201f6c03821"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_wildlife.js"
 hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 
@@ -803,7 +807,7 @@ metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
+hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
 
 [[files]]
