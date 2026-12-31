@@ -1035,6 +1035,10 @@ file = "kubejs/server_scripts/sbw_loot.js"
 hash = "e584849811a2aec80b2f9c7d12f06ff31605065eb61f8d09142993403f78f67e"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_lootr.js"
+hash = "97e7251f0474e6b11fa18d1511c89a20d0666e29f567a2b4083ed201f6c03821"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_vertical_planks.js"
 hash = "1055d915c7393e4044034f33853b343f6280c07de406589e667aa4ba56872a98"
 
@@ -1497,7 +1501,7 @@ metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "0d3683a8c533e1fb67bf0b1668089a322fc5f594f9610d441657378ab4f64383"
+hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
 
 [[files]]
