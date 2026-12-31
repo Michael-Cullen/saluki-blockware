@@ -291,6 +291,10 @@ file = "kubejs/assets/sbw/textures/item/incomplete_hydraulic_mechanism.png"
 hash = "46244412bc44abe3aca4c00d1fb23607e09cb0340e5132ab022243dc86c72ebd"
 
 [[files]]
+file = "kubejs/client_scripts/sbw_fish_mounts.js"
+hash = "bfd00c452ff20507affa5e3a5dd1313c3e2df41717df7066a3f30a2a813bec96"
+
+[[files]]
 file = "kubejs/config/defaultoptions.txt"
 hash = "10fa5672c5eb47f82754aefcf0a2cc3b4063046376e11387062bac1339b437d3"
 
@@ -1041,6 +1045,10 @@ hash = "ab00aa46116c31a31a52afceb3c506d469dfd65fc7be8913cd10e84415611e6e"
 [[files]]
 file = "kubejs/server_scripts/sbw_fireproof_bricks.js"
 hash = "4823027ba2e839e4b015a3a7e82d283ff5cb46629dc92f9b0beeb443e2451011"
+
+[[files]]
+file = "kubejs/server_scripts/sbw_fish_mounts.js"
+hash = "ec13687e0d85c9d177d420fcfc427726c54f52ad7b7999a2b86864a5c105d605"
 
 [[files]]
 file = "kubejs/server_scripts/sbw_food.js"
