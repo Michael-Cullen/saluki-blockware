@@ -19,7 +19,7 @@ ServerEvents.tick(event => {
         chunk = level.getChunkSource().getChunkNow(x, z)
         if (chunk == null) continue
         chunk.getBlockEntities().values().forEach(entity => {
-          if (entity instanceof $LootrContainer && entity.getLootTable() != null) {
+          if (entity instanceof $LootrContainer && entity.getLootTable()) {
             $LootrQueue.addEntity(entity, level, chunk.getPos())
           }
         })
