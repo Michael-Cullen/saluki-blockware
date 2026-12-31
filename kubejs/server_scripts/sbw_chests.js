@@ -2,7 +2,7 @@
 // so those become decoration instead. Its Variant Chests switch stays on (config/quark-common.toml):
 // turning it off would remove coloured chests that are already placed.
 ServerEvents.recipes(event => {
-  const quarkWoods = ['ancient', 'azalea', 'blossom']
+  const quarkWoods = ['ancient', 'blossom'] // the pack turns Quark's azalea wood off
   const vanillaWoods = [
     'acacia', 'bamboo', 'birch', 'cherry', 'crimson', 'dark_oak',
     'jungle', 'mangrove', 'oak', 'spruce', 'warped'
@@ -21,8 +21,9 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'quark:building/crafting/chests/mixed_chest' })
   event.remove({ id: 'quark:building/crafting/chests/mixed_chest_wood' })
 
-  // The vanilla recipe already takes every plank with the usual tag. TFMG's hardened planks lack it.
-  event.replaceInput({ id: 'minecraft:chest' }, '#minecraft:planks', ['#minecraft:planks', 'tfmg:hardened_planks'])
+  // Quark blocks the vanilla recipe while Variant Chests is on, so the pack needs its own.
+  // TFMG's hardened planks lack the usual tag.
+  event.shaped('minecraft:chest', ['###', '# #', '###'], { '#': ['#minecraft:planks', 'tfmg:hardened_planks'] }).id('sbw:chest_from_planks')
 
   // Ad Astra leaves some of its logs out of the usual tag.
   const logs = [
