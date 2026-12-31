@@ -6,6 +6,10 @@ hash = "157a41168cac25d9b35fe60a4857cad462ec67e5d73c181d1d2c30881ed535d4"
 preserve = true
 
 [[files]]
+file = "config/carryon-common.toml"
+hash = "5b9ff55b47c34f546e50c19bd4d15bd76fa8b0c2540a35e751f1188566029ab0"
+
+[[files]]
 file = "config/dungeonsdelight-config.toml"
 hash = "03437fe8e29e15d59159d6a327e5b0c916e21b63f57fc92a60685f66d94251ba"
 
@@ -222,6 +226,14 @@ file = "kubejs/config/defaultoptions.txt"
 hash = "10fa5672c5eb47f82754aefcf0a2cc3b4063046376e11387062bac1339b437d3"
 
 [[files]]
+file = "kubejs/data/carryon/tags/block/block_whitelist.json"
+hash = "67b4f4ac052fe4b43e353e7cb1db2e8a893e63fd7ec89109d725b9e5ca79b3f8"
+
+[[files]]
+file = "kubejs/data/carryon/tags/entity_type/entity_whitelist.json"
+hash = "b59d58f99541aa1516b9fd248781312b953db6953c25953579f0dba308a93981"
+
+[[files]]
 file = "kubejs/data/create_rns/tags/worldgen/structure/deposits.json"
 hash = "a6ccba699326facbd8aec19a1a50599600b200e43f53123137596a4cf471300a"
 
@@ -334,6 +346,10 @@ file = "kubejs/data/sbw/worldgen/structure/deposit_nether_sulfur.json"
 hash = "e6bd99a85e66263bf4b99aa0c8341099cefa0e66da1dec5b86a42cfd162afb6f"
 
 [[files]]
+file = "kubejs/server_scripts/sbw_carry_on.js"
+hash = "8909819b20314c3df03374f48afa8d841c0cb22f6b49d57f5471b20bfee0df68"
+
+[[files]]
 file = "kubejs/server_scripts/sbw_chapter1.js"
 hash = "d4a80b3aff2dd306371b4b443a910b7c37e5f9b630336da15dfbb86e7357df63"
 
@@ -424,6 +440,11 @@ metafile = true
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "a4931e5abbec081a08ab3a1d69b2d470596b6361d707a7756f6ad34c0f21f81e"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
