@@ -16,7 +16,7 @@ NativeEvents.onEvent($CarryPriority.HIGHEST, 'net.neoforged.neoforge.event.entit
 
   const entity = level.getBlockEntity(event.getPos())
   if (entity == null) return
-  const unopened = entity instanceof $CarryLootContainer && entity.getLootTable() != null
+  const unopened = entity instanceof $CarryLootContainer && !!entity.getLootTable()
   const onShip = $CarrySable.HELPER['getContaining(net.minecraft.world.level.block.entity.BlockEntity)'](entity) != null
   if (unopened || onShip) carry.setKeyPressed(false)
 })
