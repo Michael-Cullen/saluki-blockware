@@ -230,6 +230,10 @@ file = "kubejs/data/create_rns/worldgen/structure_set/nether_deposits.json"
 hash = "d6468b08137b52e6c44585ebea7a89004ac6838f1a13b97c0e8aed5b3870aa73"
 
 [[files]]
+file = "kubejs/data/curios/tags/item/head.json"
+hash = "5dab95debcee84c00b85cdd867dc290a4218efab4ac9c4e346d7b4b91b2bbe81"
+
+[[files]]
 file = "kubejs/data/dungeonsdelight/loot_modifiers/drops/drops_brined_flesh.json"
 hash = "70710bbac6a07008bdc84f044451ddd6507f2ec82cf9efbfedcaf044bb95c155"
 
@@ -356,6 +360,10 @@ hash = "bb12d453ef6c4542d2c0807bcdec34a7c3ad373e5f36b97505bdeae8854ac67c"
 [[files]]
 file = "kubejs/startup_scripts/sbw_chapter1.js"
 hash = "cfc27178e35adc100ae2d800a84a20060f8cdf37ed885da3746965889d615c34"
+
+[[files]]
+file = "kubejs/startup_scripts/sbw_crown.js"
+hash = "6b09fcbba7c5c5ada68e9f3e07a9e015be615efec66d01b4e5760cc38ee0e2f5"
 
 [[files]]
 file = "kubejs/startup_scripts/sbw_deposits.js"
